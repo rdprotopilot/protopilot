@@ -10,6 +10,11 @@ Dokumentationshilfe für den Rettungsdienst: Eine Web-App (Handy/iPad) schickt T
 - **`main` ist sofort live** (GitHub Pages, ca. 30–60 s). Größere Änderungen auf einem eigenen Branch entwickeln und erst getestet nach `main` übernehmen.
 - **Benutzersprache ist Deutsch:** Antworten, Oberflächentexte, Commit-Nachrichten und Dokumentation auf Deutsch.
 
+## Agenten (`.claude/agents/`)
+
+- Spezial-Agenten aus [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) (MIT): `frontend-developer`, `ui-designer`, `ux-architect`, `security-auditor-ki-code`, `privacy-engineer`, `code-reviewer`, `technical-writer`, `minimal-change-engineer`. Der Agent `embedded-firmware-engineer` liegt im Repository `rdprotopilot/firmware`.
+- Nur einsetzen, wenn ein Mensch danach fragt. Die Regeln in dieser Datei gehen den Agenten vor (z. B. Vanilla JS statt React, deutsche Texte).
+
 ## Vor jedem Push
 
 1. **Tests:** `cd tests && npm run db:start && npm test`. Alles muss grün sein. Ohne Docker mindestens `npm run test:offline`.
