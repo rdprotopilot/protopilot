@@ -117,7 +117,7 @@ Die App setzt die Werte ein und räumt leere Stellen auf (`fillTemplate` in `com
 | Summe | `GCS – Augen: {{Augen:Spontan (4 Punkte)\|…}}, Verbal: {{Verbal:orientiert (5 Punkte)\|…}}. Summe: {{GCS?:=Summe}} Punkte` | 4 + 5 | `… Summe: 9 Punkte` |
 
 Genauer:
-- **Beschriftung** = letzte Zeile vor `: `, höchstens 4 Wörter / 40 Zeichen, ohne `.!?:;`. Sie fällt nur weg, wenn davor `, ` steht oder sie in einer eigenen Zeile beginnt.
+- **Beschriftung** = letzte Zeile vor `: `, höchstens 4 Wörter / 40 Zeichen, ohne `.!?:;`. Sie fällt mit weg, wenn hinter dem Feld `, ` folgt, oder (am Satzende) wenn davor `, ` steht oder sie in einer eigenen Zeile beginnt. Ein beschriftetes Feld direkt nach einem Satzende und vor dem Schlusspunkt (`. Lagerung: {{Lagerung?}}.`) bleibt als „Lagerung: .“ stehen.
 - **Leerer Satz** fällt nur weg, wenn er einzeilig ist und zwischen Satzenden (`. `) oder am Anfang/Ende steht.
 - Ergibt ein Baustein leeren Text, erscheint er nicht im Protokoll.
 - Bausteine im Protokoll werden mit einer Leerzeile getrennt (Einstellung „Leerzeile zwischen den Blöcken im Protokoll“, sonst nur Zeilenumbruch).
@@ -127,12 +127,13 @@ Genauer:
 1. **Ein Baustein = ein Thema** (ein Buchstabe des ABCDE/SAMPLER, eine Maßnahme, ein Score). Titel kurz, mit Kürzel vorne: `B – Belüftung`.
 2. **Normalbefund vorauswählen** (`*`), damit ein unauffälliger Patient mit wenigen Tipps dokumentiert ist.
 3. **Pflicht oder optional bewusst wählen:** Pflichtfeld = Erinnerung, die das Senden sperrt. Optional = darf leer bleiben und verschwindet dann samt Beschriftung.
-4. **Beschriftung + optionales Feld** als `, Beschriftung: {{Feld?}}` oder in eigener Zeile schreiben, damit sie sauber wegfällt.
+4. **Beschriftung + optionales Feld** als `, Beschriftung: {{Feld?}}` oder in eigener Zeile schreiben, damit sie sauber wegfällt. Besteht ein Satz nur aus beschrifteten optionalen Feldern, muss sein **letzter** Abschnitt ohne Doppelpunkt sein (z. B. `…, SAMPLER {{SAMPLER?:nicht abgefragt}}.`), sonst bleibt bei leerer Karte die letzte Beschriftung stehen.
 5. **Mehrfachauswahl mit Ausschluss:** eine Option „keine …“ / „kein …“ / „unbekannt“ an den Anfang, oft als Vorauswahl (`*keine Maßnahmen erforderlich`).
 6. **Zahl nur für reine Zahlen.** Einheiten stehen als fester Text daneben (`{{HF:#}}/min`). Blutdruck, Bereiche und Uhrzeiten als Text.
 7. **Feldnamen kurz und je Baustein eindeutig**, z. B. `Maßnahmen B` statt nur `Maßnahmen`, wenn mehrere Bausteine gleichzeitig im Protokoll stehen.
 8. **Medikamente nie als feste Liste in den Baustein schreiben.** `@al1`/`@al2` oder `@med` verwenden, die Inhalte pflegen App-Admins in der Datenbank.
 9. **Sprache:** sachlich, im Stil des Rettungsdienst-Protokolls („Pat.“, „i.v.“, „o.B.“), Umlaute verwenden.
+10. **„stabil oder ausfüllbar“:** ein optionales Auswahlfeld mit Vorauswahl vorne (`ABC: {{ABC?:*stabil|auffällig}}, A – Atemwege: {{Atemwege?:…}}, …`), dahinter optionale Detailfelder. Ohne Eingabe steht nur „ABC: stabil.“, mit „auffällig“ und Details die ausführliche Fassung (Preset „Wintersport“).
 
 ## 7. Wege in die App
 
@@ -197,7 +198,7 @@ Für Bausteine, die jeder im Dialog *Vorlagen* übernehmen kann. Nur Bausteine, 
 
 **Stand: 2026-12-01, aus der echten Datenbank gelesen.** Bei Änderungen in der App veraltet dieser Abschnitt. Vor größeren Arbeiten neu holen (nur `SELECT`).
 
-Überblick der Datenbank: Standard-Bereich 0 Einträge · Team „Standard Textbausteine“ 25 Bausteine + 4 Protokollvorlagen · eigene Einträge der Benutzer 104 Bausteine + 24 alte Formulare. Eigene Bausteine sind persönliche Daten. Sie stehen nicht in dieser Datei, weil das Repository öffentlich ist, und werden nur auf Bitte des Besitzers gelesen.
+Überblick der Datenbank: Standard-Bereich 0 Einträge · Team „Standard Textbausteine“ 28 Bausteine + 4 Protokollvorlagen · eigene Einträge der Benutzer 104 Bausteine + 24 alte Formulare. Eigene Bausteine sind persönliche Daten. Sie stehen nicht in dieser Datei, weil das Repository öffentlich ist, und werden nur auf Bitte des Besitzers gelesen.
 
 ### 8.1 Gemeinsame Bausteine: Team „Standard Textbausteine“
 
@@ -217,9 +218,9 @@ order by i.kind, i.sort;
 - **ABCDE mit Sampler** (`93609358-e01b-4a6e-82af-abd477ff070c`), 18 Bausteine: Erster Eindruck → c – Kritische Blutung → A – Atemwege → B – Belüftung → C – Kreislauf → D – Neurologie → GCS → E – Exposure → TNC – Traumacheck → Monitoring → S – Symptome → A – Allergien → M – Medikation → P – Patientengeschichte → L – Letzte Mahlzeit → E – Ereignis → R – Risikofaktoren → Verlauf
 - **ABCDE mit Arzneimittellisten** (`492e202d-bde7-4722-9b5b-95688a0630a5`), 20 Bausteine: Erster Eindruck → c – Kritische Blutung → A – Atemwege → B – Belüftung → C – Kreislauf → D – Neurologie → GCS → E – Exposure → TNC – Traumacheck → Monitoring → S – Symptome → A – Allergien → M – Medikation → P – Patientengeschichte → L – Letzte Mahlzeit → E – Ereignis → R – Risikofaktoren → Venenzugang → Medikamente Arzneimittelliste 1 → Verlauf
 - **ABCDE Belassung/Transportverweigerung** (`85e81f9b-5fde-4e24-a801-8800ded6a1ae`), 18 Bausteine: Erster Eindruck → c – Kritische Blutung → A – Atemwege → B – Belüftung → C – Kreislauf → D – Neurologie → GCS → E – Exposure → TNC – Traumacheck → Monitoring → S – Symptome → A – Allergien → M – Medikation → P – Patientengeschichte → L – Letzte Mahlzeit → E – Ereignis → R – Risikofaktoren → Transportverweigerung
-- **Wintersport** (`07644c92-8ace-4e57-8791-ab6556c43f33`), 5 Bausteine: Wintersport – Hergang → Wintersport – Befund → Monitoring → Wintersport – Maßnahmen und Transport → Verlauf
+- **Wintersport** (`07644c92-8ace-4e57-8791-ab6556c43f33`), 8 Bausteine: Wintersport – Hergang → Wintersport – ABC → Wintersport – D → Wintersport – E (Verletzung) → Wintersport – SAMPLER → Monitoring → Wintersport – Maßnahmen und Transport → Verlauf
 
-#### Bausteine (25)
+#### Bausteine (28)
 
 **Kategorie ABCDE**
 
@@ -441,12 +442,36 @@ Pat. {{Entscheidung:lehnt den Transport nach ausführlicher Aufklärung über m�
 Pat. ist beim {{Sportart:*Skifahren|Snowboarden|Rodeln|Skitourengehen}} {{Hergang:*gestürzt|mit einer anderen Person zusammengestoßen|gegen ein Hindernis geprallt}}, {{Helm?:mit Helm|ohne Helm}}, Unfallzeit ca. {{Unfallzeit?}} Uhr. Übernahme {{Übernahme?:von der Pistenrettung an der Talstation|von der Pistenrettung|an der Talstation|im Skigebiet|in der Unterkunft}}.
 ```
 
-##### Wintersport – Befund
+##### Wintersport – ABC
+
+`65122c7a-3a28-4260-b062-de0af10c81fd`
+
+```text
+ABC: {{ABC?:*stabil|auffällig}}, A – Atemwege: {{Atemwege?:frei|gefährdet|verlegt}}, B – Atmung: {{Atmung?:unauffällig|Dyspnoe|Tachypnoe|Bradypnoe}}, AF {{AF?:#}}/min, SpO2 {{SpO2?:#}} %, C – Kreislauf: {{Kreislauf?:stabil|instabil}}, RR {{RR?}} mmHg, HF {{HF?:#}}/min, Haut: {{Haut?:rosig, warm, trocken|blass|kaltschweißig|zyanotisch}}, Rekap.-Zeit {{Rekap?:< 2 s|> 2 s}}.
+```
+
+##### Wintersport – D
+
+`3d840a47-57d3-46b2-bc4d-95938c9cbb23`
+
+```text
+D – Neurologie: {{D?:*stabil|auffällig}}, Bewusstsein: {{Bewusstsein?:wach und orientiert|wach, teilweise orientiert|desorientiert|somnolent|bewusstlos}}, GCS {{GCS?:15|14|13|12|11|10|9|8|7|6|5|4|3}}, Pupillen: {{Pupillen?:isokor, mittelweit und lichtreaktiv|anisokor|lichtstarr}}, Extremitäten: {{Extremitäten?:alle vier frei beweglich|eingeschränkt beweglich}}, {{Paresen?:keine Paresen|Paresen}}, {{Intoxikation?:keine Intoxikation|V.a. Intoxikation}}, BZ {{BZ?}} mg/dl. Bewusstlosigkeit {{Bewusstlosigkeit?:verneint|kurzzeitig|fraglich}}, Amnesie {{Amnesie?:verneint|vorhanden}}, {{Zeichen CC+?:Kopfschmerzen|Übelkeit|Erbrechen|Schwindel|Sehstörungen}}.
+```
+
+##### Wintersport – E (Verletzung)
 
 `6f4e8dc4-e356-4135-bc33-2b4fb4914732`
 
 ```text
-Pat. bei Übernahme {{Bewusstsein:*wach und orientiert|wach, teilweise orientiert|desorientiert|somnolent}}, {{Kreislauf:*kreislaufstabil|kreislaufinstabil}}. Verletzung: {{Verletzung+:Knieverletzung|Rückenverletzung|V.a. Commotio cerebri|Schnittwunde|Hüftverletzung|Schulterverletzung|Prellung}}, Seite: {{Seite?:links|rechts|beidseits}}, Lokalisation: {{Lokalisation?}}, Befund: {{Befund+?:Schmerzen|Schwellung|Fehlstellung|Instabilität|Bewegungseinschränkung|nicht belastbar|Prellmarke|Blutung}}, DMS: {{DMS?:intakt|eingeschränkt}}, Schmerz NRS {{NRS?:0|1|2|3|4|5|6|7|8|9|10}}. Bewusstlosigkeit {{Bewusstlosigkeit?:verneint|kurzzeitig|fraglich}}, Amnesie {{Amnesie?:verneint|vorhanden}}, {{Zeichen CC+?:Kopfschmerzen|Übelkeit|Erbrechen|Schwindel|Sehstörungen}}. RR {{RR?}} mmHg, HF {{HF?:#}}/min, SpO2 {{SpO2?:#}} %.
+E – Verletzung: {{Verletzung+:Knieverletzung|Rückenverletzung|V.a. Commotio cerebri|Schnittwunde|Hüftverletzung|Schulterverletzung|Prellung}}, Seite: {{Seite?:links|rechts|beidseits}}, Lokalisation: {{Lokalisation?}}, Befund: {{Befund+?:Schmerzen|Schwellung|Fehlstellung|Instabilität|Bewegungseinschränkung|nicht belastbar|Prellmarke|Blutung}}, DMS: {{DMS?:intakt|eingeschränkt}}, Schmerz NRS {{NRS?:0|1|2|3|4|5|6|7|8|9|10}}. TNC: {{TNC:durchgeführt|nicht durchgeführt}}, {{Weitere Verletzungen?:keine weiteren Verletzungen|weitere Verletzungen (siehe Freitext)}}.
+```
+
+##### Wintersport – SAMPLER
+
+`3effe123-2c57-4df4-ad8a-a242548f9c06`
+
+```text
+S – Symptome: {{Symptome?}}, A – Allergien: {{Allergien+?:keine bekannt|Penicillin|Pflaster|Latex|Kontrastmittel|Gräser}}, M – Dauermedikation: {{Dauermedikation?:@med}}, P – Vorerkrankungen: {{Vorerkrankungen?:@dx}}, L – Letzte Mahlzeit: {{Letzte Mahlzeit?}}, E – Ereignis: {{Ereignis?:siehe Hergang}}, R – Risikofaktoren: {{Risikofaktoren+?:keine bekannt|Rauchen|Diabetes|Hypertonie|Adipositas|Schwangerschaft}}, SAMPLER {{SAMPLER?:nicht abgefragt}}.
 ```
 
 ##### Wintersport – Maßnahmen und Transport
@@ -483,6 +508,12 @@ Maßnahmen: {{Maßnahmen Wintersport+:*keine Maßnahmen erforderlich|Kühlung|Sc
 - Bei V.a. Commotio cerebri gibt es eigene optionale Felder (Bewusstlosigkeit, Amnesie, Zeichen) und für die Ausnahme den Satz „Pat. lehnt den empfohlenen Transport ins Krankenhaus nach Aufklärung ab …“.
 - Fachlich zu prüfen: die ergänzten Optionen (Schulterverletzung, Prellung, Skitourengehen, Befund- und Maßnahmen-Listen) und der Wortlaut des Ablehnungssatzes.
 - Für die Saison in der App unter *Bausteine → 📋 Protokollvorlagen* mit ☆ als 📋-Vorlage wählen (Einstellung je Benutzer).
+
+**2026-12-01, Wintersport nach ABCDE:** neue Bausteine *Wintersport – ABC*, *Wintersport – D* und *Wintersport – SAMPLER*. Aus *Wintersport – Befund* wird *Wintersport – E (Verletzung)* mit TNC. Das Preset hat jetzt die Reihenfolge Hergang → ABC → D → E → SAMPLER → Monitoring → Maßnahmen und Transport → Verlauf.
+- ABC und D: „stabil“ vorausgewählt, bei „auffällig“ voll ausfüllbar. In D stehen auch die Commotio-Felder (vorher in Befund). Die Vitalwerte sind von Befund nach ABC gewandert.
+- E: TNC ist Pflicht **ohne** Vorauswahl („durchgeführt“ soll nie aus Versehen im Protokoll stehen), optional „keine weiteren Verletzungen“.
+- SAMPLER: alle Punkte optional, „SAMPLER nicht abgefragt“ als letzte Option der Karte.
+- Pflicht im ganzen Preset: nur Verletzung und TNC.
 
 #### Offene Fragen
 
