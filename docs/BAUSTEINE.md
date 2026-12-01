@@ -197,11 +197,11 @@ Für Bausteine, die jeder im Dialog *Vorlagen* übernehmen kann. Nur Bausteine, 
 
 **Stand: 2026-12-01, aus der echten Datenbank gelesen.** Bei Änderungen in der App veraltet dieser Abschnitt. Vor größeren Arbeiten neu holen (nur `SELECT`).
 
-Überblick der Datenbank: Standard-Bereich 0 Einträge · Team „Standard Textbausteine“ 22 Bausteine + 3 Protokollvorlagen · eigene Einträge der Benutzer 104 Bausteine + 24 alte Formulare. Eigene Bausteine sind persönliche Daten. Sie stehen nicht in dieser Datei, weil das Repository öffentlich ist, und werden nur auf Bitte des Besitzers gelesen.
+Überblick der Datenbank: Standard-Bereich 0 Einträge · Team „Standard Textbausteine“ 25 Bausteine + 4 Protokollvorlagen · eigene Einträge der Benutzer 104 Bausteine + 24 alte Formulare. Eigene Bausteine sind persönliche Daten. Sie stehen nicht in dieser Datei, weil das Repository öffentlich ist, und werden nur auf Bitte des Besitzers gelesen.
 
 ### 8.1 Gemeinsame Bausteine: Team „Standard Textbausteine“
 
-Der **Standard-Bereich ist leer** (0 Einträge). Die gemeinsamen Bausteine liegen im Team **„Standard Textbausteine“** (`f587a775-c29f-4ccf-b94c-88c2a257aea2`, bis 2026-12-01 „Standart Textbausteine“). Neue Benutzer kommen automatisch in dieses Team (`app_settings.default_team`), es hat 9 Mitglieder. Ändern dürfen nur die Team-Admins. Der folgende Text ist der exakte Datenbankstand nach den Korrekturen vom 2026-12-01 (per Prüfsumme verglichen).
+Der **Standard-Bereich ist leer** (0 Einträge). Die gemeinsamen Bausteine liegen im Team **„Standard Textbausteine“** (`f587a775-c29f-4ccf-b94c-88c2a257aea2`, bis 2026-12-01 „Standart Textbausteine“). Neue Benutzer kommen automatisch in dieses Team (`app_settings.default_team`), es hat 9 Mitglieder. Ändern dürfen nur die Team-Admins. Der folgende Text ist der exakte Datenbankstand vom 2026-12-01 (per Prüfsumme verglichen).
 
 Neu auslesen (nur lesen):
 
@@ -217,8 +217,9 @@ order by i.kind, i.sort;
 - **ABCDE mit Sampler** (`93609358-e01b-4a6e-82af-abd477ff070c`), 18 Bausteine: Erster Eindruck → c – Kritische Blutung → A – Atemwege → B – Belüftung → C – Kreislauf → D – Neurologie → GCS → E – Exposure → TNC – Traumacheck → Monitoring → S – Symptome → A – Allergien → M – Medikation → P – Patientengeschichte → L – Letzte Mahlzeit → E – Ereignis → R – Risikofaktoren → Verlauf
 - **ABCDE mit Arzneimittellisten** (`492e202d-bde7-4722-9b5b-95688a0630a5`), 20 Bausteine: Erster Eindruck → c – Kritische Blutung → A – Atemwege → B – Belüftung → C – Kreislauf → D – Neurologie → GCS → E – Exposure → TNC – Traumacheck → Monitoring → S – Symptome → A – Allergien → M – Medikation → P – Patientengeschichte → L – Letzte Mahlzeit → E – Ereignis → R – Risikofaktoren → Venenzugang → Medikamente Arzneimittelliste 1 → Verlauf
 - **ABCDE Belassung/Transportverweigerung** (`85e81f9b-5fde-4e24-a801-8800ded6a1ae`), 18 Bausteine: Erster Eindruck → c – Kritische Blutung → A – Atemwege → B – Belüftung → C – Kreislauf → D – Neurologie → GCS → E – Exposure → TNC – Traumacheck → Monitoring → S – Symptome → A – Allergien → M – Medikation → P – Patientengeschichte → L – Letzte Mahlzeit → E – Ereignis → R – Risikofaktoren → Transportverweigerung
+- **Wintersport** (`07644c92-8ace-4e57-8791-ab6556c43f33`), 5 Bausteine: Wintersport – Hergang → Wintersport – Befund → Monitoring → Wintersport – Maßnahmen und Transport → Verlauf
 
-#### Bausteine (22)
+#### Bausteine (25)
 
 **Kategorie ABCDE**
 
@@ -430,6 +431,32 @@ Verlauf: {{Zustand:*Pat. zeigt sich zu jeder Zeit stabil|Zustand gebessert|Zusta
 Pat. {{Entscheidung:lehnt den Transport nach ausführlicher Aufklärung über mögliche Folgen ab|wird nach ausführlicher Aufklärung über mögliche Folgen vor Ort belassen}}. Pat. geht selbstständig {{Geht selbstständig?:zum Hausarzt|ins Krankenhaus}}.
 ```
 
+**Kategorie Wintersport**
+
+##### Wintersport – Hergang
+
+`a9443177-1f3a-4927-8960-aa684b2f6d82`
+
+```text
+Pat. ist beim {{Sportart:*Skifahren|Snowboarden|Rodeln|Skitourengehen}} {{Hergang:*gestürzt|mit einer anderen Person zusammengestoßen|gegen ein Hindernis geprallt}}, {{Helm?:mit Helm|ohne Helm}}, Unfallzeit ca. {{Unfallzeit?}} Uhr. Übernahme {{Übernahme?:von der Pistenrettung an der Talstation|von der Pistenrettung|an der Talstation|im Skigebiet|in der Unterkunft}}.
+```
+
+##### Wintersport – Befund
+
+`6f4e8dc4-e356-4135-bc33-2b4fb4914732`
+
+```text
+Pat. bei Übernahme {{Bewusstsein:*wach und orientiert|wach, teilweise orientiert|desorientiert|somnolent}}, {{Kreislauf:*kreislaufstabil|kreislaufinstabil}}. Verletzung: {{Verletzung+:Knieverletzung|Rückenverletzung|V.a. Commotio cerebri|Schnittwunde|Hüftverletzung|Schulterverletzung|Prellung}}, Seite: {{Seite?:links|rechts|beidseits}}, Lokalisation: {{Lokalisation?}}, Befund: {{Befund+?:Schmerzen|Schwellung|Fehlstellung|Instabilität|Bewegungseinschränkung|nicht belastbar|Prellmarke|Blutung}}, DMS: {{DMS?:intakt|eingeschränkt}}, Schmerz NRS {{NRS?:0|1|2|3|4|5|6|7|8|9|10}}. Bewusstlosigkeit {{Bewusstlosigkeit?:verneint|kurzzeitig|fraglich}}, Amnesie {{Amnesie?:verneint|vorhanden}}, {{Zeichen CC+?:Kopfschmerzen|Übelkeit|Erbrechen|Schwindel|Sehstörungen}}. RR {{RR?}} mmHg, HF {{HF?:#}}/min, SpO2 {{SpO2?:#}} %.
+```
+
+##### Wintersport – Maßnahmen und Transport
+
+`c6069e38-e4d3-4393-b73e-f4be7711abac`
+
+```text
+Maßnahmen: {{Maßnahmen Wintersport+:*keine Maßnahmen erforderlich|Kühlung|Schienung|Vakuummatratze|Wundversorgung|Druckverband|steril abgedeckt|Wärmeerhalt}}. Pat. wird zur weiteren Abklärung {{Transportart:*sitzend|liegend|im Tragstuhl}} {{Transportziel:*zum Arzt|ins Krankenhaus}} gebracht. Pat. {{Krankenhaus abgelehnt?:lehnt den empfohlenen Transport ins Krankenhaus nach Aufklärung ab und wünscht den Transport zum Arzt}}.
+```
+
 #### Änderungsprotokoll
 
 **2026-12-01** (auf Bitte, per SQL in der echten Datenbank, danach per Prüfsumme kontrolliert):
@@ -450,6 +477,12 @@ Pat. {{Entscheidung:lehnt den Transport nach ausführlicher Aufklärung über m�
 - Entscheidungen: Schmerzskala überall NRS (in der Datenbank kommt „VAS“ nirgends mehr vor). Die Presets bleiben je Arzneimittelliste getrennt, „Liste 2 (ohne Venenzugang)“ kommt nicht zusätzlich in „ABCDE mit Arzneimittellisten“. „GCS siehe Auswertung“ in D – Neurologie bleibt.
 - Eingebaute Vorlage „B – Belüftung“ (`TEMPLATES` in `webapp/compose.js`) ebenfalls ohne Auskultation, App-Version 0.48
 - Eigene Kopien der alten Vorlage B bei 5 Benutzern: Auskultation ebenfalls entfernt (nur dieser Teil, sonst unverändert). In der Datenbank enthält kein Baustein mehr eine Auskultation.
+
+**2026-12-01, Wintersaison:** neues Preset **„Wintersport“** für Ski-, Snowboard- und Rodelunfälle, bei denen meist keine Werte erhoben werden und der Patient zum Arzt gebracht wird. Neu sind die Bausteine *Wintersport – Hergang*, *Wintersport – Befund* und *Wintersport – Maßnahmen und Transport* (Kategorie „Wintersport“). Dazu kommen *Monitoring* und *Verlauf* aus dem Team.
+- Pflicht ist nur „Verletzung“, alles andere ist vorausgewählt (Skifahren, gestürzt, wach und orientiert, kreislaufstabil, keine Maßnahmen, sitzend zum Arzt) oder optional und fällt leer weg.
+- Bei V.a. Commotio cerebri gibt es eigene optionale Felder (Bewusstlosigkeit, Amnesie, Zeichen) und für die Ausnahme den Satz „Pat. lehnt den empfohlenen Transport ins Krankenhaus nach Aufklärung ab …“.
+- Fachlich zu prüfen: die ergänzten Optionen (Schulterverletzung, Prellung, Skitourengehen, Befund- und Maßnahmen-Listen) und der Wortlaut des Ablehnungssatzes.
+- Für die Saison in der App unter *Bausteine → 📋 Protokollvorlagen* mit ☆ als 📋-Vorlage wählen (Einstellung je Benutzer).
 
 #### Offene Fragen
 
