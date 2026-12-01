@@ -34,6 +34,8 @@ Alles, was man zum **Schreiben und Bearbeiten von Bausteinen und Protokollvorlag
 - Eine Karte im laufenden Protokoll enthält eine Kopie des Baustein-Texts (`tpl`). Ändert man den Baustein, bleibt das laufende Protokoll gleich.
 - Eine **Protokollvorlage** verweist dagegen per ID auf die Bausteine. Beim Einfügen kommt immer deren aktuelle Fassung.
 
+**Derzeit** ist der Standard-Bereich leer. Die gemeinsamen Bausteine und Presets liegen im Team „Standart Textbausteine“, in das neue Benutzer automatisch kommen (Abschnitt 8.1).
+
 Neue Konten starten ohne eigene Bausteine. Sie sehen den Standard-Bereich und ihre Teams (falls in der Administration ein Standard-Team für neue Benutzer eingestellt ist, sind sie automatisch dort Mitglied).
 
 ## 3. Datenmodell
@@ -182,6 +184,7 @@ on conflict (id) do nothing;
 ```
 
 - `owner_id` bleibt leer, `team_id` = Standard-Team. `updated_at` setzt die Datenbank selbst.
+- Für das Team „Standart Textbausteine“ genauso, nur mit `where t.id = 'f587a775-c29f-4ccf-b94c-88c2a257aea2'` statt `where t.is_standard`.
 - Texte in `$b$…$b$` brauchen kein Escaping von `'`. Zeilenumbrüche aus dem SQL-Editor (`\r\n`) gleicht die App aus.
 - Ändern bestehender Einträge per `update … where id = '…'` (nie ohne `where`).
 - Echte UUIDs verwenden (z. B. `gen_random_uuid()` vorher einmal ausführen), keine Beispiel-IDs übernehmen.
@@ -192,24 +195,257 @@ Für Bausteine, die jeder im Dialog *Vorlagen* übernehmen kann. Nur Bausteine, 
 
 ## 8. Ist-Stand
 
-**Stand: 2026-12-01.** Bei Änderungen in der App veraltet dieser Abschnitt. Vor größeren Arbeiten neu holen.
+**Stand: 2026-12-01, aus der echten Datenbank gelesen.** Bei Änderungen in der App veraltet dieser Abschnitt. Vor größeren Arbeiten neu holen (nur `SELECT`).
 
-### 8.1 Standard-Bereich in der Datenbank
+Überblick der Datenbank: Standard-Bereich 0 Einträge · Team „Standart Textbausteine“ 22 Bausteine + 3 Protokollvorlagen · eigene Einträge der Benutzer 104 Bausteine + 24 alte Formulare. Eigene Bausteine sind persönliche Daten. Sie stehen nicht in dieser Datei, weil das Repository öffentlich ist, und werden nur auf Bitte des Besitzers gelesen.
 
-**Noch nicht ausgelesen.** Am 2026-12-01 verweigerte die Datenbank dem Supabase-Connector die Anmeldung (`password authentication failed`), obwohl das Projekt lief. Wege zum Ist-Stand:
+### 8.1 Gemeinsame Bausteine: Team „Standart Textbausteine“
 
-- **Connector (nur lesen):** Projekt `kplefdmhbnztaelsslka`, `execute_sql` mit
+Der **Standard-Bereich ist leer** (0 Einträge). Die gemeinsamen Bausteine liegen im Team **„Standart Textbausteine“** (`f587a775-c29f-4ccf-b94c-88c2a257aea2`, Schreibweise so in der Datenbank). Neue Benutzer kommen automatisch in dieses Team (`app_settings.default_team`), es hat 9 Mitglieder. Ändern dürfen nur die Team-Admins. Der folgende Text ist der exakte Datenbankstand (per Prüfsumme verglichen).
 
-  ```sql
-  select i.id, i.kind, i.category, i.title, i.body, i.sort
-  from public.items i join public.teams t on t.id = i.team_id
-  where t.is_standard and not i.deleted
-  order by i.kind, i.category, i.sort;
-  ```
+Neu auslesen (nur lesen):
 
-- **Export aus der App** durch einen App-Admin (*Einstellungen → Exportieren*). Die Datei enthält auch die Standard-Einträge und kann in den Chat eingefügt werden.
+```sql
+select i.id, i.kind, i.category, i.title, i.body, i.sort, i.updated_at
+from public.items i
+where i.team_id = 'f587a775-c29f-4ccf-b94c-88c2a257aea2' and not i.deleted
+order by i.kind, i.sort;
+```
 
-Eigene und Team-Bausteine einzelner Benutzer sind persönliche Daten. Sie gehören **nicht** in diese Datei, denn das Repository ist öffentlich.
+#### Protokollvorlagen (Presets)
+
+- **ABCDE mit Sampler** (`93609358-e01b-4a6e-82af-abd477ff070c`), 18 Bausteine: Erster Eindruck → c – Kritische Blutung → A – Atemwege → B – Belüftung → C – Kreislauf → D – Neurologie → GCS → E – Exposure → TNC – Traumacheck → Monitoring → S – Symptome → A – Allergien → M – Medikation → P – Patientengeschichte → L – Letzte Mahlzeit → E – Ereignis → R – Risikofaktoren → Verlauf
+- **ABCDE Mit Arzneimittellisten** (`492e202d-bde7-4722-9b5b-95688a0630a5`), 19 Bausteine: Erster Eindruck → c – Kritische Blutung → A – Atemwege → B – Belüftung → C – Kreislauf → D – Neurologie → GCS → E – Exposure → TNC – Traumacheck → S – Symptome → A – Allergien → M – Medikation → P – Patientengeschichte → L – Letzte Mahlzeit → E – Ereignis → R – Risikofaktoren → Venenzugang → Medikamente Arzneimittelliste 1 → Verlauf
+- **ABCDE Belassung/Transportverweigerung** (`85e81f9b-5fde-4e24-a801-8800ded6a1ae`), 17 Bausteine: Erster Eindruck → c – Kritische Blutung → A – Atemwege → B – Belüftung → C – Kreislauf → D – Neurologie → GCS → E – Exposure → TNC – Traumacheck → S – Symptome → A – Allergien → M – Medikation → P – Patientengeschichte → L – Letzte Mahlzeit → E – Ereignis → R – Risikofaktoren → Transportverweigerung
+
+#### Bausteine (22)
+
+**Kategorie ABCDE**
+
+##### c – Kritische Blutung
+
+`5fc3ae3b-1b5a-4a67-af64-5257dbff809c`
+
+```text
+c – {{Kritische Blutung:*keine kritische Blutung|kritische Blutung}}, {{HWS:*kein V.a. HWS-Verletzung|V.a. HWS-Verletzung}}. Maßnahmen: {{Maßnahmen c+:*keine Interventionen notwendig|Tourniquet|Druckverband|manuelle Kompression|manuelle HWS-Stabilisierung|HWS-Immobilisation}}.
+```
+
+##### A – Atemwege
+
+`53b2d4c3-e6a5-4139-b520-471509bf58c3`
+
+```text
+A – Atemwege: {{Atemwege:frei und sicher|gefährdet|verlegt}}, {{Rötung/Schwellung+:*keine Rötung oder Schwellung|Rötung|Schwellung}}, Atmung {{Atmung:*vorhanden|nicht vorhanden}}. Maßnahmen: {{Maßnahmen A+:*keine Interventionen notwendig|Wendltubus|Guedeltubus|Larynxtubus|Endotrachealtubus|i-gel® Larynxmaske}}.
+```
+
+##### B – Belüftung
+
+`67a3e194-3b7a-489f-9c1d-a62152e791f6`
+
+```text
+B – Belüftung: Atmung {{Atmung:*unauffällig|Dyspnoe|Tachypnoe|Bradypnoe|Apnoe|Hyperventilation}}, {{Zyanose:*keine Zyanose|Zyanose}}, AF {{AF?:#}}/min, Atemtiefe {{Atemtiefe:*normal|flach|vertieft}}, SpO2 {{SpO2?:#}} %, {{mit/ohne O2?:mit O2|ohne O2}}, Auskultation {{Auskultation?:seitengleich, vesikulär|abgeschwächt links|abgeschwächt rechts|Spastik|Rasselgeräusche|Atemgeräusche}}, {{Atemhilfsmuskulatur:*kein Einsatz der Atemhilfsmuskulatur|Einsatz der Atemhilfsmuskulatur}}, Brustkorbhebung: {{Brustkorbhebung:*Seitengleich|Nur linke Seite|Nur rechte Seite}}. Maßnahmen: {{Maßnahmen B+:*keine Interventionen notwendig|O2-Gabe|assistierte Beatmung|kontrollierte Beatmung}}.
+```
+
+##### C – Kreislauf
+
+`abe37eba-df68-4cf1-81bc-ac4d7676d335`
+
+```text
+C – Kreislauf: {{Kreislauf+:*stabil|instabil|Schock}}, Radialispuls {{Radialispuls:*beidseits gut tastbar|schwach tastbar|nicht tastbar}}, {{Rhythmus:*rhythmisch|arrhythmisch}}, {{Frequenz:*normofrequent|tachykard|bradykard}}, RR {{RR?}} mmHg, HF {{HF?:#}}/min, Rekap.-Zeit peripher und zentral {{Rekap:*< 2 s|> 2 s}}, {{Äußere Blutungen:*keine äußeren Blutungen|äußere Blutung}}, Blutungsräume {{Blutungsräume:*o. B.|auffällig}}, Haut {{Haut:*rosig, warm, trocken|blass|kaltschweißig|zyanotisch|marmoriert}}. Maßnahmen: {{Maßnahmen C+:*keine Interventionen notwendig|i.v.-Zugang|i.o.-Zugang|Volumengabe|Blutstillung|Tourniquet|Beckenschlinge|Wundversorgung}}.
+```
+
+##### D – Neurologie
+
+`15f79bbe-4a87-45f4-bab7-2f16b78e5012`
+
+```text
+D – Neurologie: {{Orientierung:*zeitlich, örtlich, situativ und persönlich orientiert|teilweise orientiert|desorientiert}}, GCS siehe Auswertung, Pupillen {{Pupillen:*isokor, mittelweit und lichtreaktiv|anisokor|lichtstarr}}, Extremitäten {{Extremitäten:*alle vier frei beweglich|eingeschränkt beweglich}}, {{Paresen:*keine Paresen|Paresen}}, MDS {{MDS:*unauffällig|auffällig}}, {{Intoxikation:*keine Intoxikation|V.a. Intoxikation}}, BZ {{BZ?}} mg/dl, FAST {{FAST:*negativ|positiv}}, Schmerzen VAS {{Schmerzen VAS?:0|1|2|3|4|5|6|7|8|9|10}}. Maßnahmen: {{Maßnahmen D+:*keine Interventionen notwendig|Glukosegabe|Stroke-Voranmeldung}}.
+```
+
+##### E – Exposure
+
+`d2147c25-afad-40ec-ac3a-ece965ce57a4`
+
+```text
+E – Exposure: {{Befund E:*keine weiteren Auffälligkeiten|Verletzungen (siehe Freitext)}}, Temp. {{Temp?}} °C, Messort {{Temp.-Messort?:tympanal|axillar|oral|rektal}}, Maßnahmen: {{Maßnahmen E+:*keine Interventionen notwendig|Wärmeerhalt|Immobilisation|Wundversorgung|Schienung|TNC - Traumacheck}}. {{Lagerung+:Sitzend im Tragstuhl|Liegend|erhöhter Oberkörper|Schocklagerung|Knierolle|Flache Lagerung}}.
+```
+
+##### TNC – Traumacheck
+
+`462720e0-7a73-45e5-bead-a445dac96a4f`
+
+```text
+TNC: {{TNC:*nicht durchgeführt (kein Trauma)|durchgeführt}}, {{Verletzungen:*keine offensichtlichen Verletzungen|Verletzungen (siehe Freitext)}}.
+```
+
+**Kategorie Erster Eindruck**
+
+##### Erster Eindruck
+
+`0be582cb-8f80-4d4c-b8e8-3dedfbf8253b` · in der Datenbank mit Windows-Zeilenenden (`\r\n`)
+
+```text
+Erster Eindruck:
+AVPU: {{AVPU:*A – Alert (wach)|V – Verbal (reagiert auf Ansprache)|P – Pain (reagiert auf Schmerzreiz)|U – Unresponsive (bewusstlos)}}, 
+Ergebnis: {{Ergebnis:kritisch|nicht kritisch}}.
+```
+
+**Kategorie Scores**
+
+##### GCS
+
+`eea004c6-449f-4e19-a89b-66ce55f351f7`
+
+```text
+GCS – Augen öffnen: {{Augen öffnen:Spontan (4 Punkte)|auf Ansprache (3 Punkte)|auf Schmerzreiz (2 Punkte)|kein Öffnen (1 Punkt)}}
+Verbal: {{Verbal:orientiert (5 Punkte)|desorientiert (4 Punkte)|einzelne Worte (3 Punkte)|sinnlose Laute (2 Punkte)|keine (1 Punkt)}}
+Motorisch: {{Motorisch:auf Aufforderung (6 Punkte)|gezielte Bewegung (5 Punkte)|ungezielte Bewegung (4 Punkte)|Beugesynergismen (3 Punkte)|Strecksynergismen (2 Punkte)|keine (1 Punkt)}}
+Ergebnis: {{Ergebnis?:=Summe}} Punkte
+```
+
+**Kategorie SAMPLER**
+
+##### S – Symptome
+
+`36607e04-e958-40f4-9861-79f078013758`
+
+```text
+S – Symptome: {{Symptome}}.
+```
+
+##### A – Allergien
+
+`c2330e6a-351b-42d9-9216-336a317fef84`
+
+```text
+A – Allergien: {{Allergien+:keine bekannt|unbekannt|Penicillin|Pflaster|Latex|Kontrastmittel|Gräser}}.
+```
+
+##### M – Medikation
+
+`04e21e24-2bda-4f21-aa3e-45310ff23eb6`
+
+```text
+M – Dauermedikation: {{Dauermedikation:@med}}.
+```
+
+##### P – Patientengeschichte
+
+`0ce23068-1bcc-4c87-a019-5e6adb7bfd4d`
+
+```text
+P – Vorerkrankungen: {{Vorerkrankungen:@dx}}.
+```
+
+##### L – Letzte Mahlzeit
+
+`0c5bccd8-0af9-414d-9880-d34b73bdd927`
+
+```text
+L – Letzte Mahlzeit/Ausscheidung: {{Letzte Mahlzeit}}.
+```
+
+##### E – Ereignis
+
+`7b3c5c3a-cec5-4ee8-b60d-d9c43dc6aca8`
+
+```text
+E - Ereignis: Siehe Notfallgeschehen
+```
+
+##### R – Risikofaktoren
+
+`e40d8a76-e236-4da1-8bf4-b425a8c9a3bc`
+
+```text
+R – Risikofaktoren: {{Risikofaktoren+:keine bekannt|Rauchen|Diabetes|Hypertonie|Adipositas|Schwangerschaft}}.
+```
+
+**Kategorie Maßnahmen**
+
+##### Monitoring
+
+`8deffdd7-8585-48a2-bda7-46942c0d014d`
+
+```text
+Monitoring {{Monitoring+?:SpO2|EKG|NIBP}} angelegt.
+```
+
+##### Venenzugang
+
+`5479b531-9eca-4e22-82bc-24bec2f2ea7e`
+
+```text
+Venenzugang und Medikamente:
+{{Aufklärung:*Patient wurde über mögliche Folgen des Zuganges sowie des zu gebenden Medikamentes aufgeklärt und ist mit der Maßnahme einverstanden.|Aufklärung nicht möglich, da Patient nicht ansprechbar.}}
+Größe: {{Größe Venflon:Venflon Blau|Venflon Pink|Venflon Grün|Venflon Orange|Venflon Grau}}, 
+Ort: {{Ort:Handrücken Links|Handrücken Rechts|Ellenbeuge Links|Ellenbeuge Rechts|Unterarm Links|Unterarm Rechts}}, 
+Krankheitsbild: {{Krankheitsbild?:@kb2}}, 
+Medikamente (Arzneimittelliste 2): {{Medikamente:@al2}}, 
+Dosis: {{Dosis?}}.
+```
+
+##### Medikamente Arzneimittelliste 1
+
+`58a82a55-4771-4420-8e4c-9f7a83fc0623`
+
+```text
+Medikamente nach Arzneimittelliste 1:
+{{Aufklärung:*Patient wurde über die Maßnahme sowie mögliche Folgen des zu gebenden Medikamentes aufgeklärt und ist mit der Maßnahme einverstanden.|Aufklärung nicht möglich, da Patient nicht ansprechbar.}}
+Krankheitsbild: {{Krankheitsbild?:@kb1}}, 
+Medikamente: {{Medikamente:@al1}}, 
+Dosis: {{Dosis?}}.
+```
+
+##### Medikamente Arzneimittelliste 2 (ohne Venenzugang)
+
+`d1a31d25-b137-4eee-a1ce-4197e8570d05`
+
+```text
+Medikamente nach Arzneimittelliste 2 (ohne Venenzugang):
+Venenzugang nicht möglich.
+{{Aufklärung:*Patient wurde über die Maßnahme sowie mögliche Folgen des zu gebenden Medikamentes aufgeklärt und ist mit der Maßnahme einverstanden.|Aufklärung nicht möglich, da Patient nicht ansprechbar.}}
+Krankheitsbild: {{Krankheitsbild?:@kb2}}, 
+Medikamente: {{Medikamente:@al2}}, 
+Dosis: {{Dosis?}}.
+```
+
+**Kategorie Verlauf**
+
+##### Verlauf
+
+`0b3501ff-c095-467e-b5ac-d9b3fed2ff40`
+
+```text
+Verlauf: {{Zustand:*Pat. zeigt sich zu jeder Zeit stabil|Zustand gebessert|Zustand verschlechtert}}, {{Transport:*komplikationsloser Transport|Transport mit Komplikationen (siehe Freitext)}}, {{Übergabe:*Zustand unverändert bei Übergabe|Zustand gebessert bei Übergabe|Zustand verschlechtert bei Übergabe}}.
+```
+
+**Kategorie Transport**
+
+##### Transportverweigerung
+
+`6e0c99c7-403a-4d38-91ec-8f858759ec03`
+
+```text
+Pat. {{Entscheidung:lehnt den Transport nach ausführlicher Aufklärung über mögliche Folgen ab|wird nach ausführlicher Aufklärung über mögliche Folgen vor Ort belassen}}. Pat. geht selbstständig {{Geht selbstständig?:zum Hausarzt|ins Krankenhaus}}.
+```
+
+#### Auffälligkeiten (offen, Stand 2026-12-01)
+
+Mit dem App-Code (`fillTemplate`) durchgerechnet. Das sind Hinweise, keine Fehler, die das Senden verhindern. Fachliches entscheidet ein Mensch.
+
+| Baustein | Beobachtung | getippt (Beispiel) |
+|---|---|---|
+| C – Kreislauf | `Kreislauf` ist **Mehrfachauswahl** (`+`). „stabil“ und „instabil“ lassen sich gleichzeitig wählen. Vermutlich ist eine Einfachauswahl gemeint, eventuell mit „Schock“ als eigener Option. | `C – Kreislauf: stabil, instabil, Radialispuls …` |
+| E – Exposure | `Lagerung` ist Pflicht ohne Vorauswahl und steht ohne Beschriftung als eigener Satz. Bis zur Auswahl zeigt die Vorschau „… notwendig. .“ | `… Maßnahmen: Wärmeerhalt. Liegend, Knierolle.` |
+| E – Exposure | Vor „Maßnahmen:“ steht `, ` statt `. ` wie in den anderen ABCDE-Bausteinen. | `…, Messort tympanal, Maßnahmen: …` |
+| B – Belüftung | Option „Seitengleich“ mit großem S mitten im Satz. Die Option „Atemgeräusche“ bei Auskultation ist ohne Zusatz unklar. | `…, Brustkorbhebung: Seitengleich.` |
+| D – Neurologie | Fester Text „GCS siehe Auswertung“ verweist auf den eigenen Baustein GCS. Schmerz hier als **VAS**, in den eingebauten Vorlagen als **NRS**. | – |
+| A – Atemwege | `Atemwege` ist Pflicht ohne Vorauswahl (wie in den Vorlagen). `i-gel®`: Das ® wird beim Tippen entfernt. | `… Maßnahmen: i-gel Larynxmaske.` |
+| E – Ereignis | Kein Feld, Bindestrich `-` statt `–` im Text, kein Schlusspunkt. Kommt als Textblock ins Protokoll. | `E - Ereignis: Siehe Notfallgeschehen` |
+| Erster Eindruck | Windows-Zeilenenden (im SQL-Editor eingetragen). Die App gleicht sie aus, kein Handlungsbedarf. | – |
+| Presets | Nur „ABCDE mit Sampler“ enthält *Monitoring*. „ABCDE Mit Arzneimittellisten“ enthält *Venenzugang* (Liste 2) und *Liste 1*, aber nicht *Liste 2 ohne Venenzugang*. „Mit“ ist großgeschrieben. | – |
+| Team-Name | „Standart Textbausteine“ statt „Standard“. Umbenennen geht in der App (Team-Admin), IDs bleiben gleich. | – |
 
 ### 8.2 Eingebaute Vorlagen (`TEMPLATES`)
 
@@ -251,40 +487,42 @@ Nur in der Vorschau, ohne Konto und bei *Zurücksetzen*:
 - **Formulare:** Vitalparameter · Kurzbefund · Felder mit Tab füllen
 - dazu A–E aus den Vorlagen
 
-### 8.4 Arzneimittellisten (Startdaten aus den Migrationen)
+### 8.4 Arzneimittellisten (Datenbank)
 
-Quelle: Arzneimittelliste RD Tirol 2022, fachlich geprüft (Migrationen `…_arzneimittellisten*.sql`). In der Datenbank können App-Admins seither Einträge ergänzt oder geändert haben. Den aktuellen Stand liefert
+Quelle: Arzneimittelliste RD Tirol 2022, fachlich geprüft (Migrationen `…_arzneimittellisten*.sql`), gepflegt von den App-Admins in der App. Stand der Datenbank am 2026-12-01, alle Einträge freigegeben. Neu auslesen:
 
 ```sql
-select list, indication, name from public.drug_list_entries where approved order by list, indication, name;
+select list, indication, name, approved from public.drug_list_entries order by list, indication, name;
 ```
 
 **Liste 1** (`@al1` / `@kb1`)
 
 | Krankheitsbild | Medikamente |
 |---|---|
-| Schwere allergische Reaktion | EpiPen 0,3 mg i.m. · EpiPen 0,15 mg i.m. · Suprarenin 1 mg/ml i.m. |
-| Schwellung der oberen Atemwege | Suprarenin 1 mg/ml über Verneblermaske |
-| Akutes Koronarsyndrom | Aspro Classic 320 mg p.o. |
 | Akuter Bronchospasmus | Berodualin Inhalationslösung |
+| Akutes Koronarsyndrom | Aspro Classic 320 mg p.o. |
+| Bestehender zerebraler Krampfanfall | Midazolam 5 mg/ml nasal über MAD · Stesolid Rektiole ⚠ · Stesolid Rektiole 5 mg · Stesolid Rektiole 10 mg |
 | Fieber mit Krampfanfall bei Kindern | Paracetamol Supp. 125 mg rektal · Paracetamol Supp. 250 mg rektal |
-| Bestehender zerebraler Krampfanfall | Stesolid Rektiole 5 mg · Stesolid Rektiole 10 mg · Midazolam 5 mg/ml nasal über MAD |
+| Schwellung der oberen Atemwege | Suprarenin 1 mg/ml über Verneblermaske |
+| Schwere allergische Reaktion | EpiPen 0,15 mg i.m. · EpiPen 0,3 mg i.m. · Suprarenin 1 mg/ml i.m. |
 
 **Liste 2** (`@al2` / `@kb2`)
 
 | Krankheitsbild | Medikamente |
 |---|---|
-| Schwere allergische Reaktion | ELO-Mel isoton i.v. · Dibondrin 30 mg i.v. · Prednisolon i.v. |
 | Allergische Reaktion | Dibondrin 30 mg i.v. |
+| Atem-Kreislauf-Stillstand | Amiodaron 150 mg i.v. · Amiodaron 300 mg i.v. · Sedacoron 150 mg/3 ml i.v. ⚠ · Suprarenin 1 mg/ml i.v. |
+| Bestehender zerebraler Krampfanfall | Midazolam i.v. |
 | Hypoglykämie | Glucose 33 % i.v. |
 | Hypovolämie | ELO-Mel isoton i.v. |
-| Bestehender zerebraler Krampfanfall | Midazolam i.v. |
+| Schwere allergische Reaktion | Dibondrin 30 mg i.v. · ELO-Mel isoton i.v. · Prednisolon i.v. |
 | Starke Schmerzen | Paracetamol 10 mg/ml i.v. · Penthrox Inhaler |
-| Atem-Kreislauf-Stillstand | Suprarenin 1 mg/ml i.v. · Amiodaron 300 mg i.v. · Amiodaron 150 mg i.v. |
+
+⚠ **Doppelt (zu klären):** Die Korrektur-Migration `20261028200000_arzneimittellisten_korrektur.sql` hat „Stesolid Rektiole“ (ohne Dosis) durch 5 mg / 10 mg und „Sedacoron 150 mg/3 ml i.v.“ durch Amiodaron 300 mg / 150 mg ersetzt. Die alten Einträge löscht sie nur, wenn sie unverändert sind. In der Datenbank stehen sie noch, und zwar **unverändert** (Dosis wie in den Startdaten, am 2026-12-01 geprüft). Die beiden `delete`-Befehle der Korrektur sind also offenbar nicht gelaufen, oder die Startdaten-Migration wurde danach noch einmal ausgeführt. In der App erscheinen dadurch beide Varianten. Abhilfe: Die Korrektur-Migration noch einmal im SQL-Editor ausführen (sie ist wiederholbar) oder die zwei Einträge als App-Admin in der App löschen.
 
 ## 9. Ablauf im Chat (Checkliste für Claude)
 
-1. **Ist-Stand holen:** Abschnitt 8 lesen. Für den Standard-Bereich die Abfrage aus 8.1 (nur `SELECT`) oder einen Export vom Menschen verwenden.
+1. **Ist-Stand holen:** Abschnitt 8 lesen, bei Bedarf mit den Abfragen aus 8.1 und 8.4 auffrischen (Supabase-Connector, Projekt `kplefdmhbnztaelsslka`, nur `SELECT`). Ohne Connector: Export aus der App vom Menschen.
 2. **Ziel klären:** eigene, Team- oder Standard-Bausteine? Weg A, B, C oder D (Abschnitt 7)?
 3. **Entwurf zeigen**, je Baustein:
    - Titel, Kategorie und Text in einem Codeblock, zum direkten Einfügen
