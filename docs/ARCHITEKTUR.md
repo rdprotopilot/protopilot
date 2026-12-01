@@ -2,6 +2,8 @@
 
 Überblick für Entwickler: wie die Teile zusammenhängen, wo welche Daten liegen und worauf man bei Änderungen achten muss.
 
+Zum Schreiben von Bausteinen und Protokollvorlagen (Syntax, Schreibregeln, Bestand, Wege in die App) siehe [`BAUSTEINE.md`](BAUSTEINE.md).
+
 ```
 ┌──────────── Handy / Tablet ────────────┐        ┌──────── Supabase (Frankfurt) ────────┐
 │ Web-App (webapp/, GitHub Pages)        │ HTTPS  │ Auth (E-Mail + Passwort)             │

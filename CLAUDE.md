@@ -4,6 +4,8 @@ Dokumentationshilfe für den Rettungsdienst: Eine Web-App (Handy/iPad) schickt T
 
 **Zuerst lesen:** [`docs/ARCHITEKTUR.md`](docs/ARCHITEKTUR.md). Dort stehen Aufbau, Datenmodell, Synchronisation, Datenbank-Regeln, Bluetooth-Protokoll und bekannte Stolperfallen.
 
+**Bausteine und Protokollvorlagen (Presets) schreiben oder bearbeiten:** zuerst [`docs/BAUSTEINE.md`](docs/BAUSTEINE.md) lesen (Syntax, Schreibregeln, Ist-Stand, Wege in die App).
+
 ## Arbeitsweise im Team
 
 - **Wir sind mehrere** (zwei Personen, jeweils mit eigener Claude-Instanz). Vor jeder Arbeit `git pull` ausführen. Vor dem Pushen erneut holen und bei Bedarf rebasen.
