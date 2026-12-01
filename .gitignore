@@ -6,3 +6,5 @@ supabase/snippets/
 server/.env
 server/generated/
 server/backups/
+# Vorschau-Server des Skills brainstorming (lokal)
+.superpowers/

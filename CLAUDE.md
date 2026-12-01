@@ -20,10 +20,11 @@ Dokumentationshilfe für den Rettungsdienst: Eine Web-App (Handy/iPad) schickt T
 ## Skills (`.claude/skills/`)
 
 - `protopilot-bausteine`: eigener Skill für Bausteine und Presets (siehe oben).
-- Für die Infoseite `website/` und andere Oberflächen: `frontend-design` und `webapp-testing` aus [anthropics/skills](https://github.com/anthropics/skills) (Apache 2.0), `verification-before-completion` aus [obra/superpowers](https://github.com/obra/superpowers) (MIT). Die Lizenz liegt im jeweiligen Ordner. Die Dateien sind unverändert übernommen, damit sie sich später einfach aktualisieren lassen.
+- Für die Infoseite `website/` und andere Oberflächen: `frontend-design` und `webapp-testing` aus [anthropics/skills](https://github.com/anthropics/skills) (Apache 2.0), `brainstorming` und `verification-before-completion` aus [obra/superpowers](https://github.com/obra/superpowers) (MIT). Die Lizenz liegt im jeweiligen Ordner. Die Dateien sind unverändert übernommen, damit sie sich später einfach aktualisieren lassen.
 - Die Regeln in dieser Datei gehen den Skills vor:
   - `webapp-testing`: Prüfskripte mit Playwright für Node schreiben (wie in `tests/`), nicht mit Python.
   - `frontend-design`: Auf der Infoseite keine externen Schriften, Skripte oder Cookies (siehe `website/README.md`). Texte auf Deutsch.
+  - `brainstorming`: Entwurfsdokumente auf Deutsch unter `docs/entwuerfe/JJJJ-MM-TT-<thema>.md` statt `docs/superpowers/specs/`. Den dort genannten Folgeschritt `writing-plans` gibt es hier nicht: Nach dem genehmigten Entwurf direkt umsetzen, mit `frontend-design`, `webapp-testing` und `verification-before-completion`. Den Vorschau-Server („Visual Companion“) nur lokal nutzen; in Cloud-Sitzungen kann ihn niemand öffnen, Entwürfe dort als Artifact (private claude.ai-Seite) zeigen.
 
 ## Vor jedem Push
 
