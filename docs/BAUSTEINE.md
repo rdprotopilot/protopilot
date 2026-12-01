@@ -479,7 +479,7 @@ S – Symptome: {{Symptome?}}, A – Allergien: {{Allergien+?:keine bekannt|Peni
 `c6069e38-e4d3-4393-b73e-f4be7711abac`
 
 ```text
-Maßnahmen: {{Maßnahmen Wintersport+:*keine Maßnahmen erforderlich|Kühlung|Schienung|Vakuummatratze|Wundversorgung|Druckverband|steril abgedeckt|Wärmeerhalt}}. Pat. wird zur weiteren Abklärung {{Transportart:*sitzend|liegend|im Tragstuhl}} {{Transportziel:*zum Arzt|ins Krankenhaus}} gebracht. Pat. {{Krankenhaus abgelehnt?:lehnt den empfohlenen Transport ins Krankenhaus nach Aufklärung ab und wünscht den Transport zum Arzt}}.
+Maßnahmen: {{Maßnahmen Wintersport+:*keine Maßnahmen erforderlich|Kühlung|Schienung|Vakuummatratze|Wundversorgung|Druckverband|steril abgedeckt|Wärmeerhalt}}. Pat. {{Arzt/Sportclinic abgelehnt?:lehnt den empfohlenen Transport zum Arzt bzw. in die Sportclinic nach Aufklärung ab und wünscht den Transport ins Krankenhaus|lehnt den empfohlenen Transport zum Arzt bzw. in die Sportclinic wegen der Kosten der privaten Behandlung nach Aufklärung ab und wünscht den Transport ins Krankenhaus}}. Pat. wird zur weiteren Abklärung {{Transportart:*sitzend|liegend|im Tragstuhl}} {{Transportziel:*zum Arzt|in die Sportclinic|ins Krankenhaus}} gebracht.
 ```
 
 #### Änderungsprotokoll
@@ -515,6 +515,7 @@ Maßnahmen: {{Maßnahmen Wintersport+:*keine Maßnahmen erforderlich|Kühlung|Sc
 - SAMPLER: alle Punkte optional, „SAMPLER nicht abgefragt“ als letzte Option der Karte.
 - Pflicht im ganzen Preset: nur Verletzung und TNC.
 - *Wintersport – D*: GCS wie im Baustein „GCS“ mit Beschreibung und Punkten (Augen öffnen, Verbal, Motorisch, alle optional), die Summe rechnet die App (`GCS gesamt: … Punkte`). Vorher war es eine einfache Auswahl 15–3.
+- *Wintersport – Maßnahmen und Transport*: „Krankenhaus abgelehnt“ ersetzt durch **„Arzt/Sportclinic abgelehnt“** (optional, mit oder ohne Grund „wegen der Kosten der privaten Behandlung“), der Satz steht jetzt vor dem Transport. Neues Transportziel „in die Sportclinic“. Hintergrund: Bei Wintersportverletzungen wird der Arzt vor Ort empfohlen, der ist meist privat und nicht jeder hat eine passende Versicherung. Für die seltene Commotio ohne Krankenhaus gibt es keinen eigenen Satz mehr, dafür den Team-Baustein *Transportverweigerung*.
 
 #### Offene Fragen
 
