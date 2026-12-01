@@ -455,7 +455,7 @@ ABC: {{ABC?:*stabil|auffällig}}, A – Atemwege: {{Atemwege?:frei|gefährdet|ve
 `3d840a47-57d3-46b2-bc4d-95938c9cbb23`
 
 ```text
-D – Neurologie: {{D?:*stabil|auffällig}}, Bewusstsein: {{Bewusstsein?:wach und orientiert|wach, teilweise orientiert|desorientiert|somnolent|bewusstlos}}, GCS {{GCS?:15|14|13|12|11|10|9|8|7|6|5|4|3}}, Pupillen: {{Pupillen?:isokor, mittelweit und lichtreaktiv|anisokor|lichtstarr}}, Extremitäten: {{Extremitäten?:alle vier frei beweglich|eingeschränkt beweglich}}, {{Paresen?:keine Paresen|Paresen}}, {{Intoxikation?:keine Intoxikation|V.a. Intoxikation}}, BZ {{BZ?}} mg/dl. Bewusstlosigkeit {{Bewusstlosigkeit?:verneint|kurzzeitig|fraglich}}, Amnesie {{Amnesie?:verneint|vorhanden}}, {{Zeichen CC+?:Kopfschmerzen|Übelkeit|Erbrechen|Schwindel|Sehstörungen}}.
+D – Neurologie: {{D?:*stabil|auffällig}}, Bewusstsein: {{Bewusstsein?:wach und orientiert|wach, teilweise orientiert|desorientiert|somnolent|bewusstlos}}, GCS – Augen öffnen: {{Augen öffnen?:Spontan (4 Punkte)|auf Ansprache (3 Punkte)|auf Schmerzreiz (2 Punkte)|kein Öffnen (1 Punkt)}}, Verbal: {{Verbal?:orientiert (5 Punkte)|desorientiert (4 Punkte)|einzelne Worte (3 Punkte)|sinnlose Laute (2 Punkte)|keine (1 Punkt)}}, Motorisch: {{Motorisch?:auf Aufforderung (6 Punkte)|gezielte Bewegung (5 Punkte)|ungezielte Bewegung (4 Punkte)|Beugesynergismen (3 Punkte)|Strecksynergismen (2 Punkte)|keine (1 Punkt)}}, GCS gesamt: {{GCS?:=Summe}} Punkte, Pupillen: {{Pupillen?:isokor, mittelweit und lichtreaktiv|anisokor|lichtstarr}}, Extremitäten: {{Extremitäten?:alle vier frei beweglich|eingeschränkt beweglich}}, {{Paresen?:keine Paresen|Paresen}}, {{Intoxikation?:keine Intoxikation|V.a. Intoxikation}}, BZ {{BZ?}} mg/dl. Bewusstlosigkeit {{Bewusstlosigkeit?:verneint|kurzzeitig|fraglich}}, Amnesie {{Amnesie?:verneint|vorhanden}}, {{Zeichen CC+?:Kopfschmerzen|Übelkeit|Erbrechen|Schwindel|Sehstörungen}}.
 ```
 
 ##### Wintersport – E (Verletzung)
@@ -514,6 +514,7 @@ Maßnahmen: {{Maßnahmen Wintersport+:*keine Maßnahmen erforderlich|Kühlung|Sc
 - E: TNC ist Pflicht **ohne** Vorauswahl („durchgeführt“ soll nie aus Versehen im Protokoll stehen), optional „keine weiteren Verletzungen“.
 - SAMPLER: alle Punkte optional, „SAMPLER nicht abgefragt“ als letzte Option der Karte.
 - Pflicht im ganzen Preset: nur Verletzung und TNC.
+- *Wintersport – D*: GCS wie im Baustein „GCS“ mit Beschreibung und Punkten (Augen öffnen, Verbal, Motorisch, alle optional), die Summe rechnet die App (`GCS gesamt: … Punkte`). Vorher war es eine einfache Auswahl 15–3.
 
 #### Offene Fragen
 
