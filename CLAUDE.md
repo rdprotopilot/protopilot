@@ -17,6 +17,14 @@ Dokumentationshilfe für den Rettungsdienst: Eine Web-App (Handy/iPad) schickt T
 - Spezial-Agenten aus [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) (MIT): `frontend-developer`, `ui-designer`, `ux-architect`, `security-auditor-ki-code`, `privacy-engineer`, `code-reviewer`, `technical-writer`, `minimal-change-engineer`. Der Agent `embedded-firmware-engineer` liegt im Repository `rdprotopilot/firmware`.
 - Nur einsetzen, wenn ein Mensch danach fragt. Die Regeln in dieser Datei gehen den Agenten vor (z. B. Vanilla JS statt React, deutsche Texte).
 
+## Skills (`.claude/skills/`)
+
+- `protopilot-bausteine`: eigener Skill für Bausteine und Presets (siehe oben).
+- Für die Infoseite `website/` und andere Oberflächen: `frontend-design` und `webapp-testing` aus [anthropics/skills](https://github.com/anthropics/skills) (Apache 2.0), `verification-before-completion` aus [obra/superpowers](https://github.com/obra/superpowers) (MIT). Die Lizenz liegt im jeweiligen Ordner. Die Dateien sind unverändert übernommen, damit sie sich später einfach aktualisieren lassen.
+- Die Regeln in dieser Datei gehen den Skills vor:
+  - `webapp-testing`: Prüfskripte mit Playwright für Node schreiben (wie in `tests/`), nicht mit Python.
+  - `frontend-design`: Auf der Infoseite keine externen Schriften, Skripte oder Cookies (siehe `website/README.md`). Texte auf Deutsch.
+
 ## Vor jedem Push
 
 1. **Tests:** `cd tests && npm run db:start && npm test`. Alles muss grün sein. Ohne Docker mindestens `npm run test:offline`.
