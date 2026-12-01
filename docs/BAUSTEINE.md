@@ -449,6 +449,7 @@ Pat. {{Entscheidung:lehnt den Transport nach ausführlicher Aufklärung über m�
 - Monitoring in allen drei Presets: neu in „ABCDE mit Arzneimittellisten“ und „ABCDE Belassung/Transportverweigerung“, jeweils nach TNC
 - Entscheidungen: Schmerzskala überall NRS (in der Datenbank kommt „VAS“ nirgends mehr vor). Die Presets bleiben je Arzneimittelliste getrennt, „Liste 2 (ohne Venenzugang)“ kommt nicht zusätzlich in „ABCDE mit Arzneimittellisten“. „GCS siehe Auswertung“ in D – Neurologie bleibt.
 - Eingebaute Vorlage „B – Belüftung“ (`TEMPLATES` in `webapp/compose.js`) ebenfalls ohne Auskultation, App-Version 0.48
+- Eigene Kopien der alten Vorlage B bei 5 Benutzern: Auskultation ebenfalls entfernt (nur dieser Teil, sonst unverändert). In der Datenbank enthält kein Baustein mehr eine Auskultation.
 
 #### Offene Fragen
 
