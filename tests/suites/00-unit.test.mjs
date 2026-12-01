@@ -13,8 +13,8 @@ export default async function (t) {
 
     // Leere Abschnitte fallen weg, Satzzeichen bleiben
     const B = tpl('B – Bel');
-    eq(fillTemplate(B, initialValues(B)), 'B – Belüftung: Atmung unauffällig, Auskultation seitengleich, vesikulär. Maßnahmen: keine Maßnahmen erforderlich.', 'Leere Messwerte fallen weg');
-    eq(fillTemplate(B, { ...initialValues(B), AF: '18', SpO2: '96' }), 'B – Belüftung: Atmung unauffällig, AF 18/min, SpO2 96 %, Auskultation seitengleich, vesikulär. Maßnahmen: keine Maßnahmen erforderlich.', 'Messwerte eingesetzt');
+    eq(fillTemplate(B, initialValues(B)), 'B – Belüftung: Atmung unauffällig. Maßnahmen: keine Maßnahmen erforderlich.', 'Leere Messwerte fallen weg');
+    eq(fillTemplate(B, { ...initialValues(B), AF: '18', SpO2: '96' }), 'B – Belüftung: Atmung unauffällig, AF 18/min, SpO2 96 %. Maßnahmen: keine Maßnahmen erforderlich.', 'Messwerte eingesetzt');
     eq(fillTemplate(tpl('Vital'), { HF: '80' }), 'HF 80/min', 'Nur ein Vitalwert');
     eq(fillTemplate(tpl('Schmerz'), { NRS: '5' }), 'Schmerz NRS 5/10.', 'Satzende bleibt erhalten');
     eq(fillTemplate('{{Feld 1}}{TAB}{{Feld 2}}', { 'Feld 2': 'x' }), '{TAB}x', 'Platzhalter bleiben stehen');

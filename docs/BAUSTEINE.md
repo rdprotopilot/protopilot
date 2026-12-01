@@ -447,13 +447,12 @@ Pat. {{Entscheidung:lehnt den Transport nach ausführlicher Aufklärung über m�
 **2026-12-01, zweiter Schritt:**
 - B – Belüftung: Auskultation entfernt (macht im Rettungsdienst in der Regel nur der Arzt)
 - Monitoring in allen drei Presets: neu in „ABCDE mit Arzneimittellisten“ und „ABCDE Belassung/Transportverweigerung“, jeweils nach TNC
-- Entscheidungen: Schmerzskala überall NRS (in der Datenbank kommt „VAS“ nirgends mehr vor). Die Presets bleiben je Arzneimittelliste getrennt, „Liste 2 (ohne Venenzugang)“ kommt nicht zusätzlich in „ABCDE mit Arzneimittellisten“.
+- Entscheidungen: Schmerzskala überall NRS (in der Datenbank kommt „VAS“ nirgends mehr vor). Die Presets bleiben je Arzneimittelliste getrennt, „Liste 2 (ohne Venenzugang)“ kommt nicht zusätzlich in „ABCDE mit Arzneimittellisten“. „GCS siehe Auswertung“ in D – Neurologie bleibt.
+- Eingebaute Vorlage „B – Belüftung“ (`TEMPLATES` in `webapp/compose.js`) ebenfalls ohne Auskultation, App-Version 0.48
 
 #### Offene Fragen
 
-| Was | Frage |
-|---|---|
-| D – Neurologie | Fester Text „GCS siehe Auswertung“ verweist auf den eigenen Baustein GCS. So lassen? |
+Keine.
 
 ### 8.2 Eingebaute Vorlagen (`TEMPLATES`)
 
@@ -463,7 +462,7 @@ Vollständiger Text in `webapp/compose.js`. Übersicht (opt. = optional, sonst P
 |---|---|---|
 | ABCDE | c – Kritische Blutung | Kritische Blutung (Auswahl), HWS (Auswahl), Maßnahmen c (Mehrfach) |
 | ABCDE | A – Atemwege | Atemwege (Auswahl), Maßnahmen A (Mehrfach) |
-| ABCDE | B – Belüftung | Atmung (Auswahl), AF (Zahl), SpO2 (Zahl), Auskultation (Auswahl), Maßnahmen B (Mehrfach) |
+| ABCDE | B – Belüftung | Atmung (Auswahl), AF (Zahl), SpO2 (Zahl), Maßnahmen B (Mehrfach) |
 | ABCDE | C – Kreislauf | Kreislauf (Auswahl), RR (Text), HF (Zahl), Rekap (Auswahl), Haut (Auswahl), Maßnahmen C (Mehrfach) |
 | ABCDE | D – Neurologie | GCS (Auswahl), Pupillen (Auswahl), BZ (Zahl), FAST (Auswahl), Maßnahmen D (Mehrfach) |
 | ABCDE | E – Exposure | Befund E (Auswahl), Temp (Zahl), Maßnahmen E (Mehrfach) |
