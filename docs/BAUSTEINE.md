@@ -215,8 +215,8 @@ order by i.kind, i.sort;
 #### Protokollvorlagen (Presets)
 
 - **ABCDE mit Sampler** (`93609358-e01b-4a6e-82af-abd477ff070c`), 18 Bausteine: Erster Eindruck → c – Kritische Blutung → A – Atemwege → B – Belüftung → C – Kreislauf → D – Neurologie → GCS → E – Exposure → TNC – Traumacheck → Monitoring → S – Symptome → A – Allergien → M – Medikation → P – Patientengeschichte → L – Letzte Mahlzeit → E – Ereignis → R – Risikofaktoren → Verlauf
-- **ABCDE mit Arzneimittellisten** (`492e202d-bde7-4722-9b5b-95688a0630a5`), 19 Bausteine: Erster Eindruck → c – Kritische Blutung → A – Atemwege → B – Belüftung → C – Kreislauf → D – Neurologie → GCS → E – Exposure → TNC – Traumacheck → S – Symptome → A – Allergien → M – Medikation → P – Patientengeschichte → L – Letzte Mahlzeit → E – Ereignis → R – Risikofaktoren → Venenzugang → Medikamente Arzneimittelliste 1 → Verlauf
-- **ABCDE Belassung/Transportverweigerung** (`85e81f9b-5fde-4e24-a801-8800ded6a1ae`), 17 Bausteine: Erster Eindruck → c – Kritische Blutung → A – Atemwege → B – Belüftung → C – Kreislauf → D – Neurologie → GCS → E – Exposure → TNC – Traumacheck → S – Symptome → A – Allergien → M – Medikation → P – Patientengeschichte → L – Letzte Mahlzeit → E – Ereignis → R – Risikofaktoren → Transportverweigerung
+- **ABCDE mit Arzneimittellisten** (`492e202d-bde7-4722-9b5b-95688a0630a5`), 20 Bausteine: Erster Eindruck → c – Kritische Blutung → A – Atemwege → B – Belüftung → C – Kreislauf → D – Neurologie → GCS → E – Exposure → TNC – Traumacheck → Monitoring → S – Symptome → A – Allergien → M – Medikation → P – Patientengeschichte → L – Letzte Mahlzeit → E – Ereignis → R – Risikofaktoren → Venenzugang → Medikamente Arzneimittelliste 1 → Verlauf
+- **ABCDE Belassung/Transportverweigerung** (`85e81f9b-5fde-4e24-a801-8800ded6a1ae`), 18 Bausteine: Erster Eindruck → c – Kritische Blutung → A – Atemwege → B – Belüftung → C – Kreislauf → D – Neurologie → GCS → E – Exposure → TNC – Traumacheck → Monitoring → S – Symptome → A – Allergien → M – Medikation → P – Patientengeschichte → L – Letzte Mahlzeit → E – Ereignis → R – Risikofaktoren → Transportverweigerung
 
 #### Bausteine (22)
 
@@ -243,7 +243,7 @@ A – Atemwege: {{Atemwege:frei und sicher|gefährdet|verlegt}}, {{Rötung/Schwe
 `67a3e194-3b7a-489f-9c1d-a62152e791f6`
 
 ```text
-B – Belüftung: Atmung {{Atmung:*unauffällig|Dyspnoe|Tachypnoe|Bradypnoe|Apnoe|Hyperventilation}}, {{Zyanose:*keine Zyanose|Zyanose}}, AF {{AF?:#}}/min, Atemtiefe {{Atemtiefe:*normal|flach|vertieft}}, SpO2 {{SpO2?:#}} %, {{mit/ohne O2?:mit O2|ohne O2}}, Auskultation {{Auskultation?:seitengleich, vesikulär|abgeschwächt links|abgeschwächt rechts|Spastik|Rasselgeräusche|Atemgeräusche}}, {{Atemhilfsmuskulatur:*kein Einsatz der Atemhilfsmuskulatur|Einsatz der Atemhilfsmuskulatur}}, Brustkorbhebung: {{Brustkorbhebung:*seitengleich|nur linke Seite|nur rechte Seite}}. Maßnahmen: {{Maßnahmen B+:*keine Interventionen notwendig|O2-Gabe|assistierte Beatmung|kontrollierte Beatmung}}.
+B – Belüftung: Atmung {{Atmung:*unauffällig|Dyspnoe|Tachypnoe|Bradypnoe|Apnoe|Hyperventilation}}, {{Zyanose:*keine Zyanose|Zyanose}}, AF {{AF?:#}}/min, Atemtiefe {{Atemtiefe:*normal|flach|vertieft}}, SpO2 {{SpO2?:#}} %, {{mit/ohne O2?:mit O2|ohne O2}}, {{Atemhilfsmuskulatur:*kein Einsatz der Atemhilfsmuskulatur|Einsatz der Atemhilfsmuskulatur}}, Brustkorbhebung: {{Brustkorbhebung:*seitengleich|nur linke Seite|nur rechte Seite}}. Maßnahmen: {{Maßnahmen B+:*keine Interventionen notwendig|O2-Gabe|assistierte Beatmung|kontrollierte Beatmung}}.
 ```
 
 ##### C – Kreislauf
@@ -444,14 +444,16 @@ Pat. {{Entscheidung:lehnt den Transport nach ausführlicher Aufklärung über m�
 - Team „Standart Textbausteine“ → „Standard Textbausteine“
 - Arzneimittellisten: alte Einträge „Stesolid Rektiole“ (Liste 1) und „Sedacoron 150 mg/3 ml i.v.“ (Liste 2) gelöscht, siehe 8.4
 
+**2026-12-01, zweiter Schritt:**
+- B – Belüftung: Auskultation entfernt (macht im Rettungsdienst in der Regel nur der Arzt)
+- Monitoring in allen drei Presets: neu in „ABCDE mit Arzneimittellisten“ und „ABCDE Belassung/Transportverweigerung“, jeweils nach TNC
+- Entscheidungen: Schmerzskala überall NRS (in der Datenbank kommt „VAS“ nirgends mehr vor). Die Presets bleiben je Arzneimittelliste getrennt, „Liste 2 (ohne Venenzugang)“ kommt nicht zusätzlich in „ABCDE mit Arzneimittellisten“.
+
 #### Offene Fragen
 
 | Was | Frage |
 |---|---|
-| B – Belüftung | Was meint die Option „Atemgeräusche“ bei Auskultation (z. B. „kein Atemgeräusch“)? |
 | D – Neurologie | Fester Text „GCS siehe Auswertung“ verweist auf den eigenen Baustein GCS. So lassen? |
-| Presets | *Monitoring* nur in „ABCDE mit Sampler“. Auch in die anderen beiden? (Fällt weg, wenn nichts gewählt ist.) |
-| Preset „ABCDE mit Arzneimittellisten“ | *Liste 2 (ohne Venenzugang)* fehlt. Aufnehmen? Dann müsste man im Einsatz eine der beiden Medikamenten-Karten entfernen, weil beide Pflichtfelder haben. |
 
 ### 8.2 Eingebaute Vorlagen (`TEMPLATES`)
 
