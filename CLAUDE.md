@@ -4,7 +4,7 @@ Dokumentationshilfe für den Rettungsdienst: Eine Web-App (Handy/iPad) schickt T
 
 **Zuerst lesen:** [`docs/ARCHITEKTUR.md`](docs/ARCHITEKTUR.md). Dort stehen Aufbau, Datenmodell, Synchronisation, Datenbank-Regeln, Bluetooth-Protokoll und bekannte Stolperfallen.
 
-**Bausteine und Protokollvorlagen (Presets) schreiben oder bearbeiten:** zuerst [`docs/BAUSTEINE.md`](docs/BAUSTEINE.md) lesen (Syntax, Schreibregeln, Ist-Stand, Wege in die App).
+**Bausteine und Protokollvorlagen (Presets) schreiben oder bearbeiten:** zuerst [`docs/BAUSTEINE.md`](docs/BAUSTEINE.md) lesen (Syntax, Schreibregeln, Ist-Stand, Wege in die App). Den Ablauf beschreibt der Skill `protopilot-bausteine` (`.claude/skills/`), jeder Entwurf wird mit `node tools/baustein-check.mjs` geprüft.
 
 ## Arbeitsweise im Team
 

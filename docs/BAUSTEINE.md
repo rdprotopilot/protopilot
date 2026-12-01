@@ -597,15 +597,27 @@ select list, indication, name, approved from public.drug_list_entries order by l
 
 ## 9. Ablauf im Chat (Checkliste für Claude)
 
+Den vollständigen Ablauf mit SQL-Vorlagen und Fallstricken enthält der Projekt-Skill **`protopilot-bausteine`** (`.claude/skills/protopilot-bausteine/SKILL.md`). Claude Code lädt ihn automatisch, wenn es um Bausteine oder Presets geht.
+
+**Prüfwerkzeug** `tools/baustein-check.mjs`: rechnet Bausteine mit dem echten App-Code (`fillTemplate` aus `webapp/compose.js`, Zeichenprüfung aus `webapp/app.js`) durch, ohne Browser und ohne Datenbank. Es zeigt Felder, den getippten Text (Vorauswahl, Minimal, Alles, eigene Werte) und die md5-Prüfsumme und meldet Reste wie „Lagerung: .“, doppelte Leerzeichen, uneinheitliche Feldnamen und Zeichen, die der Dongle nicht tippt (Exit-Code 1 bei Fehlern).
+
+```bash
+node tools/baustein-check.mjs "Pat. {{Bewusstsein:*wach|somnolent}}."   # ein Text
+node tools/baustein-check.mjs --werte '{"AF":"18"}' "AF {{AF:#}}/min"     # mit eigenen Werten
+node tools/baustein-check.mjs --json entwurf.json                          # Liste, Datenbank-Zeilen oder Sicherung
+node tools/baustein-check.mjs --vorlagen                                   # alle eingebauten Vorlagen
+node tools/baustein-check.mjs --doku team.json                             # Markdown für Abschnitt 8.1
+```
+
 1. **Ist-Stand holen:** Abschnitt 8 lesen, bei Bedarf mit den Abfragen aus 8.1 und 8.4 auffrischen (Supabase-Connector, Projekt `kplefdmhbnztaelsslka`, nur `SELECT`). Ohne Connector: Export aus der App vom Menschen.
 2. **Ziel klären:** eigene, Team- oder Standard-Bausteine? Weg A, B, C oder D (Abschnitt 7)?
 3. **Entwurf zeigen**, je Baustein:
    - Titel, Kategorie und Text in einem Codeblock, zum direkten Einfügen
    - Feldliste (Name, Art, Pflicht/optional, Vorauswahl)
-   - getippter Text mit Vorauswahl und mit typischen Werten, nach den Regeln aus Abschnitt 5 (bei Zweifel mit `fillTemplate` aus `compose.js` prüfen)
+   - getippter Text mit Vorauswahl und mit typischen Werten, nach den Regeln aus Abschnitt 5 (mit `tools/baustein-check.mjs` geprüft, keine Fehler)
 4. **Medizinisches** (Optionen, Scores, Dosierungen, Maßnahmen) als „fachlich prüfen“ kennzeichnen. Keine Medikamentenlisten erfinden.
 5. **Ausliefern** über den vereinbarten Weg. In die echte Datenbank schreibt Claude nur auf ausdrückliche Bitte und nach Bestätigung des genauen SQL (`CLAUDE.md`).
    - SQL zum Ausführen immer **vollständig** zeigen, nie mit `…` gekürzt: Menschen kopieren es in den SQL-Editor. Eine Kurzfassung nur als Tabelle „vorher/nachher“ zeigen, nicht als SQL-Block.
    - Änderungen an Bausteinen mit `md5(body) = '<gelesener Stand>'` absichern, alles in **einer** Anweisung (alles oder nichts), vorher Trockenlauf mit `SELECT`, danach Prüfsummen vergleichen.
-   - Danach Abschnitt 8 aktualisieren (Bestand + Änderungsprotokoll).
+   - Danach Abschnitt 8 aktualisieren (Bestand mit `--doku`, Änderungsprotokoll).
 6. **Diese Datei aktualisieren**, wenn sich Bestand oder Regeln ändern (Abschnitt 8 mit Datum).

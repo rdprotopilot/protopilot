@@ -51,6 +51,7 @@ In jeder Testreihe gelten als Fehler: JavaScript-Ausnahmen im Browser und Text �
 | Datei | Prüft |
 |---|---|
 | `00-unit` | Kernfunktionen direkt im Browser: Feld-Syntax, Leerfeld-Regel, Kodierung für den Dongle, Datenbank-Suche, Sprachbefehle |
+| `02-baustein-check` | Prüfwerkzeug `tools/baustein-check.mjs`: gleicher Text wie im Browser, eingebaute Vorlagen ohne Reste, erkennt „Beschriftung: .“, doppelte Leerzeichen, Zeichen, `--json`/`--doku` |
 | `10-compose` | Protokoll, interaktive Bausteine, Pflichtfelder, Feld-Editor, Vorlagen, Senden an simulierten Dongle |
 | `12-gcs` | GCS-Vorlage: Summe der Punkte, nur gewählte Optionen im Text, Summenfeld im Feld-Editor |
 | `13-reihenfolge` | Baustein-Editor: Abschnitte per Ziehen und Pfeiltasten umsortieren, Zeichensetzung bleibt erhalten |
