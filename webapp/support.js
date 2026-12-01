@@ -12,6 +12,11 @@
 // "Was ist neu": Neuerungen fuer Benutzer pro Version, neueste zuerst.
 // Bei jeder Version mit sichtbaren Neuerungen hier einen Eintrag ergaenzen.
 const NEWS = [
+  { v: '0.49', items: [
+    'Neue Protokollvorlage „Wintersport“ für Ski-, Snowboard- und Rodelunfälle (Team „Standard Textbausteine“): Hergang, ABC, D, E mit TNC, SAMPLER, Monitoring, Maßnahmen und Transport, Verlauf. Pflicht sind nur Verletzung und TNC, der Rest ist vorausgewählt oder fällt leer weg.',
+    'ABC und D: „stabil“ mit einem Tipp oder bei „auffällig“ ausführlich, in D mit GCS (Augen, Verbal, Motorik, Summe) und den Zeichen einer Gehirnerschütterung. SAMPLER lässt sich als „nicht abgefragt“ dokumentieren.',
+    'Transport zum Arzt, in die Sportclinic oder ins Krankenhaus. Lehnt der Patient den empfohlenen Arzt bzw. die Sportclinic ab (z. B. wegen der Kosten der privaten Behandlung), gibt es dafür einen fertigen Satz.',
+    'Tipp für die Saison: Unter Bausteine → 📋 Protokollvorlagen bei „Wintersport“ den ☆ antippen, dann fügt der 📋-Knopf sie mit einem Tipp ein.'] },
   { v: '0.48', items: ['Vorlage „B – Belüftung“ ohne Auskultation: Die macht im Rettungsdienst in der Regel nur der Arzt. Gilt für Bausteine, die neu aus den Vorlagen übernommen werden.'] },
   { v: '0.47', items: ['Behoben: Im Theme Liquid Glass stand auf dem iPad in Dialogen (z. B. „Krankheit hinzufügen“) der Text bzw. der Cursor neben dem Eingabefeld. Dialoge sind dort jetzt fast deckend statt gläsern.'] },
   { v: '0.46', items: ['Arzneimittellisten: Dosierung und Hinweise (z. B. Kontraindikationen) dürfen jetzt bis 2000 Zeichen lang sein, Zeilenumbrüche bleiben erhalten. Neu ist ein Link für mehr Infos, z. B. ins Medikamentenlexikon, der in der Datenbank und im Baustein erscheint.'] },

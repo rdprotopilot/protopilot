@@ -516,6 +516,7 @@ Maßnahmen: {{Maßnahmen Wintersport+:*keine Maßnahmen erforderlich|Kühlung|Sc
 - Pflicht im ganzen Preset: nur Verletzung und TNC.
 - *Wintersport – D*: GCS wie im Baustein „GCS“ mit Beschreibung und Punkten (Augen öffnen, Verbal, Motorisch, alle optional), die Summe rechnet die App (`GCS gesamt: … Punkte`). Vorher war es eine einfache Auswahl 15–3.
 - *Wintersport – Maßnahmen und Transport*: „Krankenhaus abgelehnt“ ersetzt durch **„Arzt/Sportclinic abgelehnt“** (optional, mit oder ohne Grund „wegen der Kosten der privaten Behandlung“), der Satz steht jetzt vor dem Transport. Neues Transportziel „in die Sportclinic“. Hintergrund: Bei Wintersportverletzungen wird der Arzt vor Ort empfohlen, der ist meist privat und nicht jeder hat eine passende Versicherung. Für die seltene Commotio ohne Krankenhaus gibt es keinen eigenen Satz mehr, dafür den Team-Baustein *Transportverweigerung*.
+- In der App unter „Was ist neu“ als **Version 0.49** angekündigt (`NEWS` in `webapp/support.js`).
 
 #### Offene Fragen
 
