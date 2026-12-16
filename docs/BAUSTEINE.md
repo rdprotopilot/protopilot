@@ -197,13 +197,13 @@ Für Bausteine, die jeder im Dialog *Vorlagen* übernehmen kann. Nur Bausteine, 
 
 ## 8. Ist-Stand
 
-**Stand: 2026-12-01, aus der echten Datenbank gelesen.** Bei Änderungen in der App veraltet dieser Abschnitt. Vor größeren Arbeiten neu holen (nur `SELECT`).
+**Stand: 2026-12-16, aus der echten Datenbank gelesen.** Bei Änderungen in der App veraltet dieser Abschnitt. Vor größeren Arbeiten neu holen (nur `SELECT`).
 
 Überblick der Datenbank: Standard-Bereich 0 Einträge · Team „Standard Textbausteine“ 28 Bausteine + 4 Protokollvorlagen · eigene Einträge der Benutzer 104 Bausteine + 24 alte Formulare. Eigene Bausteine sind persönliche Daten. Sie stehen nicht in dieser Datei, weil das Repository öffentlich ist, und werden nur auf Bitte des Besitzers gelesen.
 
 ### 8.1 Gemeinsame Bausteine: Team „Standard Textbausteine“
 
-Der **Standard-Bereich ist leer** (0 Einträge). Die gemeinsamen Bausteine liegen im Team **„Standard Textbausteine“** (`f587a775-c29f-4ccf-b94c-88c2a257aea2`, bis 2026-12-01 „Standart Textbausteine“). Neue Benutzer kommen automatisch in dieses Team (`app_settings.default_team`), es hat 9 Mitglieder. Ändern dürfen nur die Team-Admins. Der folgende Text ist der exakte Datenbankstand vom 2026-12-01 (per Prüfsumme verglichen).
+Der **Standard-Bereich ist leer** (0 Einträge). Die gemeinsamen Bausteine liegen im Team **„Standard Textbausteine“** (`f587a775-c29f-4ccf-b94c-88c2a257aea2`, bis 2026-12-01 „Standart Textbausteine“). Neue Benutzer kommen automatisch in dieses Team (`app_settings.default_team`), es hat 9 Mitglieder. Ändern dürfen nur die Team-Admins. Der folgende Text ist der exakte Datenbankstand vom 2026-12-16 (per Prüfsumme verglichen).
 
 Neu auslesen (nur lesen):
 
@@ -219,7 +219,7 @@ order by i.kind, i.sort;
 - **ABCDE mit Sampler** (`93609358-e01b-4a6e-82af-abd477ff070c`), 18 Bausteine: Erster Eindruck → c – Kritische Blutung → A – Atemwege → B – Belüftung → C – Kreislauf → D – Neurologie → GCS → E – Exposure → TNC – Traumacheck → Monitoring → S – Symptome → A – Allergien → M – Medikation → P – Patientengeschichte → L – Letzte Mahlzeit → E – Ereignis → R – Risikofaktoren → Verlauf
 - **ABCDE mit Arzneimittellisten** (`492e202d-bde7-4722-9b5b-95688a0630a5`), 20 Bausteine: Erster Eindruck → c – Kritische Blutung → A – Atemwege → B – Belüftung → C – Kreislauf → D – Neurologie → GCS → E – Exposure → TNC – Traumacheck → Monitoring → S – Symptome → A – Allergien → M – Medikation → P – Patientengeschichte → L – Letzte Mahlzeit → E – Ereignis → R – Risikofaktoren → Venenzugang → Medikamente Arzneimittelliste 1 → Verlauf
 - **ABCDE Belassung/Transportverweigerung** (`85e81f9b-5fde-4e24-a801-8800ded6a1ae`), 18 Bausteine: Erster Eindruck → c – Kritische Blutung → A – Atemwege → B – Belüftung → C – Kreislauf → D – Neurologie → GCS → E – Exposure → TNC – Traumacheck → Monitoring → S – Symptome → A – Allergien → M – Medikation → P – Patientengeschichte → L – Letzte Mahlzeit → E – Ereignis → R – Risikofaktoren → Transportverweigerung
-- **Wintersport** (`07644c92-8ace-4e57-8791-ab6556c43f33`), 8 Bausteine: Wintersport – Hergang → Wintersport – ABC → Wintersport – D → Wintersport – E (Verletzung) → Wintersport – SAMPLER → Monitoring → Wintersport – Maßnahmen und Transport → Verlauf
+- **Wintersport** (`07644c92-8ace-4e57-8791-ab6556c43f33`), 8 Bausteine: Wintersport – Hergang → Wintersport – ABC → Wintersport – D → Wintersport – E → Wintersport – SAMPLER → Monitoring → Wintersport – Maßnahmen und Transport → Verlauf
 
 #### Bausteine (28)
 
@@ -440,7 +440,7 @@ Pat. {{Entscheidung:lehnt den Transport nach ausführlicher Aufklärung über m�
 `a9443177-1f3a-4927-8960-aa684b2f6d82`
 
 ```text
-Pat. ist beim {{Sportart:*Skifahren|Snowboarden|Rodeln|Skitourengehen}} {{Hergang:*gestürzt|mit einer anderen Person zusammengestoßen|gegen ein Hindernis geprallt}}, {{Helm?:mit Helm|ohne Helm}}, Unfallzeit ca. {{Unfallzeit?}} Uhr. Übernahme {{Übernahme?:von der Pistenrettung an der Talstation|von der Pistenrettung|an der Talstation|im Skigebiet|in der Unterkunft}}.
+Pat. ist beim {{Sportart:*Skifahren|Snowboarden|Rodeln|Skitourengehen}} {{Hergang:*gestürzt|mit einer anderen Person zusammengestoßen|gegen ein Hindernis geprallt}}, {{Helm?:mit Helm|ohne Helm}}, Unfallzeit ca. {{Unfallzeit?}} Uhr. Verletzungsmuster: {{Verletzungsmuster+:Knieverletzung|Rückenverletzung|V.a. Commotio cerebri|Schnittwunde|Hüftverletzung|Schulterverletzung|Prellung}}. Übernahme {{Übernahme?:von der Pistenrettung an der Talstation|von der Pistenrettung|an der Talstation|im Skigebiet|in der Unterkunft}}.
 ```
 
 ##### Wintersport – ABC
@@ -459,12 +459,12 @@ ABC: {{ABC?:*stabil|auffällig}}, A – Atemwege: {{Atemwege?:frei|gefährdet|ve
 D – Neurologie: {{D?:*stabil|auffällig}}, Bewusstsein: {{Bewusstsein?:wach und orientiert|wach, teilweise orientiert|desorientiert|somnolent|bewusstlos}}, GCS – Augen öffnen: {{Augen öffnen?:Spontan (4 Punkte)|auf Ansprache (3 Punkte)|auf Schmerzreiz (2 Punkte)|kein Öffnen (1 Punkt)}}, Verbal: {{Verbal?:orientiert (5 Punkte)|desorientiert (4 Punkte)|einzelne Worte (3 Punkte)|sinnlose Laute (2 Punkte)|keine (1 Punkt)}}, Motorisch: {{Motorisch?:auf Aufforderung (6 Punkte)|gezielte Bewegung (5 Punkte)|ungezielte Bewegung (4 Punkte)|Beugesynergismen (3 Punkte)|Strecksynergismen (2 Punkte)|keine (1 Punkt)}}, GCS gesamt: {{GCS?:=Summe}} Punkte, Pupillen: {{Pupillen?:isokor, mittelweit und lichtreaktiv|anisokor|lichtstarr}}, Extremitäten: {{Extremitäten?:alle vier frei beweglich|eingeschränkt beweglich}}, {{Paresen?:keine Paresen|Paresen}}, {{Intoxikation?:keine Intoxikation|V.a. Intoxikation}}, BZ {{BZ?}} mg/dl. Bewusstlosigkeit {{Bewusstlosigkeit?:verneint|kurzzeitig|fraglich}}, Amnesie {{Amnesie?:verneint|vorhanden}}, {{Zeichen CC+?:Kopfschmerzen|Übelkeit|Erbrechen|Schwindel|Sehstörungen}}.
 ```
 
-##### Wintersport – E (Verletzung)
+##### Wintersport – E
 
 `6f4e8dc4-e356-4135-bc33-2b4fb4914732`
 
 ```text
-E – Verletzung: {{Verletzung+:Knieverletzung|Rückenverletzung|V.a. Commotio cerebri|Schnittwunde|Hüftverletzung|Schulterverletzung|Prellung}}, Seite: {{Seite?:links|rechts|beidseits}}, Lokalisation: {{Lokalisation?}}, Befund: {{Befund+?:Schmerzen|Schwellung|Fehlstellung|Instabilität|Bewegungseinschränkung|nicht belastbar|Prellmarke|Blutung}}, DMS: {{DMS?:intakt|eingeschränkt}}, Schmerz NRS {{NRS?:0|1|2|3|4|5|6|7|8|9|10}}. TNC: {{TNC:durchgeführt|nicht durchgeführt}}, {{Weitere Verletzungen?:keine weiteren Verletzungen|weitere Verletzungen (siehe Freitext)}}.
+E – Exposure: TNC {{TNC:durchgeführt|nicht durchgeführt}}, {{Weitere Verletzungen?:keine weiteren Verletzungen|weitere Verletzungen (siehe Freitext)}}. Befund: {{Befund+?:Schmerzen|Schwellung|Fehlstellung|Instabilität|Bewegungseinschränkung|nicht belastbar|Prellmarke|Blutung}}, Seite: {{Seite?:links|rechts|beidseits}}, Lokalisation: {{Lokalisation?}}, DMS: {{DMS?:intakt|eingeschränkt}}, Schmerz NRS {{NRS?:0|1|2|3|4|5|6|7|8|9|10}}.
 ```
 
 ##### Wintersport – SAMPLER
@@ -472,7 +472,14 @@ E – Verletzung: {{Verletzung+:Knieverletzung|Rückenverletzung|V.a. Commotio c
 `3effe123-2c57-4df4-ad8a-a242548f9c06`
 
 ```text
-S – Symptome: {{Symptome?}}, A – Allergien: {{Allergien+?:keine bekannt|Penicillin|Pflaster|Latex|Kontrastmittel|Gräser}}, M – Dauermedikation: {{Dauermedikation?:@med}}, P – Vorerkrankungen: {{Vorerkrankungen?:@dx}}, L – Letzte Mahlzeit: {{Letzte Mahlzeit?}}, E – Ereignis: {{Ereignis?:siehe Hergang}}, R – Risikofaktoren: {{Risikofaktoren+?:keine bekannt|Rauchen|Diabetes|Hypertonie|Adipositas|Schwangerschaft}}, SAMPLER {{SAMPLER?:nicht abgefragt}}.
+S – Symptome: {{Symptome?}}, 
+A – Allergien: {{Allergien+?:keine bekannt|Penicillin|Pflaster|Latex|Kontrastmittel|Gräser}}, 
+M – Dauermedikation: {{Dauermedikation?:@med}}, 
+P – Vorerkrankungen: {{Vorerkrankungen?:@dx}}, 
+L – Letzte Mahlzeit: {{Letzte Mahlzeit?}}, 
+E – Ereignis: {{Ereignis?:siehe Hergang}}, 
+R – Risikofaktoren: {{Risikofaktoren+?:keine bekannt|Rauchen|Diabetes|Hypertonie|Adipositas|Schwangerschaft}}, 
+SAMPLER {{SAMPLER?:nicht abgefragt}}.
 ```
 
 ##### Wintersport – Maßnahmen und Transport
@@ -518,6 +525,12 @@ Maßnahmen: {{Maßnahmen Wintersport+:*keine Maßnahmen erforderlich|Kühlung|Sc
 - *Wintersport – D*: GCS wie im Baustein „GCS“ mit Beschreibung und Punkten (Augen öffnen, Verbal, Motorisch, alle optional), die Summe rechnet die App (`GCS gesamt: … Punkte`). Vorher war es eine einfache Auswahl 15–3.
 - *Wintersport – Maßnahmen und Transport*: „Krankenhaus abgelehnt“ ersetzt durch **„Arzt/Sportclinic abgelehnt“** (optional, mit oder ohne Grund „wegen der Kosten der privaten Behandlung“), der Satz steht jetzt vor dem Transport. Neues Transportziel „in die Sportclinic“. Hintergrund: Bei Wintersportverletzungen wird der Arzt vor Ort empfohlen, der ist meist privat und nicht jeder hat eine passende Versicherung. Für die seltene Commotio ohne Krankenhaus gibt es keinen eigenen Satz mehr, dafür den Team-Baustein *Transportverweigerung*.
 - In der App unter „Was ist neu“ als **Version 0.49** angekündigt (`NEWS` in `webapp/support.js`).
+
+**2026-12-16, Wintersport: Verletzungsmuster und SAMPLER untereinander:**
+- *Wintersport – Hergang*: neues Pflichtfeld **Verletzungsmuster** (die bisherige Auswahl „Verletzung“ aus E), damit man beim Lesen sofort den Überblick hat: „… gestürzt, mit Helm. Verletzungsmuster: Knieverletzung. Übernahme …“.
+- *Wintersport – E* (vorher „E (Verletzung)“): „E – Exposure: TNC …“ zuerst (Pflicht), danach optional die Details „Befund: …, Seite: …, Lokalisation: …, DMS: …, Schmerz NRS …“.
+- *Wintersport – SAMPLER*: jeder Buchstabe in einer eigenen Zeile (Zeilen enden mit `, `, leere Zeilen fallen weg), „SAMPLER nicht abgefragt“ als eigene letzte Zeile.
+- Dafür App-Version **0.50**: `fillTemplate` entfernt einen Zeilenumbruch am Textanfang, wenn die ersten Zeilen weggefallen sind (sonst wäre eine leere Zeile getippt worden). Angekündigt unter „Was ist neu“.
 
 #### Offene Fragen
 
