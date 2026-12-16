@@ -440,7 +440,7 @@ Pat. {{Entscheidung:lehnt den Transport nach ausführlicher Aufklärung über m�
 `a9443177-1f3a-4927-8960-aa684b2f6d82`
 
 ```text
-Pat. ist beim {{Sportart:*Skifahren|Snowboarden|Rodeln|Skitourengehen}} {{Hergang:*gestürzt|mit einer anderen Person zusammengestoßen|gegen ein Hindernis geprallt}}, {{Helm?:mit Helm|ohne Helm}}, Unfallzeit ca. {{Unfallzeit?}} Uhr. Verletzungsmuster: {{Verletzungsmuster+:Knieverletzung|Rückenverletzung|V.a. Commotio cerebri|Schnittwunde|Hüftverletzung|Schulterverletzung|Prellung}}. Übernahme {{Übernahme?:von der Pistenrettung an der Talstation|von der Pistenrettung|an der Talstation|im Skigebiet|in der Unterkunft}}.
+Pat. ist beim {{Sportart:*Skifahren|Snowboarden|Rodeln|Skitourengehen}} {{Hergang:*gestürzt|mit einer anderen Person zusammengestoßen|gegen ein Hindernis geprallt}} und hat sich dabei {{Verletzungsmuster+:eine Knieverletzung|eine Rückenverletzung|eine Kopfverletzung mit V.a. Commotio cerebri|eine Schnittwunde|eine Hüftverletzung|eine Schulterverletzung|eine Prellung}} zugezogen, Helm {{Helm?:getragen|nicht getragen}}, Unfallzeit ca. {{Unfallzeit?}} Uhr. Übernahme {{Übernahme?:von der Pistenrettung an der Talstation|von der Pistenrettung|an der Talstation|im Skigebiet|in der Unterkunft}}.
 ```
 
 ##### Wintersport – ABC
@@ -531,6 +531,7 @@ Maßnahmen: {{Maßnahmen Wintersport+:*keine Maßnahmen erforderlich|Kühlung|Sc
 - *Wintersport – E* (vorher „E (Verletzung)“): „E – Exposure: TNC …“ zuerst (Pflicht), danach optional die Details „Befund: …, Seite: …, Lokalisation: …, DMS: …, Schmerz NRS …“.
 - *Wintersport – SAMPLER*: jeder Buchstabe in einer eigenen Zeile (Zeilen enden mit `, `, leere Zeilen fallen weg), „SAMPLER nicht abgefragt“ als eigene letzte Zeile.
 - Dafür App-Version **0.50**: `fillTemplate` entfernt einen Zeilenumbruch am Textanfang, wenn die ersten Zeilen weggefallen sind (sonst wäre eine leere Zeile getippt worden). Angekündigt unter „Was ist neu“.
+- Danach: Das Verletzungsmuster steht im ersten Satz statt als eigener Satz „Verletzungsmuster: …“: „Pat. ist beim Skifahren gestürzt und hat sich dabei eine Knieverletzung zugezogen, Helm getragen.“ Die Optionen haben dafür einen Artikel („eine Knieverletzung“), die Commotio heißt „eine Kopfverletzung mit V.a. Commotio cerebri“, Helm „getragen / nicht getragen“ statt „mit / ohne Helm“.
 
 #### Offene Fragen
 
