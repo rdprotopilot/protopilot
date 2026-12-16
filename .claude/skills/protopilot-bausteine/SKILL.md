@@ -75,7 +75,7 @@ from public.items i join (values ('<id>'::uuid, '<md5>')) as v(id, soll) on i.id
 - **Satz nur aus beschrifteten optionalen Feldern:** Der letzte Abschnitt braucht etwas ohne Doppelpunkt (z. B. `…, SAMPLER {{SAMPLER?:nicht abgefragt}}.`), sonst bleibt bei leerer Karte die letzte Beschriftung stehen.
 - **Optionales Feld mitten im Satz zwischen Leerzeichen** (`wird {{Zweck?}} {{Ziel}} gebracht`) ergibt leer ein doppeltes Leerzeichen. Lösung: fester Text oder Option eines Pflichtfelds.
 - **Neuer Satz muss mit Großbuchstaben beginnen** (`. ` + Großbuchstabe trennt Sätze). Ein Satz, der mit `{{` beginnt, verschmilzt mit dem vorigen. Feste Wörter davor setzen (`Bewusstlosigkeit {{…}}`, `Pat. {{…}}.`).
-- **Zeilenumbrüche trennen keine Abschnitte.** Mehrzeilige Bausteine im Stil `Beschriftung: {{…?}}, ⏎Nächste: …` bauen (so wie „Venenzugang“).
+- **Zeilenumbrüche trennen keine Abschnitte.** Mehrzeilige Bausteine im Stil `Beschriftung: {{…?}}, ⏎Nächste: …` bauen (so wie „Venenzugang“ oder SAMPLER im Preset „Wintersport“). Die Zeilen enden dann mit `, `. Eine Zeile wie `…}}. ⏎Nächste` oder ein Umbruch direkt hinter einem Feld verhindert das Wegfallen.
 - **„stabil oder ausfüllbar“:** optionales Feld mit Vorauswahl vorne (`ABC: {{ABC?:*stabil|auffällig}}, …`), dahinter optionale Details (Schreibregel 10).
 - **Zahlenfelder** nur für reine Zahlen, Blutdruck als Text.
 - **Pflichtfelder ohne Vorauswahl** sperren das Senden. In „schnellen“ Presets nur das Nötigste als Pflicht. Werte, die nie aus Versehen im Protokoll stehen dürfen (z. B. „TNC durchgeführt“), ohne Vorauswahl.

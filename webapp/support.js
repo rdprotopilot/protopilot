@@ -12,6 +12,10 @@
 // "Was ist neu": Neuerungen fuer Benutzer pro Version, neueste zuerst.
 // Bei jeder Version mit sichtbaren Neuerungen hier einen Eintrag ergaenzen.
 const NEWS = [
+  { v: '0.50', items: [
+    'Wintersport: Das Verletzungsmuster steht jetzt im Hergang, so hat man beim Lesen sofort den Überblick. Details (Befund, Seite, DMS, Schmerz) und der TNC stehen unter E.',
+    'Wintersport: SAMPLER steht untereinander, jeder Buchstabe in einer eigenen Zeile.',
+    'Behoben: Fällt in einem mehrzeiligen Baustein die erste Zeile weg (z. B. S – Symptome nicht ausgefüllt), beginnt der Text nicht mehr mit einer leeren Zeile.'] },
   { v: '0.49', items: [
     'Neue Protokollvorlage „Wintersport“ für Ski-, Snowboard- und Rodelunfälle (Team „Standard Textbausteine“): Hergang, ABC, D, E mit TNC, SAMPLER, Monitoring, Maßnahmen und Transport, Verlauf. Pflicht sind nur Verletzung und TNC, der Rest ist vorausgewählt oder fällt leer weg.',
     'ABC und D: „stabil“ mit einem Tipp oder bei „auffällig“ ausführlich, in D mit GCS (Augen, Verbal, Motorik, Summe) und den Zeichen einer Gehirnerschütterung. SAMPLER lässt sich als „nicht abgefragt“ dokumentieren.',

@@ -201,12 +201,15 @@ function fillTemplate(tpl, values) {
     }
     if (allOptional(parts[k].s)) dropSentence(parts, k, j);
   }
-  return parts.map((p) => (p.drop ? p.keep || '' : p.s)).join('')
+  const out = parts.map((p) => (p.drop ? p.keep || '' : p.s)).join('')
     .replace(FIELD_RE, (m, n, o, at, str) => {
       const v = valueOf(n, o);
       // Wert endet mit Abkuerzungspunkt ("i.v.") und im Baustein folgt ein Punkt: nur einer
       return v.endsWith('.') && str[at + m.length] === '.' ? v.slice(0, -1) : v;
     });
+  // Fallen die ersten Zeilen weg ("S – Symptome: {{…?}}, \nA – …"), beginnt der Text sonst mit
+  // einem Zeilenumbruch, der als Enter getippt wuerde
+  return tpl.startsWith('\n') ? out : out.replace(/^\n+/, '');
 }
 
 /*

@@ -30,6 +30,12 @@ export default async function (t) {
     eq(fillTemplate('Gabe von {{M:@al1}}.', { M: ['Aspro Classic 320 mg p.o.'] }), 'Gabe von Aspro Classic 320 mg p.o.', 'Kein doppelter Punkt nach Abkürzung');
     eq(fillTemplate('M: {{M:@al1}}, Dosis: {{D?}}.', { M: ['Midazolam i.v.'] }), 'M: Midazolam i.v.', 'Kein doppelter Punkt, wenn das letzte Feld wegfällt');
     eq(fillTemplate('Pat. {{B}}...', { B: 'wach' }), 'Pat. wach...', 'Auslassungspunkte bleiben');
+    // Eine Zeile je Angabe: faellt die erste Zeile weg, beginnt der Text nicht mit einem Zeilenumbruch
+    const ZEILEN = 'S – Symptome: {{S?}}, \nA – Allergien: {{A?}}, \nR – Risikofaktoren: {{R?}}, \nSAMPLER {{X?:nicht abgefragt}}.';
+    eq(fillTemplate(ZEILEN, { A: 'Penicillin', R: 'keine' }), 'A – Allergien: Penicillin, \nR – Risikofaktoren: keine.', 'Erste Zeile leer: kein Zeilenumbruch am Anfang');
+    eq(fillTemplate(ZEILEN, { X: 'nicht abgefragt' }), 'SAMPLER nicht abgefragt.', 'Nur letzte Zeile: ohne Zeilenumbruch davor');
+    eq(fillTemplate(ZEILEN, { S: 'Knie', R: 'keine' }), 'S – Symptome: Knie, \nR – Risikofaktoren: keine.', 'Leere Zeile in der Mitte fällt samt Umbruch weg');
+    eq(fillTemplate('\nPat. {{B}}.', { B: 'wach' }), '\nPat. wach.', 'Absichtlicher Zeilenumbruch am Anfang bleibt');
     // Satz ohne Auswahl faellt samt festem Text weg
     const MON = 'Monitoring {{Monitoring+?:SpO2|EKG|NIBP}} angelegt.';
     eq(fillTemplate(MON, { Monitoring: [] }), '', 'Ganzer Baustein ohne Auswahl: kein Text');

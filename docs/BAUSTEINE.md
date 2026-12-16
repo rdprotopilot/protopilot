@@ -120,6 +120,7 @@ Genauer:
 - **Beschriftung** = letzte Zeile vor `: `, höchstens 4 Wörter / 40 Zeichen, ohne `.!?:;`. Sie fällt mit weg, wenn hinter dem Feld `, ` folgt, oder (am Satzende) wenn davor `, ` steht oder sie in einer eigenen Zeile beginnt. Ein beschriftetes Feld direkt nach einem Satzende und vor dem Schlusspunkt (`. Lagerung: {{Lagerung?}}.`) bleibt als „Lagerung: .“ stehen.
 - **Leerer Satz** fällt nur weg, wenn er einzeilig ist und zwischen Satzenden (`. `) oder am Anfang/Ende steht.
 - Ergibt ein Baustein leeren Text, erscheint er nicht im Protokoll.
+- **Eine Zeile je Angabe** (wie SAMPLER im Preset „Wintersport“): `S – Symptome: {{Symptome?}}, ⏎A – Allergien: {{…?}}, ⏎…`. Leere Zeilen fallen samt Umbruch weg, die Zeilen enden mit `, `, die letzte mit `.`. Fallen die ersten Zeilen weg, entfernt die App ab Version 0.50 den Zeilenumbruch am Anfang (ältere Versionen tippen dort eine leere Zeile).
 - Bausteine im Protokoll werden mit einer Leerzeile getrennt (Einstellung „Leerzeile zwischen den Blöcken im Protokoll“, sonst nur Zeilenumbruch).
 
 ## 6. Schreibregeln für gute Bausteine
