@@ -216,7 +216,10 @@ Für Fortgeschrittene, so sieht ein Feld im Text aus:
 
 ### Themes
 
-Themes legen ein anderes Aussehen über die ganze App. Das erste ist **Liquid Glass**: durchscheinende Glasflächen auf farbigem Hintergrund, angelehnt an das neue iOS. Es funktioniert im hellen und im dunklen Modus.
+Themes legen ein anderes Aussehen über die ganze App. Alle funktionieren im hellen und im dunklen Modus:
+
+- **Liquid Glass:** durchscheinende Glasflächen auf farbigem Hintergrund, angelehnt an das neue iOS.
+- **Schlicht Türkis** und **Schlicht Schwarz:** klare weiße Flächen (im dunklen Modus fast schwarz) mit feinen grauen Linien, angelehnt an [shadcn/ui](https://ui.shadcn.com/). Knöpfe und Auswahl sind in ProtoPilot-Türkis bzw. in Schwarz (dunkel: Hellgrau). Größen und Abstände bleiben wie gewohnt.
 
 - **Auswählen:** *Einstellungen → Allgemein → Theme*. Die Auswahl gilt nur auf diesem Gerät. Die Zeile erscheint erst, wenn für dich ein Theme freigegeben ist.
 - **Freigabe:** Neue Themes sehen zuerst nur App-Admins. In der Administration unter **Themes** gibt ein App-Admin ein Theme **für alle** frei oder schaltet **einzelne Benutzer** per E-Mail-Adresse frei. Die Freischaltung kommt beim nächsten Abgleich an (spätestens nach 2 Minuten oder beim nächsten Öffnen der App). Wird sie entzogen, zeigt die App wieder das gewohnte Aussehen.

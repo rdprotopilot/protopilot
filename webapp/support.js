@@ -12,6 +12,7 @@
 // "Was ist neu": Neuerungen fuer Benutzer pro Version, neueste zuerst.
 // Bei jeder Version mit sichtbaren Neuerungen hier einen Eintrag ergaenzen.
 const NEWS = [
+  { v: '0.51', items: ['Zwei neue Themes: „Schlicht Türkis“ und „Schlicht Schwarz“. Klare weiße Flächen mit feinen grauen Linien, angelehnt an shadcn/ui, im hellen und im dunklen Modus. Knöpfe und Felder bleiben gleich groß. Die Themes erscheinen unter Einstellungen → Allgemein → Theme, sobald sie für dich freigeschaltet sind.'] },
   { v: '0.50', items: [
     'Wintersport: Das Verletzungsmuster steht jetzt im Hergang, so hat man beim Lesen sofort den Überblick. Details (Befund, Seite, DMS, Schmerz) und der TNC stehen unter E.',
     'Wintersport: SAMPLER steht untereinander, jeder Buchstabe in einer eigenen Zeile.',

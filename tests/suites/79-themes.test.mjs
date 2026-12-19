@@ -29,7 +29,7 @@ export default async function (t) {
   await settingsTab(A);
   ok(await A.isVisible('#skinField'), 'App-Admin: Theme-Auswahl sichtbar');
   const opts = await A.$$eval('#skin option', (o) => o.map((x) => x.textContent));
-  ok(opts.join('|') === 'Standard|Liquid Glass', 'Auswahl: ' + opts.join(', '));
+  ok(opts.join('|') === 'Standard|Liquid Glass|Schlicht Türkis|Schlicht Schwarz', 'Auswahl: ' + opts.join(', '));
   await A.selectOption('#skin', 'glass');
   ok(await skin(A) === 'glass', 'Liquid Glass angewendet');
   ok((await A.textContent('#skinHelp')).includes('Noch nicht freigegeben'), 'Hinweis: noch nicht freigegeben');
@@ -89,8 +89,8 @@ export default async function (t) {
   ok(await skin(U) === '', 'Freischaltung entfernt: wieder Standard');
 
   // Für alle freigeben: jeder angemeldete Benutzer kann es wählen (ohne Konto gibt es nur die Anmeldeseite)
-  await A.locator('#adminBody .theme-card select').selectOption('all');
-  await A.waitForSelector('#adminBody .theme-card .badge.ok');
+  await card.locator('select').selectOption('all');
+  await card.locator('.badge.ok').waitFor();
   await U.evaluate(() => cloud.loadInfo());
   await U.waitForSelector('#skinField:not([hidden])');
   ok(true, 'Für alle freigegeben: auch ohne Freischaltung auswählbar');

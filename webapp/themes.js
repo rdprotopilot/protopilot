@@ -17,6 +17,15 @@ const THEMES = [
     id: 'glass', name: 'Liquid Glass', color: '#dfe9f3', dark: '#0b1318',
     desc: 'Durchscheinende Glasflächen auf farbigem Hintergrund, angelehnt an das neue iOS.',
   },
+  // Schlicht: gemeinsame Regeln in themes.css unter [data-skin^="schlicht-"]
+  {
+    id: 'schlicht-tuerkis', name: 'Schlicht Türkis', color: '#ffffff', dark: '#0a0a0a',
+    desc: 'Klare weiße Flächen mit feinen grauen Linien, angelehnt an shadcn/ui. Knöpfe und Auswahl in ProtoPilot-Türkis.',
+  },
+  {
+    id: 'schlicht-schwarz', name: 'Schlicht Schwarz', color: '#ffffff', dark: '#0a0a0a',
+    desc: 'Klare weiße Flächen mit feinen grauen Linien, angelehnt an shadcn/ui. Knöpfe und Auswahl in Schwarz, im dunklen Modus in Hellgrau.',
+  },
 ];
 
 const themes = {
