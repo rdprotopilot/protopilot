@@ -41,6 +41,12 @@ export default async function (t) {
       'Schrift auf Akzentfarbe': ratio(over(rgba('--accent-text'), accent), accent),
       'Rot als Text': ratio(over(rgba('--danger'), surface), surface),
     };
+    // Aufgeklappte Auswahlliste wie in Chrome/Edge unter Windows: Hintergrund des Feldes mit Weiss
+    // gemischt, darueber der Hintergrund des Eintrags (war weisse Schrift auf weiss, Version 0.51)
+    const parse = (str) => { const m = str.match(/[\d.]+/g).map(Number); return [m[0], m[1], m[2], m.length > 3 ? m[3] : 1]; };
+    const opt = getComputedStyle(document.querySelector('#theme option')), selCs = getComputedStyle(document.querySelector('#theme'));
+    const popup = over(parse(opt.backgroundColor), over(parse(selCs.backgroundColor), [255, 255, 255, 1]));
+    contrast['Aufgeklappte Auswahlliste'] = ratio(over(parse(opt.color), popup), popup);
     // Treffflaechen und gewaehlte Chips (Testelemente, danach wieder entfernt)
     const box = el('div', { class: 'card pad' },
       el('button', { type: 'button', class: 'btn' }, 'Knopf'),

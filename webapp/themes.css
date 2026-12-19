@@ -5,6 +5,22 @@
  * Elemente an. Heller und dunkler Modus (data-theme / System) gelten weiter.
  */
 
+/* ======================= Alle Themes ======================= */
+
+/* Aufgeklappte Auswahllisten (<select>): Chrome und Edge unter Windows zeichnen sie mit
+   dem Hintergrund des Feldes, durchscheinende Farben mit Weiss gemischt. Mit heller
+   Schrift im dunklen Modus war die Liste dann weiss auf weiss. Deshalb bekommen die
+   Eintraege eine deckende Farbe: --popup-bg, sonst --surface (muss dann deckend sein). */
+:root[data-skin] select option,
+:root[data-skin] select optgroup { background-color: var(--popup-bg, var(--surface)); color: var(--text); }
+/* Dunkler Modus: Auswahllisten, Vorschlagslisten (datalist) und Bildlaufleisten dunkel zeichnen */
+:root[data-skin][data-theme="dark"] select,
+:root[data-skin][data-theme="dark"] input { color-scheme: dark; }
+@media (prefers-color-scheme: dark) {
+  :root[data-skin]:not([data-theme="light"]) select,
+  :root[data-skin]:not([data-theme="light"]) input { color-scheme: dark; }
+}
+
 /* ======================= Liquid Glass ======================= */
 
 :root[data-skin="glass"] {
@@ -27,6 +43,7 @@
   --glass-line: rgba(20, 50, 60, .1);
   --glass-solid: rgba(255, 255, 255, .78);
   --glass-dialog: rgba(250, 252, 253, .96);
+  --popup-bg: #f7fafc;
   --glass-btn: linear-gradient(180deg, rgba(255, 255, 255, .8), rgba(255, 255, 255, .45));
   --glass-shine: linear-gradient(180deg, rgba(255, 255, 255, .32), rgba(255, 255, 255, 0) 60%);
   --wallpaper:
@@ -54,6 +71,7 @@
     --glass-line: rgba(255, 255, 255, .09);
     --glass-solid: rgba(24, 34, 42, .86);
     --glass-dialog: rgba(24, 34, 42, .97);
+    --popup-bg: #18222a;
     --glass-btn: linear-gradient(180deg, rgba(255, 255, 255, .16), rgba(255, 255, 255, .05));
     --glass-shine: linear-gradient(180deg, rgba(255, 255, 255, .22), rgba(255, 255, 255, 0) 60%);
     --wallpaper:
@@ -81,6 +99,7 @@
   --glass-line: rgba(255, 255, 255, .09);
   --glass-solid: rgba(24, 34, 42, .86);
   --glass-dialog: rgba(24, 34, 42, .97);
+  --popup-bg: #18222a;
   --glass-btn: linear-gradient(180deg, rgba(255, 255, 255, .16), rgba(255, 255, 255, .05));
   --glass-shine: linear-gradient(180deg, rgba(255, 255, 255, .22), rgba(255, 255, 255, 0) 60%);
   --wallpaper:
