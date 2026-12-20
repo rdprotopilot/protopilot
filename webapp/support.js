@@ -12,6 +12,10 @@
 // "Was ist neu": Neuerungen fuer Benutzer pro Version, neueste zuerst.
 // Bei jeder Version mit sichtbaren Neuerungen hier einen Eintrag ergaenzen.
 const NEWS = [
+  { v: '0.53', items: [
+    'Diktat: Der Knopf 🎤 sitzt jetzt direkt im Freitextfeld, unten rechts. Bei langen Protokollen muss man nicht mehr ganz nach unten scrollen. Jedes Freitextfeld hat einen eigenen Knopf, das Diktat landet in genau diesem Feld.',
+    'Während des Diktats ist das Feld rot umrandet, der Knopf zeigt ■ zum Beenden, und der gerade erkannte Text erscheint direkt unter dem Feld.',
+    'Behoben: Nach dem Hinzufügen eines Bausteins landeten Diktat und „＋ Taste“ am Anfang des Freitexts statt am Ende.'] },
   { v: '0.52', items: ['Behoben: In den Themes Liquid Glass, Schlicht Türkis und Schlicht Schwarz war im dunklen Modus eine aufgeklappte Auswahlliste (z. B. Darstellung oder Theme in den Einstellungen) unter Windows weiß mit heller Schrift und kaum lesbar.'] },
   { v: '0.51', items: ['Zwei neue Themes: „Schlicht Türkis“ und „Schlicht Schwarz“. Klare weiße Flächen mit feinen grauen Linien, angelehnt an shadcn/ui, im hellen und im dunklen Modus. Knöpfe und Felder bleiben gleich groß. Die Themes erscheinen unter Einstellungen → Allgemein → Theme, sobald sie für dich freigeschaltet sind.'] },
   { v: '0.50', items: [

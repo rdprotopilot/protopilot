@@ -131,7 +131,8 @@ Bausteine können **Auswahlfelder** enthalten, z. B. beim ABCDE-Schema:
 
 - **Ins Protokoll:** Tippt man einen interaktiven Baustein an, landet er im Fenster *Schreiben* als Karte mit Auswahl-Knöpfen. Einfache Bausteine ohne Felder werden wie bisher sofort getippt. ↧ legt jeden Baustein ins Protokoll, einfache als eigenen Textblock am Ende. So lässt sich jeder Baustein einzeln verschieben.
 - **Im Protokoll:** Optionen antippen, mit „…“ einen eigenen Wert eingeben. Dazwischen ist Freitext oder Diktat möglich. Blöcke entfernt man mit ✕.
-- **Freitext oben angeheftet:** In jedem neuen Protokoll steht der Freitext ganz oben (📌, farbiger Rahmen). Neue Bausteine und Protokollvorlagen kommen darunter, Diktat und Tasten landen ohne ausgewähltes Feld im Freitext.
+- **Diktat:** Jedes Freitextfeld hat unten rechts einen Knopf 🎤. Antippen startet das Diktat in genau dieses Feld, an die Stelle des Cursors (ohne Antippen des Felds ans Ende). Solange diktiert wird, ist das Feld rot umrandet und der erkannte Text erscheint darunter. ■ beendet das Diktat. Tippt man währenddessen in ein anderes Freitextfeld oder auf dessen 🎤, geht das Diktat dort weiter.
+- **Freitext oben angeheftet:** In jedem neuen Protokoll steht der Freitext ganz oben (📌, farbiger Rahmen). Neue Bausteine und Protokollvorlagen kommen darunter, „＋ Taste“ landet ohne ausgewähltes Feld im Freitext.
   - Andere Bausteine lassen sich nicht darüber schieben.
   - Verschiebst du den Freitext selbst, löst sich die Anheftung, und er bleibt an der neuen Stelle.
   - 📌 antippen heftet ihn wieder oben an.

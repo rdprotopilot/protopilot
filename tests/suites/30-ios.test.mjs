@@ -15,9 +15,11 @@ export default async function (t) {
   ok(await ipad.getAttribute('#statusArea a', 'href') === 'https://apps.apple.com/app/id1492822055', 'Link zu Bluefy im App Store');
   await ipad.click('#statusArea >> text=Link kopieren');
   ok(await ipad.evaluate(() => navigator.clipboard.readText()) === t.base + '/index.html', 'App-Link in Zwischenablage kopiert');
-  await ipad.click('#micBtn');
+  await ipad.evaluate(() => { doc[0].text = 'Pat. wach.'; saveDoc(); renderDoc(); });
+  await ipad.click('.block-text .mic');
   ok((await ipad.textContent('#toast')).includes('Mikrofon'), 'iPad ohne Spracherkennung: Hinweis auf Tastatur-Diktat');
   ok(await ipad.evaluate(() => document.activeElement.classList.contains('doc-text')), 'iPad: Textfeld fokussiert (Tastatur geht auf)');
+  ok(await ipad.evaluate(() => document.activeElement.selectionStart === 'Pat. wach.'.length), 'iPad: Cursor am Ende des vorhandenen Texts');
   await ipad.screenshot({ path: t.out + '/70-ipad.png' });
   // iPhone
   const iphone = await page(devices['iPhone 13']);

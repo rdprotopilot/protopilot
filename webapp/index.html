@@ -120,7 +120,7 @@ textarea, input[type=text], input[type=search], select {
 }
 textarea:focus, input:focus, select:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
 /* Protokoll */
-#docBlocks { display: grid; gap: 10px; margin-bottom: 4px; }
+#docBlocks { display: grid; gap: 10px; margin-bottom: 14px; }
 .block { position: relative; }
 .doc-text { min-height: 64px; resize: none; font-size: 17px; overflow: hidden; }
 #docBlocks > .block-text:only-child .doc-text { min-height: 30vh; }
@@ -168,6 +168,18 @@ body.drag-on { user-select: none; -webkit-user-select: none; cursor: grabbing; }
 .piece { display: flex; align-items: center; gap: 8px; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 4px 10px 4px 4px; font-size: 14px; }
 .piece.dragging { position: relative; z-index: 20; box-shadow: 0 6px 20px rgba(0,0,0,.2); }
 .interim { min-height: 1.4em; color: var(--muted); font-style: italic; font-size: 14px; margin: 6px 2px; }
+/* Diktat im Freitextfeld: Knopf unten rechts im Feld, bei Bloecken mit Werkzeugen in deren Spalte */
+.text-wrap { position: relative; }
+.text-wrap .doc-text { display: block; }
+.mic { position: absolute; right: 6px; bottom: 6px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: var(--accent-soft); color: var(--accent); font-size: 20px; line-height: 1; }
+.mic:active { transform: scale(.95); }
+.mic.rec { background: var(--danger); color: #fff; font-size: 16px; animation: pulse 1.2s infinite; }
+.block-text:not(:has(.block-tools)) .doc-text { padding-bottom: 56px; }
+.block-text:has(.block-tools) .doc-text { min-height: 94px; }
+#docBlocks .block-text.listening .doc-text { border-color: var(--danger); }
+.block-text .interim { display: none; }
+.block-text.listening .interim { display: block; }
+.block-text.listening .interim:empty::before { content: 'Ich höre zu …'; }
 label.field { display: block; margin-bottom: 12px; }
 label.field > span { display: block; font-size: 14px; color: var(--muted); margin-bottom: 4px; }
 .check { display: flex; gap: 10px; align-items: center; min-height: 44px; }
@@ -351,7 +363,7 @@ textarea.internal-input { background: var(--warn-soft); }
 #toast.show { opacity: 1; }
 #toast.err { background: var(--danger); color: #fff; }
 </style>
-<link rel="stylesheet" href="themes.css?v=0.52">
+<link rel="stylesheet" href="themes.css?v=0.53">
 </head>
 <body>
 
@@ -399,14 +411,12 @@ textarea.internal-input { background: var(--warn-soft); }
   <!-- Schreiben: Protokoll aus Text- und Baustein-Bloecken -->
   <section id="tab-write">
     <div id="docBlocks"></div>
-    <div class="interim" id="interim"></div>
     <div class="row">
       <button class="btn primary" id="addBlockBtn">＋ Baustein</button>
       <span class="split">
         <button class="btn" id="protoBtn" title="Protokollvorlage einfügen">📋 Protokoll</button>
         <button class="btn" id="protoMenu" title="Protokollvorlage wählen oder bearbeiten" aria-label="Protokollvorlage wählen">▾</button>
       </span>
-      <button class="btn" id="micBtn" title="Diktat starten">🎤 Diktat</button>
       <select id="tokenSel" class="btn" style="width:auto" aria-label="Taste einfügen">
         <option value="">＋ Taste …</option>
         <option value="{TAB}">Tab</option>
@@ -582,19 +592,19 @@ textarea.internal-input { background: var(--warn-soft); }
 <dialog id="dlg2"><form method="dialog" id="dlg2Form"></form></dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 
-<script src="config.js?v=0.52"></script>
-<script src="vendor/supabase.js?v=0.52"></script>
-<script src="app.js?v=0.52"></script>
-<script src="compose.js?v=0.52"></script>
-<script src="protocols.js?v=0.52"></script>
-<script src="spell.js?v=0.52"></script>
-<script src="catalog.js?v=0.52"></script>
-<script src="cloud.js?v=0.52"></script>
-<script src="support.js?v=0.52"></script>
-<script src="themes.js?v=0.52"></script>
-<script src="admin.js?v=0.52"></script>
-<script src="virtual.js?v=0.52"></script>
-<script src="gate.js?v=0.52"></script>
+<script src="config.js?v=0.53"></script>
+<script src="vendor/supabase.js?v=0.53"></script>
+<script src="app.js?v=0.53"></script>
+<script src="compose.js?v=0.53"></script>
+<script src="protocols.js?v=0.53"></script>
+<script src="spell.js?v=0.53"></script>
+<script src="catalog.js?v=0.53"></script>
+<script src="cloud.js?v=0.53"></script>
+<script src="support.js?v=0.53"></script>
+<script src="themes.js?v=0.53"></script>
+<script src="admin.js?v=0.53"></script>
+<script src="virtual.js?v=0.53"></script>
+<script src="gate.js?v=0.53"></script>
 <script>boot(); $('#adminOpen').addEventListener('click', () => admin.open());</script>
 </body>
 </html>

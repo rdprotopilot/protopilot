@@ -3,7 +3,7 @@
 /* ================= Konstanten ================= */
 
 // Wird mit tools/version.sh zusammen mit sw.js und index.html erhoeht
-const APP_VERSION = '0.52';
+const APP_VERSION = '0.53';
 
 const SVC_UUID = '6e7a0001-4b3c-4f8e-9a1d-5c2b7d0a4e01';
 const CMD_UUID = '6e7a0002-4b3c-4f8e-9a1d-5c2b7d0a4e01';
@@ -460,7 +460,7 @@ function insertDictation(raw) {
   const ta = activeTextArea();
   let ins = processSpeech(raw.trim());
   if (!ins) return;
-  const s = ta.selectionStart, e = ta.selectionEnd;
+  const [s, e] = caretRange(ta);
   const before = ta.value.slice(0, s);
   if (before && !/\s$/.test(before) && !/^[.,:;?!)\n]/.test(ins)) ins = ' ' + ins;
   if (/(^|[.!?]\s*|\n\s*)$/.test(before)) ins = ins.replace(/^(\s*)(\p{Ll})/u, (_, a, b) => a + b.toUpperCase());
@@ -468,17 +468,48 @@ function insertDictation(raw) {
   ta.dispatchEvent(new Event('input'));
 }
 
+// Knopf 🎤 in jedem Freitextfeld (compose.js): diktiert in dieses Feld.
+// Laeuft das Diktat schon, wechselt es nur das Feld; im selben Feld beendet es das Diktat.
+function micButton(b) {
+  return el('button', {
+    type: 'button', class: 'mic', title: 'Diktat in dieses Feld', 'aria-label': 'Diktat in dieses Feld',
+    onclick: () => {
+      if (listening && activeBlockId === b.id) return stopDictation();
+      activeBlockId = b.id;
+      if (listening) updateMicBtn(); else startDictation();
+    },
+  }, '🎤');
+}
+
+// Zeigt an jedem Freitextfeld, ob gerade hineindiktiert wird (rot umrandet, Knopf ■ Stopp)
 function updateMicBtn() {
-  const b = $('#micBtn');
-  b.className = 'btn' + (listening ? ' rec' : '');
-  b.textContent = listening ? '■ Stopp' : '🎤 Diktat';
+  const target = listening ? activeBlockId : null;
+  document.querySelectorAll('#docBlocks .block-text').forEach((card) => {
+    const on = card.dataset.block === target;
+    const b = card.querySelector('.mic');
+    card.classList.toggle('listening', on);
+    if (!on) card.querySelector('.interim').textContent = '';
+    b.classList.toggle('rec', on);
+    b.textContent = on ? '■' : '🎤';
+    b.title = on ? 'Diktat beenden' : 'Diktat in dieses Feld';
+    b.setAttribute('aria-label', b.title);
+    b.setAttribute('aria-pressed', String(on));
+  });
+}
+
+// Zwischenergebnis der Spracherkennung unter dem Feld, in das diktiert wird
+function showInterim(text) {
+  const n = document.querySelector('#docBlocks .block-text.listening .interim');
+  if (n) n.textContent = text;
 }
 
 function startDictation() {
   if (!SpeechRec) {
     if (!IS_IOS) return toast('Spracheingabe wird von diesem Browser nicht unterstützt', 'err');
     // Auf iPhone/iPad geht die Diktierfunktion der Tastatur immer
-    activeTextArea().focus();
+    const ta = activeTextArea(), [s, e] = caretRange(ta);
+    ta.focus();
+    ta.setSelectionRange(s, e);
     return toast('Tippe auf das Mikrofon 🎤 der Bildschirmtastatur, um zu diktieren.');
   }
   rec = new SpeechRec();
@@ -492,7 +523,7 @@ function startDictation() {
       const r = e.results[i];
       if (r.isFinal) insertDictation(r[0].transcript); else interim += r[0].transcript;
     }
-    $('#interim').textContent = interim;
+    showInterim(interim);
   };
   rec.onerror = (e) => {
     if (e.error === 'not-allowed' || e.error === 'service-not-allowed') {
@@ -501,9 +532,11 @@ function startDictation() {
     }
   };
   rec.onend = () => {
-    $('#interim').textContent = '';
+    showInterim('');
     if (listening) { try { rec.start(); } catch { listening = false; updateMicBtn(); } }
   };
+  // Ziel festlegen (ohne angetipptes Feld: angehefteter Freitext), bevor der Knopf rot wird
+  activeTextArea();
   listening = true;
   updateMicBtn();
   rec.start();
@@ -514,8 +547,6 @@ function stopDictation() {
   if (rec) rec.stop();
   updateMicBtn();
 }
-
-$('#micBtn').addEventListener('click', () => (listening ? stopDictation() : startDictation()));
 
 /* ================= Gemeinsame Listen-Bausteine ================= */
 

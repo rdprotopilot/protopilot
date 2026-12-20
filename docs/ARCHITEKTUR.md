@@ -130,7 +130,9 @@ Regeln beim Ausfüllen (`fillTemplate` in `compose.js`):
 
 ### Protokoll (`doc`)
 
-Liste von Blöcken: `{ id, type: 'text', text, pinned? }` oder `{ id, type: 'module', title, tpl, values }`. `pinned: true` hat der Freitext eines neuen Protokolls: Er bleibt oben (`keepPinnedOnTop` nach jedem Verschieben), neue Blöcke kommen ans Ende (`insertBlocks`). Verschiebt man ihn selbst, wird `pinned` entfernt; ältere Protokolle ohne `pinned` verhalten sich wie früher. `tpl` ist eine **Kopie** des Baustein-Texts zum Zeitpunkt des Hinzufügens. Spätere Änderungen am Baustein wirken sich also nicht auf ein laufendes Protokoll aus.
+Liste von Blöcken: `{ id, type: 'text', text, pinned? }` oder `{ id, type: 'module', title, tpl, values }`. `pinned: true` hat der Freitext eines neuen Protokolls: Er bleibt oben (`keepPinnedOnTop` nach jedem Verschieben), neue Blöcke kommen ans Ende (`insertBlocks`). Verschiebt man ihn selbst, wird `pinned` entfernt; ältere Protokolle ohne `pinned` verhalten sich wie früher.
+
+**Diktat im Freitext:** Jeder Textblock hat einen Knopf 🎤 (`micButton` in `app.js`, unten rechts in `.text-wrap`). Ziel des Diktats ist `activeBlockId`: der Knopf setzt es, Antippen eines anderen Textfelds lenkt das laufende Diktat um. `updateMicBtn()` markiert das Ziel (`.block-text.listening`, Knopf `.rec`) und läuft nach jedem `renderDoc()`. Das Zwischenergebnis steht in `.interim` unter dem Feld. `caretRange()` liefert die Einfügestelle für Diktat und „＋ Taste“: die Markierung, sonst (Feld seit dem Zeichnen nicht angetippt, Cursor stünde am Anfang) das Ende. „Einsatz beenden“ und das Entfernen des Ziel-Felds beenden das Diktat. `tpl` ist eine **Kopie** des Baustein-Texts zum Zeitpunkt des Hinzufügens. Spätere Änderungen am Baustein wirken sich also nicht auf ein laufendes Protokoll aus.
 
 ## Synchronisation (`cloud.js`)
 

@@ -286,6 +286,8 @@ const docText = () => joinBlocks(doc);
 const docIsEmpty = () => !doc.some((b) => b.type === 'module' || b.text.trim());
 
 function clearDoc() {
+  // Neuer Einsatz: ein laufendes Diktat gehoert nicht ins neue Protokoll
+  if (listening) stopDictation();
   doc = [pinnedTextBlock()];
   activeBlockId = null;
   saveDoc();
@@ -302,6 +304,11 @@ function activeTextArea() {
   activeBlockId = b.id;
   return document.querySelector(`[data-block="${b.id}"] textarea`);
 }
+
+// Textfelder, die man seit dem Zeichnen angetippt hat. Ein frisch gezeichnetes Feld hat den
+// Cursor am Anfang: Diktat und Tasten kommen dort ans Ende statt vor den vorhandenen Text.
+const touchedAreas = new WeakSet();
+const caretRange = (ta) => (touchedAreas.has(ta) ? [ta.selectionStart, ta.selectionEnd] : [ta.value.length, ta.value.length]);
 
 // Baustein ins Protokoll: mit Feldern als Karte, sonst als eigener Textblock
 // (nie an einen vorhandenen Text anhaengen, sonst laesst er sich nicht mehr einzeln verschieben)
@@ -366,6 +373,7 @@ function grip(b, card) {
 
 function removeBlock(b) {
   if (b.type === 'module' && !confirm(`„${b.title}“ aus dem Protokoll entfernen?`)) return;
+  if (listening && b.id === activeBlockId) stopDictation();
   doc = doc.filter((x) => x !== b);
   if (!doc.length) doc.push(pinnedTextBlock());
   saveDoc();
@@ -392,6 +400,7 @@ function renderDoc() {
   const box = $('#docBlocks');
   box.replaceChildren(...doc.map(renderBlock));
   box.querySelectorAll('textarea').forEach(autosize);
+  updateMicBtn();
 }
 
 function renderBlock(b) {
@@ -402,11 +411,19 @@ function renderTextBlock(b) {
   const ta = el('textarea', {
     class: 'doc-text', rows: 2, placeholder: doc.length > 1 ? 'Freitext …' : 'Text eingeben, diktieren oder Bausteine hinzufügen …',
     autocomplete: 'off', spellcheck: 'true',
-    onfocus: () => { activeBlockId = b.id; },
+    onfocus: () => {
+      touchedAreas.add(ta);
+      // Waehrend des Diktats wandert es mit in das angetippte Feld
+      if (activeBlockId !== b.id) { activeBlockId = b.id; if (listening) updateMicBtn(); }
+    },
     oninput: (e) => { b.text = e.target.value; autosize(e.target); saveDoc(); hint.refresh(700); },
   }, b.text);
   const hint = spell.hint(() => b.text, (v) => { b.text = ta.value = v; autosize(ta); saveDoc(); });
-  const card = el('div', { class: 'block block-text' + (b.pinned ? ' pinned' : ''), 'data-block': b.id }, ta, hint.box);
+  // Diktat-Knopf im Feld selbst, damit man bei langen Protokollen nicht nach unten scrollen muss
+  const card = el('div', { class: 'block block-text' + (b.pinned ? ' pinned' : ''), 'data-block': b.id },
+    el('div', { class: 'text-wrap' }, ta, micButton(b)),
+    el('div', { class: 'interim' }),
+    hint.box);
   if (doc.length > 1) {
     card.append(el('div', { class: 'block-tools' },
       el('button', {
@@ -1189,7 +1206,7 @@ $('#tokenSel').addEventListener('change', (e) => {
   e.target.value = '';
   if (!v) return;
   const ta = activeTextArea();
-  ta.setRangeText(v, ta.selectionStart, ta.selectionEnd, 'end');
+  ta.setRangeText(v, ...caretRange(ta), 'end');
   ta.dispatchEvent(new Event('input'));
   ta.focus();
 });
