@@ -377,7 +377,8 @@ Beim Konstruieren beachten:
 
 ## Updates
 
-- Ist Internet da, lädt die App immer die neueste Version. Ist eine neue Version verfügbar, während die App offen ist, lädt sie sich selbst neu. Das Protokoll bleibt dabei erhalten.
+- Ist Internet da, lädt die App beim Öffnen immer die neueste Version.
+- Gibt es eine neue Version, während die App offen ist, erscheint oben neben der Versionsnummer die rote Meldung **„Neue Version verfügbar“** (auf dem Handy in der Zeile darunter). Antippen lädt sie. Das Protokoll bleibt dabei erhalten, der Dongle muss danach neu verbunden werden. Die App prüft das beim Zurückkehren und alle 15 Minuten (ab Version 0.58).
 - Die installierte Version steht oben im Kopf neben dem Namen (z. B. „v0.18“) und unter *Einstellungen → Dongle → App-Version*. Schema: **0.x** = in Entwicklung, ab **1.0** fertiges Produkt.
 - Klemmt etwas nach einem Update: *Einstellungen → Dongle → **App neu laden***. Das leert den Offline-Speicher. Anmeldung, Bausteine und Einstellungen bleiben erhalten.
 - Für Entwickler: Vor jedem Veröffentlichen `tools/version.sh` ausführen. Das erhöht die Version automatisch um eine Stufe (0.18 → 0.19). Mit `tools/version.sh 1.0` setzt man eine bestimmte Version.

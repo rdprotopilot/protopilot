@@ -3,7 +3,7 @@
 /* ================= Konstanten ================= */
 
 // Wird mit tools/version.sh zusammen mit sw.js und index.html erhoeht
-const APP_VERSION = '0.57';
+const APP_VERSION = '0.58';
 
 const SVC_UUID = '6e7a0001-4b3c-4f8e-9a1d-5c2b7d0a4e01';
 const CMD_UUID = '6e7a0002-4b3c-4f8e-9a1d-5c2b7d0a4e01';
@@ -727,6 +727,40 @@ $('#unpairBtn').addEventListener('click', async () => {
   ble.userDisconnect = true;
   try { await writeCmd(new Uint8Array([CMD_UNPAIR])); toast('Kopplungen gelöscht'); } catch (e) { toast('Fehlgeschlagen: ' + e.message, 'err'); }
 });
+/* ---------- Neue Version ---------- */
+
+// Der Browser sucht nur beim Laden nach Updates. Bleibt die App offen (iPad), merkt man davon
+// nichts, deshalb fragt sie selbst nach und zeigt eine Meldung neben der Versionsnummer.
+// Sie laedt nie von selbst neu: das wuerde mitten im Einsatz die Verbindung zum Dongle trennen.
+const UPDATE_CHECK_MS = 15 * 60000;
+let lastUpdateCheck = 0;
+async function checkUpdate() {
+  if (!navigator.onLine || Date.now() - lastUpdateCheck < 60000) return;
+  lastUpdateCheck = Date.now();
+  try {
+    const res = await fetch('sw.js', { cache: 'no-cache' });
+    const m = res.ok && (await res.text()).match(/^const VERSION = '([0-9.]+)'/m);
+    if (!m) return;
+    const isNew = verCmp(m[1], APP_VERSION) > 0;
+    $('#updateBtn').hidden = !isNew;
+    $('#updateBtn').title = isNew ? `Version ${m[1]} laden` : '';
+    $('header .bar').classList.toggle('update', isNew);
+  } catch { /* kein Netz: beim naechsten Mal */ }
+}
+
+$('#updateBtn').addEventListener('click', async () => {
+  const btn = $('#updateBtn');
+  if (sendJob) return toast('Bitte warten, bis das Senden fertig ist.', 'err');
+  if (ble.connected && !confirm('Neue Version jetzt laden? Dein Protokoll bleibt erhalten, der Dongle muss danach neu verbunden werden.')) return;
+  btn.disabled = true;
+  // Erst pruefen, ob der Server erreichbar ist: ohne Offline-Speicher bliebe die Seite sonst leer
+  const ok = await fetch('index.html', { cache: 'reload' }).then((r) => r.ok, () => false);
+  btn.disabled = false;
+  if (!ok) return toast('Keine Verbindung zum Server. Bitte später noch einmal versuchen.', 'err');
+  saveDoc();
+  location.replace(location.pathname + '?neu=' + Date.now());
+});
+
 // Notfall: Offline-Speicher leeren und frisch laden (Daten und Anmeldung bleiben erhalten)
 $('#hardReloadBtn').addEventListener('click', async () => {
   try {
@@ -834,6 +868,11 @@ function boot() {
     });
     navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then((r) => r.update()).catch(() => {});
   }
+  // Kurz nach dem Start laedt der Offline-Speicher ein Update meist schon selbst nach (siehe oben)
+  setTimeout(checkUpdate, 10000);
+  setInterval(checkUpdate, UPDATE_CHECK_MS);
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') checkUpdate(); });
+  window.addEventListener('online', checkUpdate);
   catalog.load(); // gespeicherte Datenbank fuer die Offline-Suche
   cloud.start();
 }

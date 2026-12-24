@@ -59,9 +59,9 @@ In jeder Testreihe gelten als Fehler: JavaScript-Ausnahmen im Browser und Text �
 | `20-drag` | Blöcke verschieben mit Maus, Touch (echte Touch-Ereignisse) und Tastatur |
 | `30-ios` | Bluefy-Hinweis auf iPhone/iPad, kein Diktat-Knopf, Hinweis auf das Mikrofon der Tastatur |
 | `31-diktat` | Diktat-Knopf im Freitextfeld: ohne Scrollen erreichbar, Ziel-Feld rot markiert, Zwischenergebnis darunter, Wechsel des Felds, Beenden, Text und „＋ Taste“ nach dem Neuzeichnen am Ende |
-| `40-header` | Kopfzeile auf allen Bildschirmbreiten |
+| `40-header` | Kopfzeile auf allen Bildschirmbreiten, auch mit der Meldung „Neue Version verfügbar“ |
 | `41-name` | Name ProtoPilot, Icons, alte Sticks („DokuStick“) werden weiter erkannt |
-| `45-update` | Updates kommen trotz HTTP-Cache (wie GitHub Pages) sofort an; Offline-Start; Wörterbuch bleibt über Updates im Speicher |
+| `45-update` | Updates kommen trotz HTTP-Cache (wie GitHub Pages) sofort an; Offline-Start; Wörterbuch bleibt über Updates im Speicher; Meldung „Neue Version verfügbar“ bei offener App, Protokoll bleibt beim Laden erhalten |
 | `50-virtual` | Virtueller Dongle, PDF, Einsatz beenden *(Datenbank)* |
 | `60-sync` | Konto, Synchronisation, Teams, Offline-Änderungen *(Datenbank)* |
 | `62-sitzung` | Abgelaufene Anmeldung (z. B. nach Serverwechsel): nicht hochgeladene Änderungen bleiben, Hinweis mit vorausgefüllter E-Mail, nach erneuter Anmeldung hochgeladen *(Datenbank)* |

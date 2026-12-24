@@ -241,6 +241,19 @@ dialog h3 { margin: 0 0 14px; }
 
 .badge { display: inline-block; margin-left: 8px; padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; vertical-align: 2px; background: var(--accent-soft); color: var(--accent); }
 .sync { display: inline-flex; color: var(--muted); }
+/* Meldung neben der Versionsnummer (checkUpdate in app.js). Rot mit fester Farbe, damit die
+   weisse Schrift in allen Themes lesbar bleibt */
+.update-btn { border: 0; border-radius: 999px; background: #c62828; color: #fff; font-size: 13px; font-weight: 600; padding: 6px 12px; min-height: 32px; white-space: nowrap; }
+.update-btn[disabled] { opacity: .6; }
+.bar.update .brand { flex: 0 0 auto; }
+.bar.update .update-btn { margin-right: auto; }
+/* Handy: neben der Versionsnummer ist kein Platz -> eigene Zeile darunter */
+@media (max-width: 640px) {
+  .bar.update { flex-wrap: wrap; }
+  .bar.update .brand { flex: 1; }
+  .bar.update #connText { display: none; }
+  .bar.update .update-btn { order: 9; flex: 0 0 100%; margin-right: 0; }
+}
 .ver { font-size: 11px; font-weight: 600; color: var(--muted); letter-spacing: 0; white-space: nowrap; font-variant-numeric: tabular-nums; }
 /* Handys: Kopfzeile etwas kompakter */
 @media (max-width: 430px) {
@@ -376,7 +389,7 @@ textarea.internal-input { background: var(--warn-soft); }
 #toast.show { opacity: 1; }
 #toast.err { background: var(--danger); color: #fff; }
 </style>
-<link rel="stylesheet" href="themes.css?v=0.57">
+<link rel="stylesheet" href="themes.css?v=0.58">
 </head>
 <body>
 
@@ -411,6 +424,7 @@ textarea.internal-input { background: var(--warn-soft); }
       <span class="sync" id="syncDot" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19H8a5 5 0 1 1 1.4-9.8A6 6 0 0 1 21 12.5 3.5 3.5 0 0 1 17.5 19Z"/></svg></span>
       <span class="ver" id="hdrVer" title="App-Version"></span>
     </div>
+    <button type="button" class="update-btn" id="updateBtn" hidden>↻ Neue Version verfügbar</button>
     <span class="pill"><span class="dot" id="connDot"></span><span id="connText">Nicht verbunden</span></span>
     <button class="btn small primary" id="connBtn">Verbinden</button>
   </div>
@@ -606,19 +620,19 @@ textarea.internal-input { background: var(--warn-soft); }
 <dialog id="dlg2"><form method="dialog" id="dlg2Form"></form></dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 
-<script src="config.js?v=0.57"></script>
-<script src="vendor/supabase.js?v=0.57"></script>
-<script src="app.js?v=0.57"></script>
-<script src="compose.js?v=0.57"></script>
-<script src="protocols.js?v=0.57"></script>
-<script src="spell.js?v=0.57"></script>
-<script src="catalog.js?v=0.57"></script>
-<script src="cloud.js?v=0.57"></script>
-<script src="support.js?v=0.57"></script>
-<script src="themes.js?v=0.57"></script>
-<script src="admin.js?v=0.57"></script>
-<script src="virtual.js?v=0.57"></script>
-<script src="gate.js?v=0.57"></script>
+<script src="config.js?v=0.58"></script>
+<script src="vendor/supabase.js?v=0.58"></script>
+<script src="app.js?v=0.58"></script>
+<script src="compose.js?v=0.58"></script>
+<script src="protocols.js?v=0.58"></script>
+<script src="spell.js?v=0.58"></script>
+<script src="catalog.js?v=0.58"></script>
+<script src="cloud.js?v=0.58"></script>
+<script src="support.js?v=0.58"></script>
+<script src="themes.js?v=0.58"></script>
+<script src="admin.js?v=0.58"></script>
+<script src="virtual.js?v=0.58"></script>
+<script src="gate.js?v=0.58"></script>
 <script>boot(); $('#adminOpen').addEventListener('click', () => admin.open());</script>
 </body>
 </html>
