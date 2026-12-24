@@ -407,10 +407,17 @@ function renderBlock(b) {
   return b.type === 'text' ? renderTextBlock(b) : renderModuleBlock(b);
 }
 
-// Hinweis im leeren Freitextfeld; iPhone/iPad ohne Diktat-Knopf: Mikrofon der Tastatur
-const textPlaceholder = () => (doc.length > 1
-  ? (IS_IOS ? 'Freitext … Diktat: 🎤 auf der Tastatur' : 'Freitext …')
-  : (IS_IOS ? 'Text eingeben, mit 🎤 auf der Tastatur diktieren oder Bausteine hinzufügen …' : 'Text eingeben, diktieren oder Bausteine hinzufügen …'));
+// Hinweis im leeren Freitextfeld; iPhone/iPad ohne Diktat-Knopf: Mikrofon der Tastatur.
+// Ein Platzhalter kann nur Text, dort steht das Wort (Bildschirmleser), textHint() zeigt das Symbol.
+const IOS_HINT = { short: ['Freitext … Diktat: ', ' auf der Tastatur'], long: ['Text eingeben, mit ', ' auf der Tastatur diktieren oder Bausteine hinzufügen …'] };
+const iosHint = () => (doc.length > 1 ? IOS_HINT.short : IOS_HINT.long);
+const textPlaceholder = () => (IS_IOS ? iosHint().join('Mikrofon')
+  : doc.length > 1 ? 'Freitext …' : 'Text eingeben, diktieren oder Bausteine hinzufügen …');
+function textHint() {
+  if (!IS_IOS) return null;
+  const [before, after] = iosHint();
+  return el('div', { class: 'text-hint', 'aria-hidden': 'true' }, before, el('span', { class: 'ico-mic' }), after);
+}
 
 function renderTextBlock(b) {
   const ta = el('textarea', {
@@ -426,7 +433,7 @@ function renderTextBlock(b) {
   const hint = spell.hint(() => b.text, (v) => { b.text = ta.value = v; autosize(ta); saveDoc(); });
   // Diktat-Knopf im Feld selbst, damit man bei langen Protokollen nicht nach unten scrollen muss
   const card = el('div', { class: 'block block-text' + (b.pinned ? ' pinned' : ''), 'data-block': b.id },
-    el('div', { class: 'text-wrap' }, ta, micButton(b)),
+    el('div', { class: 'text-wrap' }, ta, textHint(), micButton(b)),
     el('div', { class: 'interim' }),
     hint.box);
   if (doc.length > 1) {
