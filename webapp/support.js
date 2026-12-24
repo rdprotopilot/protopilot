@@ -12,6 +12,7 @@
 // "Was ist neu": Neuerungen fuer Benutzer pro Version, neueste zuerst.
 // Bei jeder Version mit sichtbaren Neuerungen hier einen Eintrag ergaenzen.
 const NEWS = [
+  { v: '0.56', items: ['Behoben: Bei schlechtem Empfang konnten sich E-Mail und Passwort auf der Anmeldeseite beim Eintippen wieder leeren.'] },
   { v: '0.55', items: ['iPhone und iPad: Der Hinweis zum Diktieren zeigt jetzt das Mikrofon-Symbol so, wie es auf der Bildschirmtastatur aussieht.'] },
   { v: '0.54', items: [
     'iPhone und iPad: Der Diktat-Knopf 🎤 ist dort ausgeblendet, weil er in Bluefy nicht funktioniert. Zum Diktieren ins Textfeld tippen und das Mikrofon auf der Bildschirmtastatur verwenden. Fehlt es, hilft der Hinweis unter Einstellungen → Diktat. Auf Android bleibt alles gleich.'] },

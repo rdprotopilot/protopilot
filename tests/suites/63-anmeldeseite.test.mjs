@@ -31,6 +31,44 @@ export default async function (t) {
   ok(!(await P.textContent('body')).includes(hint) && await P.evaluate(() => cloud.info.announcement === ''), 'Hinweis an alle: ohne Anmeldung weder angezeigt noch geliefert');
   await P.screenshot({ path: t.out + '/63-anmeldeseite.png', fullPage: true });
 
+  // --- Schlechter Empfang: app_info antwortet erst, waehrend man schon tippt
+  {
+    const L = await newDevice(t, { name: 'Langsames Netz', cloud: true, init: () => {
+      const wait = new Promise((r) => { window.__antworten = r; }), orig = window.fetch;
+      window.fetch = async (...a) => { if (String(a[0].url || a[0]).includes('rpc/app_info')) await wait; return orig(...a); };
+    } });
+    const mail = `langsam-${s}@test.at`;
+    const form = () => L.evaluate(() => {
+      const [e, p] = document.querySelectorAll('#accountCard input'), a = document.activeElement;
+      return { mail: e.value, pw: p.value, fokus: a.name, cursor: a.type === 'password' ? a.selectionStart : null };
+    });
+    await L.fill('#accountCard input[type=email]', mail);
+    await L.click('#accountCard input[type=password]');
+    await L.keyboard.type(t.config.password);
+    await L.keyboard.press('ArrowLeft');
+    const vorher = await form();
+    ok(await L.evaluate(() => !cloud.info.signup_mode), 'Langsames Netz: Server hat beim Eintippen noch nicht geantwortet');
+    await L.evaluate(() => __antworten());
+    await L.waitForFunction(() => cloud.info.signup_mode);
+    const nachher = await form();
+    ok(nachher.mail === mail && nachher.pw === t.config.password, 'Antwort des Servers leert E-Mail und Passwort nicht');
+    ok(nachher.fokus === 'password' && JSON.stringify(vorher) === JSON.stringify(nachher), 'Cursor bleibt im Passwortfeld an derselben Stelle (Tastatur bleibt offen)');
+    const note = '#accountCard >> text=Neue Registrierungen sind derzeit geschlossen';
+    await L.evaluate(() => { cloud.info.signup_mode = 'closed'; cloud.render(); });
+    ok(await L.isVisible(note) && (await form()).pw === t.config.password, 'Hinweis erscheint nachträglich, Eingaben bleiben');
+    await L.evaluate(() => { cloud.info.signup_mode = 'open'; cloud.render(); });
+    ok(!(await L.locator(note).count()) && await L.locator('#accountCard .login').count() === 1, 'Hinweis verschwindet wieder, nur ein Formular');
+    await L.click('#accountCard >> text=Registrieren');
+    await L.waitForFunction(() => cloud.account && cloud.lastSync && !cloud.syncing, null, { timeout: 15000 });
+    ok(await L.evaluate((m) => cloud.account.email === m && !document.querySelector('#accountCard input'), mail), 'Registrieren mit den stehen gebliebenen Eingaben, Formular danach weg');
+    await openSettings(L);
+    await L.click('#accountCard >> text=Abmelden');
+    await L.waitForSelector('#gate #accountCard >> text=Registrieren');
+    const leer = await form();
+    ok(leer.mail === '' && leer.pw === '', 'Nach dem Abmelden ist das Formular leer');
+    await L.ctx.close();
+  }
+
   // --- Vorschau
   await P.click('#previewBtn');
   await P.waitForSelector('#dlg h3:text-is("Vorschau von ProtoPilot")');

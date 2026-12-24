@@ -483,6 +483,39 @@ const cloud = {
       el('button', { type: 'button', class: 'linkish', 'aria-label': 'Hinweis ausblenden', onclick: () => { store.save('announceSeen', text); this.renderAnnouncement(); } }, '✕')));
   },
 
+  // Anmeldeformular: wird nur einmal gebaut. render() laeuft auch, waehrend man tippt (z.B. wenn
+  // app_info bei schlechtem Empfang spaet antwortet); neue Felder waeren leer, Cursor und Tastatur
+  // weg. Aktualisiert werden deshalb nur die Hinweise ueber den Feldern.
+  renderLogin(card) {
+    const lost = store.load('lostSession', null);
+    if (!card.querySelector('.login')) {
+      const email = el('input', { type: 'email', name: 'email', required: true, autocomplete: 'username', placeholder: 'name@beispiel.at', value: lost ? lost.email : null });
+      const pw = el('input', { type: 'password', name: 'password', autocomplete: 'current-password', placeholder: 'mindestens 8 Zeichen' });
+      const run = async (btn, fn) => {
+        if (!email.reportValidity()) return;
+        btn.disabled = true;
+        try { await fn(); } catch (e) { toast(germanError(e), 'err'); } finally { btn.disabled = false; }
+      };
+      const needPw = () => { if (pw.value.length < 8) { toast('Das Passwort muss mindestens 8 Zeichen haben.', 'err'); return false; } return true; };
+      card.append(el('div', { class: 'login' },
+        el('div', { class: 'login-notes' }),
+        field('E-Mail', email),
+        field('Passwort', pw),
+        el('div', { class: 'row' },
+          el('button', { type: 'button', class: 'btn primary', onclick: (e) => needPw() && run(e.currentTarget, () => this.signIn(email.value.trim(), pw.value)) }, 'Anmelden'),
+          el('button', { type: 'button', class: 'btn', onclick: (e) => needPw() && run(e.currentTarget, () => this.signUp(email.value.trim(), pw.value)) }, 'Registrieren'),
+          el('span', { class: 'grow' }),
+          el('button', { type: 'button', class: 'btn small linkish', onclick: (e) => run(e.currentTarget, () => this.resetPassword(email.value.trim())) }, 'Passwort vergessen?'))));
+    }
+    const mode = this.info.signup_mode;
+    card.querySelector('.login-notes').replaceChildren(...kids(
+      lost ? el('p', { class: 'note warn', style: 'margin-top:0' }, `Deine Anmeldung ist abgelaufen. Bitte melde dich wieder mit ${lost.email} an`,
+        lost.pending ? ` – ${lost.pending} Änderung(en) auf diesem Gerät werden danach hochgeladen.` : '.') : null,
+      el('p', { class: 'help', style: 'margin-top:0' }, 'Melde dich an oder registriere dich, um ProtoPilot zu nutzen. Deine Bausteine, Formulare und Einstellungen werden gesichert und auf all deinen Geräten abgeglichen. Außerdem kannst du Teams beitreten.'),
+      mode === 'closed' ? el('p', { class: 'note' }, 'Neue Registrierungen sind derzeit geschlossen.') : null,
+      mode === 'domains' ? el('p', { class: 'note' }, 'Registrierung nur mit E-Mail-Adressen von ' + (this.info.allowed_domains || []).map((d) => '@' + d).join(', ') + '.') : null));
+  },
+
   render() {
     const card = $('#accountCard'), teamsCard = $('#teamsCard'), teamsHead = $('#teamsHead');
     if (!card) return;
@@ -494,7 +527,8 @@ const cloud = {
     $('#adminRole').textContent = this.info.is_owner
       ? 'Du bist Superadmin: Benutzer, Teams, Support-Tickets, Themes, Registrierung und den Hinweis an alle verwalten. Niemand kann dir die Rechte entziehen, und du ernennst die Superadmins.'
       : 'Du bist App-Admin: Benutzer, Teams, Support-Tickets, Themes, Registrierung und den Hinweis an alle verwalten.';
-    card.replaceChildren();
+    // Das Anmeldeformular bleibt stehen, solange man nicht angemeldet ist (siehe renderLogin)
+    if (this.account || !this.enabled || !card.querySelector('.login')) card.replaceChildren();
     teamsCard.replaceChildren();
     teamsHead.hidden = teamsCard.hidden = !this.account;
     const dot = $('#syncDot');
@@ -507,32 +541,7 @@ const cloud = {
       return;
     }
 
-    if (!this.account) {
-      const lost = store.load('lostSession', null);
-      const email = el('input', { type: 'email', name: 'email', required: true, autocomplete: 'username', placeholder: 'name@beispiel.at', value: lost ? lost.email : null });
-      const pw = el('input', { type: 'password', name: 'password', autocomplete: 'current-password', placeholder: 'mindestens 8 Zeichen' });
-      const run = async (btn, fn) => {
-        if (!email.reportValidity()) return;
-        btn.disabled = true;
-        try { await fn(); } catch (e) { toast(germanError(e), 'err'); } finally { btn.disabled = false; }
-      };
-      const needPw = () => { if (pw.value.length < 8) { toast('Das Passwort muss mindestens 8 Zeichen haben.', 'err'); return false; } return true; };
-      const mode = this.info.signup_mode;
-      card.append(...kids(
-        lost ? el('p', { class: 'note warn', style: 'margin-top:0' }, `Deine Anmeldung ist abgelaufen. Bitte melde dich wieder mit ${lost.email} an`,
-          lost.pending ? ` – ${lost.pending} Änderung(en) auf diesem Gerät werden danach hochgeladen.` : '.') : null,
-        el('p', { class: 'help', style: 'margin-top:0' }, 'Melde dich an oder registriere dich, um ProtoPilot zu nutzen. Deine Bausteine, Formulare und Einstellungen werden gesichert und auf all deinen Geräten abgeglichen. Außerdem kannst du Teams beitreten.'),
-        mode === 'closed' ? el('p', { class: 'note' }, 'Neue Registrierungen sind derzeit geschlossen.') : null,
-        mode === 'domains' ? el('p', { class: 'note' }, 'Registrierung nur mit E-Mail-Adressen von ' + (this.info.allowed_domains || []).map((d) => '@' + d).join(', ') + '.') : null,
-        field('E-Mail', email),
-        field('Passwort', pw),
-        el('div', { class: 'row' },
-          el('button', { type: 'button', class: 'btn primary', onclick: (e) => needPw() && run(e.currentTarget, () => this.signIn(email.value.trim(), pw.value)) }, 'Anmelden'),
-          el('button', { type: 'button', class: 'btn', onclick: (e) => needPw() && run(e.currentTarget, () => this.signUp(email.value.trim(), pw.value)) }, 'Registrieren'),
-          el('span', { class: 'grow' }),
-          el('button', { type: 'button', class: 'btn small linkish', onclick: (e) => run(e.currentTarget, () => this.resetPassword(email.value.trim())) }, 'Passwort vergessen?'))));
-      return;
-    }
+    if (!this.account) { this.renderLogin(card); return; }
 
     card.append(
       el('div', { class: 'row', style: 'margin-bottom:6px' },
