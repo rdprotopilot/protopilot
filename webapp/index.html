@@ -174,8 +174,9 @@ body.drag-on { user-select: none; -webkit-user-select: none; cursor: grabbing; }
 .mic { position: absolute; right: 6px; bottom: 6px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: var(--accent-soft); color: var(--accent); font-size: 20px; line-height: 1; }
 .mic:active { transform: scale(.95); }
 .mic.rec { background: var(--danger); color: #fff; font-size: 16px; animation: pulse 1.2s infinite; }
-.block-text:not(:has(.block-tools)) .doc-text { padding-bottom: 56px; }
-.block-text:has(.block-tools) .doc-text { min-height: 94px; }
+/* Platz fuer den Knopf nur, wenn es ihn gibt (nicht auf iPhone/iPad) */
+.block-text:has(.mic):not(:has(.block-tools)) .doc-text { padding-bottom: 56px; }
+.block-text:has(.mic):has(.block-tools) .doc-text { min-height: 94px; }
 #docBlocks .block-text.listening .doc-text { border-color: var(--danger); }
 .block-text .interim { display: none; }
 .block-text.listening .interim { display: block; }
@@ -363,7 +364,7 @@ textarea.internal-input { background: var(--warn-soft); }
 #toast.show { opacity: 1; }
 #toast.err { background: var(--danger); color: #fff; }
 </style>
-<link rel="stylesheet" href="themes.css?v=0.53">
+<link rel="stylesheet" href="themes.css?v=0.54">
 </head>
 <body>
 
@@ -495,6 +496,7 @@ textarea.internal-input { background: var(--warn-soft); }
 
     <h2>Diktat</h2>
     <div class="card pad">
+      <p class="note" id="dictIos" style="margin:0 0 12px" hidden>Auf iPhone und iPad diktierst du mit der Tastatur: ins Textfeld tippen, dann auf das Mikrofon 🎤 der Bildschirmtastatur. Fehlt es dort, in den iOS-Einstellungen unter Allgemein → Tastatur „Diktierfunktion aktivieren“ einschalten. Die Einstellungen hier gelten nur für den 🎤-Knopf auf anderen Geräten (z.&nbsp;B. Android).</p>
       <label class="field"><span>Sprache</span>
         <select id="lang">
           <option value="de-AT">Deutsch (Österreich)</option>
@@ -592,19 +594,19 @@ textarea.internal-input { background: var(--warn-soft); }
 <dialog id="dlg2"><form method="dialog" id="dlg2Form"></form></dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 
-<script src="config.js?v=0.53"></script>
-<script src="vendor/supabase.js?v=0.53"></script>
-<script src="app.js?v=0.53"></script>
-<script src="compose.js?v=0.53"></script>
-<script src="protocols.js?v=0.53"></script>
-<script src="spell.js?v=0.53"></script>
-<script src="catalog.js?v=0.53"></script>
-<script src="cloud.js?v=0.53"></script>
-<script src="support.js?v=0.53"></script>
-<script src="themes.js?v=0.53"></script>
-<script src="admin.js?v=0.53"></script>
-<script src="virtual.js?v=0.53"></script>
-<script src="gate.js?v=0.53"></script>
+<script src="config.js?v=0.54"></script>
+<script src="vendor/supabase.js?v=0.54"></script>
+<script src="app.js?v=0.54"></script>
+<script src="compose.js?v=0.54"></script>
+<script src="protocols.js?v=0.54"></script>
+<script src="spell.js?v=0.54"></script>
+<script src="catalog.js?v=0.54"></script>
+<script src="cloud.js?v=0.54"></script>
+<script src="support.js?v=0.54"></script>
+<script src="themes.js?v=0.54"></script>
+<script src="admin.js?v=0.54"></script>
+<script src="virtual.js?v=0.54"></script>
+<script src="gate.js?v=0.54"></script>
 <script>boot(); $('#adminOpen').addEventListener('click', () => admin.open());</script>
 </body>
 </html>

@@ -56,7 +56,7 @@ In jeder Testreihe gelten als Fehler: JavaScript-Ausnahmen im Browser und Text �
 | `12-gcs` | GCS-Vorlage: Summe der Punkte, nur gewählte Optionen im Text, Summenfeld im Feld-Editor |
 | `13-reihenfolge` | Baustein-Editor: Abschnitte per Ziehen und Pfeiltasten umsortieren, Zeichensetzung bleibt erhalten |
 | `20-drag` | Blöcke verschieben mit Maus, Touch (echte Touch-Ereignisse) und Tastatur |
-| `30-ios` | Bluefy-Hinweis auf iPhone/iPad, Tastatur-Diktat |
+| `30-ios` | Bluefy-Hinweis auf iPhone/iPad, kein Diktat-Knopf, Hinweis auf das Mikrofon der Tastatur |
 | `31-diktat` | Diktat-Knopf im Freitextfeld: ohne Scrollen erreichbar, Ziel-Feld rot markiert, Zwischenergebnis darunter, Wechsel des Felds, Beenden, Text und „＋ Taste“ nach dem Neuzeichnen am Ende |
 | `40-header` | Kopfzeile auf allen Bildschirmbreiten |
 | `41-name` | Name ProtoPilot, Icons, alte Sticks („DokuStick“) werden weiter erkannt |

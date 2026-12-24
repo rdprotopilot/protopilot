@@ -12,6 +12,8 @@
 // "Was ist neu": Neuerungen fuer Benutzer pro Version, neueste zuerst.
 // Bei jeder Version mit sichtbaren Neuerungen hier einen Eintrag ergaenzen.
 const NEWS = [
+  { v: '0.54', items: [
+    'iPhone und iPad: Der Diktat-Knopf 🎤 ist dort ausgeblendet, weil er in Bluefy nicht funktioniert. Zum Diktieren ins Textfeld tippen und das Mikrofon auf der Bildschirmtastatur verwenden. Fehlt es, hilft der Hinweis unter Einstellungen → Diktat. Auf Android bleibt alles gleich.'] },
   { v: '0.53', items: [
     'Diktat: Der Knopf 🎤 sitzt jetzt direkt im Freitextfeld, unten rechts. Bei langen Protokollen muss man nicht mehr ganz nach unten scrollen. Jedes Freitextfeld hat einen eigenen Knopf, das Diktat landet in genau diesem Feld.',
     'Während des Diktats ist das Feld rot umrandet, der Knopf zeigt ■ zum Beenden, und der gerade erkannte Text erscheint direkt unter dem Feld.',
@@ -109,7 +111,7 @@ function deviceInfo() {
     ['Bluetooth', navigator.bluetooth ? 'verfügbar' : 'nicht verfügbar'],
     ['Dongle', ble.connected ? (ble.device.virtual ? 'virtuell' : 'verbunden') + (s && !ble.device.virtual ? `, Firmware ${s.version}, ${s.usb ? 'am Zielgerät eingesteckt' : 'nicht am Zielgerät'}` : '') : 'nicht verbunden'],
     ['Tippverzögerung', settings.delay + ' ms'],
-    ['Diktat', SpeechRec ? settings.lang : 'nicht verfügbar'],
+    ['Diktat', IS_IOS ? 'über die Tastatur (iOS)' : SpeechRec ? settings.lang : 'nicht verfügbar'],
     ['Rechtschreibung', settings.spellcheck ? 'an' : 'aus'],
     ['Online', navigator.onLine ? 'ja' : 'nein'],
     ['User-Agent', ua],

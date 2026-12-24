@@ -73,7 +73,7 @@ Safari kann auf iPhone und iPad kein Bluetooth für Webseiten. Deshalb läuft Pr
 
 1. Bluefy aus dem App Store installieren.
 2. In Bluefy `protopilot.at/app` öffnen (leitet zu `https://rdprotopilot.github.io/protopilot/webapp/` weiter). Öffnet man die Seite in Safari, zeigt die App beide Schritte mit „Bluefy laden“ und „Link kopieren“ direkt an.
-3. **Diktat:** Falls der 🎤-Knopf in Bluefy nicht funktioniert, die Diktierfunktion der Bildschirmtastatur verwenden (Mikrofon-Taste).
+3. **Diktat:** Die Spracherkennung der App funktioniert in Bluefy nicht, der 🎤-Knopf ist auf iPhone und iPad deshalb ausgeblendet. Stattdessen ins Textfeld tippen und auf das Mikrofon der Bildschirmtastatur tippen. Fehlt es dort, in den iOS-Einstellungen unter *Allgemein → Tastatur* „Diktierfunktion aktivieren“ einschalten. Sprachbefehle und eigene Ersetzungen aus der App gelten dabei nicht.
 
 **iPad ohne SIM-Karte:** Die Verbindung zum Dongle läuft über Bluetooth und braucht **kein Internet**. Internet über einen Hotspot (z. B. vom Diensthandy) ist nur für die Synchronisierung von Konto und Teams, für das Diktat und zum ersten Laden der Seite nötig. Ohne Internet werden Änderungen an Bausteinen gesammelt und später hochgeladen.
 
@@ -131,7 +131,7 @@ Bausteine können **Auswahlfelder** enthalten, z. B. beim ABCDE-Schema:
 
 - **Ins Protokoll:** Tippt man einen interaktiven Baustein an, landet er im Fenster *Schreiben* als Karte mit Auswahl-Knöpfen. Einfache Bausteine ohne Felder werden wie bisher sofort getippt. ↧ legt jeden Baustein ins Protokoll, einfache als eigenen Textblock am Ende. So lässt sich jeder Baustein einzeln verschieben.
 - **Im Protokoll:** Optionen antippen, mit „…“ einen eigenen Wert eingeben. Dazwischen ist Freitext oder Diktat möglich. Blöcke entfernt man mit ✕.
-- **Diktat:** Jedes Freitextfeld hat unten rechts einen Knopf 🎤. Antippen startet das Diktat in genau dieses Feld, an die Stelle des Cursors (ohne Antippen des Felds ans Ende). Solange diktiert wird, ist das Feld rot umrandet und der erkannte Text erscheint darunter. ■ beendet das Diktat. Tippt man währenddessen in ein anderes Freitextfeld oder auf dessen 🎤, geht das Diktat dort weiter.
+- **Diktat:** Jedes Freitextfeld hat unten rechts einen Knopf 🎤 (nicht auf iPhone und iPad, siehe [iPhone & iPad](#iphone--ipad)). Antippen startet das Diktat in genau dieses Feld, an die Stelle des Cursors (ohne Antippen des Felds ans Ende). Solange diktiert wird, ist das Feld rot umrandet und der erkannte Text erscheint darunter. ■ beendet das Diktat. Tippt man währenddessen in ein anderes Freitextfeld oder auf dessen 🎤, geht das Diktat dort weiter.
 - **Freitext oben angeheftet:** In jedem neuen Protokoll steht der Freitext ganz oben (📌, farbiger Rahmen). Neue Bausteine und Protokollvorlagen kommen darunter, „＋ Taste“ landet ohne ausgewähltes Feld im Freitext.
   - Andere Bausteine lassen sich nicht darüber schieben.
   - Verschiebst du den Freitext selbst, löst sich die Anheftung, und er bleibt an der neuen Stelle.

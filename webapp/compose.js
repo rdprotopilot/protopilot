@@ -407,9 +407,14 @@ function renderBlock(b) {
   return b.type === 'text' ? renderTextBlock(b) : renderModuleBlock(b);
 }
 
+// Hinweis im leeren Freitextfeld; iPhone/iPad ohne Diktat-Knopf: Mikrofon der Tastatur
+const textPlaceholder = () => (doc.length > 1
+  ? (IS_IOS ? 'Freitext … Diktat: 🎤 auf der Tastatur' : 'Freitext …')
+  : (IS_IOS ? 'Text eingeben, mit 🎤 auf der Tastatur diktieren oder Bausteine hinzufügen …' : 'Text eingeben, diktieren oder Bausteine hinzufügen …'));
+
 function renderTextBlock(b) {
   const ta = el('textarea', {
-    class: 'doc-text', rows: 2, placeholder: doc.length > 1 ? 'Freitext …' : 'Text eingeben, diktieren oder Bausteine hinzufügen …',
+    class: 'doc-text', rows: 2, placeholder: textPlaceholder(),
     autocomplete: 'off', spellcheck: 'true',
     onfocus: () => {
       touchedAreas.add(ta);

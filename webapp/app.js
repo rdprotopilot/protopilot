@@ -3,7 +3,7 @@
 /* ================= Konstanten ================= */
 
 // Wird mit tools/version.sh zusammen mit sw.js und index.html erhoeht
-const APP_VERSION = '0.53';
+const APP_VERSION = '0.54';
 
 const SVC_UUID = '6e7a0001-4b3c-4f8e-9a1d-5c2b7d0a4e01';
 const CMD_UUID = '6e7a0002-4b3c-4f8e-9a1d-5c2b7d0a4e01';
@@ -470,7 +470,10 @@ function insertDictation(raw) {
 
 // Knopf 🎤 in jedem Freitextfeld (compose.js): diktiert in dieses Feld.
 // Laeuft das Diktat schon, wechselt es nur das Feld; im selben Feld beendet es das Diktat.
+// iPhone/iPad: kein Knopf. Die Spracherkennung geht in Bluefy nicht, auch wenn der Browser sie
+// meldet; dort diktiert man mit dem Mikrofon der Bildschirmtastatur (Hinweis im leeren Feld).
 function micButton(b) {
+  if (IS_IOS) return null;
   return el('button', {
     type: 'button', class: 'mic', title: 'Diktat in dieses Feld', 'aria-label': 'Diktat in dieses Feld',
     onclick: () => {
@@ -489,6 +492,7 @@ function updateMicBtn() {
     const b = card.querySelector('.mic');
     card.classList.toggle('listening', on);
     if (!on) card.querySelector('.interim').textContent = '';
+    if (!b) return; // iPhone/iPad
     b.classList.toggle('rec', on);
     b.textContent = on ? '■' : '🎤';
     b.title = on ? 'Diktat beenden' : 'Diktat in dieses Feld';
@@ -504,14 +508,7 @@ function showInterim(text) {
 }
 
 function startDictation() {
-  if (!SpeechRec) {
-    if (!IS_IOS) return toast('Spracheingabe wird von diesem Browser nicht unterstützt', 'err');
-    // Auf iPhone/iPad geht die Diktierfunktion der Tastatur immer
-    const ta = activeTextArea(), [s, e] = caretRange(ta);
-    ta.focus();
-    ta.setSelectionRange(s, e);
-    return toast('Tippe auf das Mikrofon 🎤 der Bildschirmtastatur, um zu diktieren.');
-  }
+  if (!SpeechRec) return toast('Spracheingabe wird von diesem Browser nicht unterstützt', 'err');
   rec = new SpeechRec();
   rec.lang = settings.lang;
   // Einzelne Saetze + automatischer Neustart ist auf Android zuverlaessiger als continuous
@@ -705,6 +702,7 @@ function renderSettings() {
   $('#delayVal').textContent = settings.delay;
   $('#lang').value = settings.lang;
   $('#voiceCmds').checked = settings.voiceCmds;
+  $('#dictIos').hidden = !IS_IOS;
   $('#blankLine').checked = settings.blankLine;
   $('#replacements').value = settings.replacements;
   $('#theme').value = settings.theme;

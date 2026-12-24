@@ -15,17 +15,28 @@ export default async function (t) {
   ok(await ipad.getAttribute('#statusArea a', 'href') === 'https://apps.apple.com/app/id1492822055', 'Link zu Bluefy im App Store');
   await ipad.click('#statusArea >> text=Link kopieren');
   ok(await ipad.evaluate(() => navigator.clipboard.readText()) === t.base + '/index.html', 'App-Link in Zwischenablage kopiert');
-  await ipad.evaluate(() => { doc[0].text = 'Pat. wach.'; saveDoc(); renderDoc(); });
-  await ipad.click('.block-text .mic');
-  ok((await ipad.textContent('#toast')).includes('Mikrofon'), 'iPad ohne Spracherkennung: Hinweis auf Tastatur-Diktat');
-  ok(await ipad.evaluate(() => document.activeElement.classList.contains('doc-text')), 'iPad: Textfeld fokussiert (Tastatur geht auf)');
-  ok(await ipad.evaluate(() => document.activeElement.selectionStart === 'Pat. wach.'.length), 'iPad: Cursor am Ende des vorhandenen Texts');
+  ok(!(await ipad.locator('.mic').count()), 'iPad: kein Diktat-Knopf');
   await ipad.screenshot({ path: t.out + '/70-ipad.png' });
   // iPhone
-  const iphone = await page(devices['iPhone 13']);
+  // iPhone; der Browser meldet eine Spracherkennung, die in Bluefy aber nicht funktioniert
+  const iphone = await page(devices['iPhone 13'], 'window.webkitSpeechRecognition = function () {};');
   ok(await iphone.isVisible('#statusArea >> text=Bluefy laden'), 'iPhone: Bluefy-Hinweis');
+  ok(!(await iphone.locator('.mic').count()), 'iPhone: kein Diktat-Knopf, auch wenn der Browser eine Spracherkennung meldet');
+  const hint = () => iphone.getAttribute('.doc-text', 'placeholder');
+  ok((await hint()).includes('🎤 auf der Tastatur'), 'Leeres Protokoll: Hinweis auf das Mikrofon der Tastatur');
+  await iphone.screenshot({ path: t.out + '/72-iphone-leer.png' });
+  await iphone.evaluate(() => { ['A', 'B'].forEach((l) => addToDoc(TEMPLATES.find((x) => x.title.startsWith(l)), { quiet: true })); });
+  ok((await hint()).includes('🎤 auf der Tastatur'), 'Mit Bausteinen: Hinweis im angehefteten Freitext');
+  ok(await iphone.evaluate(() => { const ta = document.querySelector('.doc-text'); ta.focus(); ta.setRangeText('Pat. wach.', 0, 0, 'end'); ta.dispatchEvent(new Event('input')); clearDoc(); return doc.length === 1 && !doc[0].text; }), 'Schreiben und Einsatz beenden ohne Knopf fehlerfrei');
+  await iphone.evaluate(() => { ['A', 'B'].forEach((l) => addToDoc(TEMPLATES.find((x) => x.title.startsWith(l)), { quiet: true })); });
   await iphone.screenshot({ path: t.out + '/71-iphone.png' });
+  await iphone.click('nav button[data-tab=settings]');
+  ok(await iphone.isVisible('#dictIos') && (await iphone.textContent('#dictIos')).includes('Diktierfunktion aktivieren'), 'Einstellungen → Diktat: Hinweis auf die Tastatur');
+  ok((await iphone.evaluate(() => deviceInfo())).includes('Diktat: über die Tastatur (iOS)'), 'Geräteinfos für Tickets: Diktat über die Tastatur');
+  await iphone.locator('#dictIos').scrollIntoViewIfNeeded();
+  await iphone.screenshot({ path: t.out + '/73-iphone-einstellungen.png' });
   // Desktop ohne Bluetooth (z.B. Firefox): alter Hinweis
   const desk = await page({ viewport: { width: 1200, height: 800 } }, "Object.defineProperty(navigator, 'maxTouchPoints', { get: () => 0 });");
   ok(!(await desk.evaluate(() => IS_IOS)) && await desk.isVisible('#statusArea >> text=Android: Chrome verwenden'), 'Desktop: allgemeiner Hinweis, kein iOS');
+  ok(await desk.locator('.mic').count() === 1 && await desk.getAttribute('.doc-text', 'placeholder') === 'Text eingeben, diktieren oder Bausteine hinzufügen …' && await desk.evaluate(() => $('#dictIos').hidden), 'Desktop: Diktat-Knopf bleibt, kein iOS-Hinweis');
 }
