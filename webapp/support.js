@@ -12,6 +12,10 @@
 // "Was ist neu": Neuerungen fuer Benutzer pro Version, neueste zuerst.
 // Bei jeder Version mit sichtbaren Neuerungen hier einen Eintrag ergaenzen.
 const NEWS = [
+  { v: '0.57', items: [
+    'Medikamente und Krankheiten im Protokoll suchen: Es werden alle Treffer angezeigt statt nur der ersten 8, die Dosen sind aufsteigend sortiert. Mit einer Zahl steht die genaue Dosis oben („concor 5“ → 5 mg vor 1,25 mg).',
+    'Reiter „Datenbank“: Die Tastatur schließt sich beim Suchen nicht mehr von selbst, lange Listen lassen sich mit „Weitere anzeigen“ ganz ansehen.',
+  ] },
   { v: '0.56', items: ['Behoben: Bei schlechtem Empfang konnten sich E-Mail und Passwort auf der Anmeldeseite beim Eintippen wieder leeren.'] },
   { v: '0.55', items: ['iPhone und iPad: Der Hinweis zum Diktieren zeigt jetzt das Mikrofon-Symbol so, wie es auf der Bildschirmtastatur aussieht.'] },
   { v: '0.54', items: [

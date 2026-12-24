@@ -77,6 +77,12 @@ const missingTable = (error) => error.code === '42P01' || error.code === 'PGRST2
 // Fuer die Suche: Gross/Klein und Akzente ignorieren
 const normText = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/\s+/g, ' ').trim();
 
+// Zum Sortieren: Zahlen nach ihrem Wert statt Zeichen fuer Zeichen (2,5 mg vor 10 mg).
+// Schreibweise wie in den Listen: Punkt vor drei Ziffern = Tausender, Komma = Dezimalstelle
+const sortKey = (s) => s.replace(/\d+(?:\.\d{3})*(?:,\d+)?/g, (n) => Number(n.replace(/\./g, '').replace(',', '.')).toFixed(3).padStart(14, '0'));
+const deCollator = new Intl.Collator('de');
+const compareKeys = (a, b) => deCollator.compare(a, b);
+
 const catalog = {
   med: [],
   dx: [],
@@ -89,6 +95,7 @@ const catalog = {
   lastList: null, // zuletzt gewaehlte Arzneimittelliste
   onlyPending: false,
   query: '',
+  frame: null, // Suchfeld und Liste im Reiter, siehe buildFrame
 
   get isAdmin() { return !!(cloud.account && cloud.info.is_admin); },
   key() { return cloud.account ? `u.${cloud.account.id}.catalog` : null; },
@@ -118,7 +125,8 @@ const catalog = {
         this.available = false; this.save(); this.render(); return;
       }
       if (C.list) this.listsAvailable = true;
-      this[kind] = data.sort((a, b) => (C.group ? C.group(a).localeCompare(C.group(b), 'de') : 0) || C.label(a).localeCompare(C.label(b), 'de'));
+      const rows = data.map((e) => ({ e, group: C.group ? C.group(e) : '', key: sortKey(C.label(e)) }));
+      this[kind] = rows.sort((a, b) => compareKeys(a.group, b.group) || compareKeys(a.key, b.key)).map((x) => x.e);
     }
     this.available = true;
     this.save();
@@ -179,11 +187,13 @@ const catalog = {
 
   // Jedes Suchwort muss vorkommen (Reihenfolge egal), z.B. "thrombo 100" -> "Thrombo ASS 100 mg".
   // Reihenfolge: Treffer im Namen (am Wortanfang zuerst) vor Treffern nur in
-  // Wirkstoff/Beschreibung, Freigegebene vor Vorschlaegen.
-  search(kind, q, limit = 8) {
+  // Wirkstoff/Beschreibung, Freigegebene vor Vorschlaegen. Zahlen genau vor teilweise: "concor 5"
+  // soll 5 mg vor 1,25 mg liefern (die Eingabetaste nimmt den ersten). Liefert immer alle Treffer.
+  search(kind, q) {
     const words = normText(q).split(' ').filter(Boolean);
     if (!words.length) return [];
     const C = CATALOGS[kind];
+    const numbers = words.filter((w) => /^\d+(?:[.,]\d+)*$/.test(w));
     const hits = [];
     for (const e of this[kind]) {
       const h = normText(C.haystack(e));
@@ -192,9 +202,11 @@ const catalog = {
       const inName = words.every((w) => name.includes(w));
       const i = name.indexOf(words[0]);
       const wordStart = i === 0 || (i > 0 && name[i - 1] === ' ');
-      hits.push({ e, score: (inName ? (wordStart ? 0 : 1) : 4) + (e.approved ? 0 : 2) });
+      const own = numbers.length ? h.match(/\d+(?:[.,]\d+)*/g) || [] : [];
+      const exact = numbers.every((n) => own.includes(n));
+      hits.push({ e, key: sortKey(C.label(e)), score: (inName ? (wordStart ? 0 : 1) : 4) + (e.approved ? 0 : 2) + (exact ? 0 : 0.5) });
     }
-    return hits.sort((a, b) => a.score - b.score || C.label(a.e).localeCompare(C.label(b.e), 'de')).slice(0, limit).map((x) => x.e);
+    return hits.sort((a, b) => a.score - b.score || compareKeys(a.key, b.key)).map((x) => x.e);
   },
 
   // Aehnliche Eintraege, um Doppelte schon beim Vorschlagen zu vermeiden
@@ -369,16 +381,28 @@ const catalog = {
       box.replaceChildren(...sub, el('div', { class: 'note warn' }, 'Die Arzneimittellisten sind noch nicht eingerichtet. Ein Admin muss einmalig die Migration supabase/migrations/20261028180000_arzneimittellisten.sql im Supabase-SQL-Editor ausführen.'));
       return;
     }
+    const key = `${kind}|${this.isAdmin}`;
+    if (!this.frame || this.frame.key !== key || !box.contains(this.frame.search)) this.frame = this.buildFrame(box, kind, key);
+    this.frame.update(sub);
+  },
+
+  // Suchfeld und Schaltflaechen einer Liste. Sie bleiben stehen, solange dieselbe Liste offen ist:
+  // render() laeuft bei jeder Synchronisation, mit einem neuen Suchfeld ginge die Tastatur zu.
+  // update() zeichnet nur, was sich dabei aendern kann (Umschalter, Zahlen, Eintraege).
+  buildFrame(box, kind, key) {
+    const C = CATALOGS[kind], STEP = 200;
+    let limit = STEP;
     const search = el('input', { type: 'search', placeholder: kind === 'med' ? 'Name oder Wirkstoff …' : C.list ? 'Medikament, Wirkstoff oder Krankheitsbild …' : 'Name, Abkürzung, Beschreibung …', value: this.query });
-    const list = el('div', { class: 'mods' });
+    const top = el('div'), list = el('div', { class: 'mods' });
+    const info = el('p', { class: 'help', style: 'margin:0 0 10px' });
+    const onlyPending = el('input', { type: 'checkbox', onchange: () => { this.onlyPending = onlyPending.checked; limit = STEP; this.render(); } });
+    const pendingText = el('span');
     const draw = () => {
-      this.query = search.value;
-      const q = normText(search.value);
       let entries = this[kind];
       if (this.onlyPending) entries = entries.filter((e) => !e.approved);
-      const words = q.split(' ').filter(Boolean);
+      const words = normText(this.query).split(' ').filter(Boolean);
       if (words.length) entries = entries.filter((e) => { const h = normText(C.haystack(e)); return words.every((w) => h.includes(w)); });
-      const shown = entries.slice(0, 200);
+      const shown = entries.slice(0, limit);
       // Arzneimittellisten nach Krankheitsbild gruppiert, wie in der Uebersicht der Liste
       const cards = [];
       let group = null;
@@ -388,12 +412,12 @@ const catalog = {
       }
       list.replaceChildren(...cards);
       if (!shown.length) list.append(el('div', { class: 'empty' }, this[kind].length ? 'Nichts gefunden.' : `${C.none || `Noch keine ${C.title}.`} Mit „＋“ den ersten Eintrag anlegen.`));
-      if (entries.length > shown.length) list.append(el('p', { class: 'help' }, `${entries.length - shown.length} weitere – bitte Suche verfeinern.`));
+      const rest = entries.length - shown.length;
+      if (rest > 0) list.append(el('button', { type: 'button', class: 'btn', onclick: () => { limit += STEP; draw(); } }, `Weitere anzeigen (${rest})`));
     };
-    search.addEventListener('input', draw);
-    draw();
+    search.addEventListener('input', () => { this.query = search.value; limit = STEP; draw(); });
     box.replaceChildren(...kids(
-      ...sub,
+      top,
       el('div', { class: 'row', style: 'margin-bottom:10px' },
         el('div', { class: 'grow', style: 'min-width:180px' }, search),
         el('button', { type: 'button', class: 'btn primary', onclick: () => this.edit(kind).then((e) => {
@@ -401,13 +425,22 @@ const catalog = {
           if (e) { this.query = kind === 'med' ? e.trade_name : e.name; this.render(); }
         }) }, this.isAdmin ? '＋ Neu' : '＋ Vorschlagen')),
       this.isAdmin ? el('div', { class: 'row', style: 'margin-bottom:10px' },
-        el('label', { class: 'check grow', style: 'min-height:36px' },
-          el('input', { type: 'checkbox', checked: this.onlyPending, onchange: (e) => { this.onlyPending = e.target.checked; this.render(); } }),
-          `Nur offene Vorschläge (${pend[kind]})`),
+        el('label', { class: 'check grow', style: 'min-height:36px' }, onlyPending, pendingText),
         el('button', { type: 'button', class: 'btn small', onclick: () => this.importCsv(kind) }, 'CSV importieren'),
         el('button', { type: 'button', class: 'btn small', onclick: () => this.exportCsv(kind) }, 'CSV exportieren')) : null,
-      el('p', { class: 'help', style: 'margin:0 0 10px' }, `${this[kind].filter((e) => e.approved).length} freigegeben` + (this.pending(kind).length ? ` · ${this.pending(kind).length} ${this.isAdmin ? 'offen' : 'eigene Vorschläge offen'}` : '')),
+      info,
       list));
+    const update = (sub) => {
+      const open = this.pending(kind).length;
+      top.replaceChildren(...sub);
+      // Suche von aussen geaendert (Reiter gewechselt, neuer Eintrag); beim Tippen sind beide gleich
+      if (search.value !== this.query) { search.value = this.query; limit = STEP; }
+      onlyPending.checked = this.onlyPending;
+      pendingText.textContent = `Nur offene Vorschläge (${open})`;
+      info.textContent = `${this[kind].filter((e) => e.approved).length} freigegeben` + (open ? ` · ${open} ${this.isAdmin ? 'offen' : 'eigene Vorschläge offen'}` : '');
+      draw();
+    };
+    return { key, search, update };
   },
 
   entryCard(kind, e) {

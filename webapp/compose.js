@@ -614,6 +614,9 @@ function drugContext(drug, fields, values) {
 
 const shorten = (s, n) => (s.length > n ? s.slice(0, n - 1).trimEnd() + '…' : s);
 
+// So viele Treffer auf einmal in der Liste, der Rest kommt mit "Weitere anzeigen"
+const SUGG_STEP = 100;
+
 // Suchfeld fuer Medikamente/Krankheiten: Treffer antippen, mehrere sammeln
 function renderLookup(f, values, onChange, label, mark) {
   const C = CATALOGS[f.type];
@@ -648,11 +651,23 @@ function renderLookup(f, values, onChange, label, mark) {
     sugg.replaceChildren();
     if (!q) return;
     const taken = new Set(list());
-    const hits = catalog.search(f.type, q, 8).filter((e) => !taken.has(C.label(e)));
-    for (const e of hits) {
-      sugg.append(el('button', { type: 'button', class: 'sugg-item', onclick: () => add(C.label(e)) },
-        el('span', { class: 'grow' }, C.label(e), C.detail(e) ? el('span', { class: 'help' }, ' · ' + shorten(C.detail(e), 70)) : null),
-        !e.approved ? el('span', { class: 'badge warn' }, 'Vorschlag') : null));
+    const hits = catalog.search(f.type, q).filter((e) => !taken.has(C.label(e)));
+    const item = (e) => el('button', { type: 'button', class: 'sugg-item', onclick: () => add(C.label(e)) },
+      el('span', { class: 'grow' }, C.label(e), C.detail(e) ? el('span', { class: 'help' }, ' · ' + shorten(C.detail(e), 70)) : null),
+      !e.approved ? el('span', { class: 'badge warn' }, 'Vorschlag') : null);
+    if (hits.length) {
+      // Alle Treffer in einer Liste mit eigenem Scrollbereich, sonst schoebe z.B. ein Wirkstoff
+      // mit 60 Eintraegen den Rest des Protokolls weit nach unten
+      let shown = 0;
+      const more = el('button', { type: 'button', class: 'btn small', onclick: () => showMore() });
+      const showMore = () => {
+        more.before(...hits.slice(shown, shown + SUGG_STEP).map(item));
+        shown += SUGG_STEP;
+        if (hits.length > shown) more.textContent = `Weitere anzeigen (${hits.length - shown})`; else more.remove();
+      };
+      if (hits.length > 1) sugg.append(el('div', { class: 'help' }, `${hits.length} Treffer`));
+      sugg.append(el('div', { class: 'sugg-list' }, more));
+      showMore();
     }
     const exact = hits.some((e) => normText(C.label(e)) === normText(q));
     if (!exact) {

@@ -30,7 +30,7 @@ Reines HTML/CSS/JavaScript **ohne Build-Schritt**. Die Skripte sind klassische `
 | `compose.js` | Feld-Syntax, Vorlagen, Protokoll im Schreiben-Fenster, Feld-Editor, Pflichtfeld-Prüfung, Verschieben per Ziehen |
 | `protocols.js` | Protokollvorlagen: Knopf 📋 im Schreiben-Reiter, Auswahl, Editor |
 | `spell.js` | Rechtschreibprüfung (Hunspell als WebAssembly, lädt `vendor/hunspell` und `vendor/dict` erst bei Bedarf per `import()`) |
-| `catalog.js` | Medikamente-/Krankheiten-Datenbank und Arzneimittellisten 1/2 (Laden, Suche, Vorschlag, Freigabe, CSV-Import) |
+| `catalog.js` | Medikamente-/Krankheiten-Datenbank und Arzneimittellisten 1/2 (Laden, Suche, Vorschlag, Freigabe, CSV-Import). `render()` läuft bei jeder Synchronisation, das Suchfeld (`buildFrame()`) bleibt dabei stehen |
 | `cloud.js` | Konto, Synchronisation, Teams |
 | `support.js` | Support & Feedback: Tickets, Ideen, häufige Fragen, „Was ist neu“ (`NEWS`), Geräteinfos, Abzeichen |
 | `themes.js` | Themes: Liste `THEMES`, Freigabe prüfen, `data-skin` am `<html>` setzen, Auswahl in den Einstellungen. Aussehen in `themes.css` |
@@ -106,7 +106,7 @@ In `sessionStorage` liegen `dokustick.doc` (das Protokoll, bleibt beim Neuladen 
 | `{{Name+:a\|b\|c}}` | Mehrfachauswahl |
 | `*a` | Vorauswahl |
 | `{{Name?…}}` | optional (sonst Pflichtfeld) |
-| `{{Name:@med}}` / `{{Name:@dx}}` | Suche in Medikamenten / Krankheiten (Liste) |
+| `{{Name:@med}}` / `{{Name:@dx}}` | Suche in Medikamenten / Krankheiten (Liste). `catalog.search()` liefert alle Treffer, `renderLookup()` zeigt sie in Schritten zu `SUGG_STEP` |
 | `{{Name:@al1}}` / `{{Name:@al2}}` | Medikamente aus Arzneimittelliste 1 / 2 als Knöpfe (Liste, „keine“ immer dabei) |
 | `{{Name:@kb1}}` / `{{Name:@kb2}}` | Krankheitsbild aus Arzneimittelliste 1 / 2 als Knöpfe (ein Wert) |
 | `{{Name?:=Summe}}` | Summe der Punkte aller gewählten Optionen im Baustein (`scoreSum`); Punkte stehen in der Option als „(4 Punkte)“, „(1 Punkt)“, „(2 Pkt.)“. Erst gefüllt, wenn jedes Feld mit Punkten gewählt ist. Das `?` lässt ältere App-Versionen das Feld als leere optionale Auswahl behandeln. |

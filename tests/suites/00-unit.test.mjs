@@ -89,6 +89,12 @@ export default async function (t) {
     eq(catalog.search('med', 'thrombo 100').map((e) => e.id), ['1'], 'Suche mit mehreren Wörtern');
     eq(catalog.search('med', 'bisoprolol').map((e) => e.id), ['2'], 'Suche nach Wirkstoff');
     eq(catalog.search('med', 'as').map((e) => e.id), ['1', '3'], 'Wortanfang vor Vorschlag');
+    catalog.med.push(...['10 mg', '2,5 mg', '1,25 mg', '1.000 mg', '500 mg'].map((dose, i) => ({ id: 'v' + i, trade_name: 'Variantol', ingredient: '', dose, approved: true })));
+    eq(catalog.search('med', 'variantol').map((e) => e.dose), ['1,25 mg', '2,5 mg', '10 mg', '500 mg', '1.000 mg'], 'Dosen nach Zahlenwert sortiert (Komma, Tausenderpunkt)');
+    eq(catalog.search('med', 'variantol 5').map((e) => e.dose), ['1,25 mg', '2,5 mg', '500 mg'], 'Zahl kommt nur teilweise vor: trotzdem gefunden');
+    catalog.med.push({ id: 'v5', trade_name: 'Variantol', ingredient: '', dose: '5 mg', approved: true });
+    eq(catalog.search('med', 'variantol 5').map((e) => e.dose), ['5 mg', '1,25 mg', '2,5 mg', '500 mg'], 'Genaue Dosis zuerst: „5“ vor „1,25“');
+    eq(catalog.search('med', 'variantol 2,5').map((e) => e.dose), ['2,5 mg'], 'Suche mit Dezimalzahl');
     eq(catalog.similar('med', { trade_name: 'thrombo ass ', dose: '100 MG' }), ['Thrombo ASS 100 mg'], 'Ähnliche Einträge erkannt');
 
     catalog.dx = [

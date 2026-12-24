@@ -335,6 +335,7 @@ Für Beschreibungen bei Krankheiten zusätzlich [`supabase/migrations/2026102323
   - **CSV exportieren:** Speichert alle freigegebenen Einträge im selben Format, z. B. als Sicherung oder zum Weitergeben.
 - **In Bausteinen:** Feldart „Medikamente (Datenbank)“ bzw. „Krankheiten (Datenbank)“ (Syntax `{{Dauermedikation:@med}}`, `{{Vorerkrankungen:@dx}}`).
   - Im Protokoll ins Suchfeld tippen. Jedes Wort muss vorkommen, „thrombo 100“ findet also „Thrombo ASS 100 mg“, und auch die Suche nach dem Wirkstoff funktioniert. Den gewünschten Treffer antippen, mehrere sind möglich.
+  - Es erscheinen **alle Treffer**, gleiche Medikamente nach Dosis aufsteigend. Darüber steht die Anzahl. Mit einer Zahl in der Suche steht die genaue Dosis oben („concor 5“ → 5 mg vor 1,25 mg). Die Liste lässt sich scrollen, bei mehr als 100 Treffern kommt der Rest mit „Weitere anzeigen“.
   - Im Text erscheinen nur **Handelsname und Dosis**.
   - „keine“ und „unbekannt“ stehen immer zur Auswahl. Nicht gefundene Einträge lassen sich als Freitext übernehmen oder gleich „in der Datenbank vorschlagen“.
   - Die Listen werden auf dem Gerät gespeichert, die Suche funktioniert also auch offline.

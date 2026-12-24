@@ -80,7 +80,7 @@ export default async function (t) {
   const { count: medCount } = await serviceClient().from('medications').select('id', { count: 'exact', head: true });
   const loaded = await A.evaluate(() => catalog.med.length);
   ok(medCount > 1000 && loaded === medCount, `Alle ${medCount} Medikamente geladen (App: ${loaded}), nicht nur die ersten 1000`);
-  ok(await A.evaluate(() => catalog.search('med', 'concor 5', 50).some((e) => e.trade_name === 'Concor' && e.dose === '5 mg') && catalog.search('med', 'bisoprolol').length > 0 && catalog.search('med', 'xarelto 20').some((e) => e.dose === '20 mg')),
+  ok(await A.evaluate(() => catalog.search('med', 'concor 5').some((e) => e.trade_name === 'Concor' && e.dose === '5 mg') && catalog.search('med', 'bisoprolol').length > 0 && catalog.search('med', 'xarelto 20').some((e) => e.dose === '20 mg')),
     'Suche in der importierten Liste: „concor 5“, „bisoprolol“, „xarelto 20“');
   await A.click('#dbTabs button[data-kind=dx]');
   // Export: gleiches Format wie der Import, nur freigegebene Eintraege
