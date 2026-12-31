@@ -1,48 +1,84 @@
 Name;Abkürzung/Beschreibung
 Arterielle Hypertonie;aHT, Bluthochdruck
-Koronare Herzkrankheit;KHK
+Koronare Herzkrankheit;KHK, CCS, Chronisches Koronarsyndrom
 Zustand nach Myokardinfarkt;Z. n. MI
+Zustand nach Koronarstent;PTCA, PCI, DES
 Herzinsuffizienz;HI
+Herzinsuffizienz mit erhaltener Pumpfunktion;HFpEF
+Linksventrikuläre Hypertrophie;LVH
 Vorhofflimmern;VHF
+Paroxysmales Vorhofflimmern;intermittierendes VHF
+Permanentes Vorhofflimmern;permanentes VHF
 Herzrhythmusstörung;HRST
 Herzklappenerkrankung;
+Aortenklappeninsuffizienz;Aorteninsuffizienz
+Mitralklappeninsuffizienz;Mitralinsuffizienz
+Trikuspidalklappeninsuffizienz;Trikuspidalinsuffizienz
 Herzschrittmacher-/ICD-Träger;SM/ICD
 Periphere arterielle Verschlusskrankheit;pAVK
+Karotisstenose;Carotisstenose
+Aortenaneurysma;Aneurysma der Aorta ascendens
 Zustand nach tiefer Beinvenenthrombose;Z. n. TVT
 Zustand nach Lungenembolie;Z. n. LAE
+Pulmonale Hypertonie;PH, Lungenhochdruck
 Zustand nach Schlaganfall;Z. n. Insult
 Transitorische ischämische Attacke;TIA
 Demenz;
+Alzheimer-Demenz;Morbus Alzheimer
 Morbus Parkinson;IPS
 Epilepsie;
 Multiple Sklerose;MS
 Migräne;
 Polyneuropathie;PNP
 Diabetes mellitus Typ 1;DM1
-Diabetes mellitus Typ 2;DM2
+Diabetes mellitus Typ 2;DM2, DM II
+Prädiabetes;
 Adipositas;
 Hyperlipidämie;
 Hypothyreose;
 Hyperthyreose;
 Gicht;
 Chronisch obstruktive Lungenerkrankung;COPD
+Lungenemphysem;
 Asthma bronchiale;
 Obstruktives Schlafapnoe-Syndrom;OSAS
-Chronische Niereninsuffizienz;CNI
+Interstitielle Lungenerkrankung;ILD
+Lungenfibrose;
+Farmerlunge;exogen-allergische Alveolitis
+Langzeit-Sauerstofftherapie;LTOT, Heimsauerstoff
+Zustand nach Pneumonie;Lungenentzündung
+Chronische Niereninsuffizienz;CNI, CKD
 Dialysepflichtige Niereninsuffizienz;Dialyse
+Akutes Nierenversagen;ANV, AKI, akuter Nierenschaden
 Benigne Prostatahyperplasie;BPH
+Zustand nach Hysterektomie;Gebärmutterentfernung
 Gastroösophageale Refluxkrankheit;GERD
 Leberzirrhose;
+Fettlebererkrankung;MAFLD, Fettleber
+Morbus Meulengracht;Gilbert-Syndrom
 Morbus Crohn;
 Colitis ulcerosa;
+Divertikulitis;Sigmadivertikulitis
+Zustand nach Hemikolektomie;
+Zustand nach Cholezystektomie;CHE, Gallenblasenentfernung
 Arthrose;
+Coxarthrose;Hüftarthrose
+Hüftkopfnekrose;
+Zustand nach Knie-TEP;Kniegelenkersatz
 Osteoporose;
 Rheumatoide Arthritis;RA
-Chronische Rückenschmerzen;
+Chronische Rückenschmerzen;Lumbalgie
+Spondylarthrose;
+Bandscheibenprotrusion;Diskusprotrusion
+Zustand nach Bandscheiben-OP;Diskus-OP
+Zustand nach Wirbelkörperfraktur;LWK-Fraktur
+Zustand nach Beckenfraktur;Beckenringfraktur
+Zustand nach Oberschenkelfraktur;Femurfraktur, Trochanterfraktur
 Depression;
 Angststörung;
 Schizophrenie;
 Alkoholabhängigkeit;C2-Abusus
+Nikotinabusus;Raucher
 HIV-Infektion;HIV
 Chronische Hepatitis B;HBV
 Chronische Hepatitis C;HCV

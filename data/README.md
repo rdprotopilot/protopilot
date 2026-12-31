@@ -4,7 +4,7 @@ Importdateien für *Datenbank → CSV importieren* (nur App-Admins). Bereits vor
 
 | Datei | Inhalt |
 |---|---|
-| `krankheiten-volkskrankheiten.csv` | 53 häufige Vorerkrankungen (Volkskrankheiten) mit gängigen Abkürzungen, nach Organsystemen geordnet |
+| `krankheiten-volkskrankheiten.csv` | 89 häufige Vorerkrankungen mit gängigen Abkürzungen und Suchbegriffen, nach Organsystemen geordnet. Am 31.12.2026 um 36 Einträge ergänzt. |
 | `medikamente-oesterreich.csv` | 3956 in Österreich zugelassene Präparate der meistverordneten Wirkstoffgruppen (Details unten) |
 
 Format: Semikolon-getrennt, UTF-8, Kopfzeile `Name;Abkürzung/Beschreibung` (Medikamente: `Handelsname;Wirkstoff;Dosis`). Mit *CSV exportieren* erzeugt die App dasselbe Format.

@@ -67,7 +67,7 @@ export default async function (t) {
   await chooser2.setFiles(path.join(ROOT, 'data', 'krankheiten-volkskrankheiten.csv'));
   await A.waitForFunction(() => /importiert, \d+ übersprungen/.test(document.querySelector('#toast').textContent) && !document.querySelector('#toast').textContent.startsWith('2 neu'));
   const m = (await A.textContent('#toast')).match(/(\d+) neu importiert, (\d+) übersprungen/);
-  ok(m && Number(m[1]) + Number(m[2]) === 53, 'Mitgelieferte Liste data/krankheiten-volkskrankheiten.csv: ' + (m && m[0]));
+  ok(m && Number(m[1]) + Number(m[2]) === 89, 'Mitgelieferte Liste data/krankheiten-volkskrankheiten.csv: ' + (m && m[0]));
   ok(await A.evaluate(() => catalog.search('dx', 'pavk').some((e) => e.name === 'Periphere arterielle Verschlusskrankheit')), 'Suche nach Abkürzung „pavk“ findet pAVK');
   // Mitgelieferte Medikamentenliste: mehr als 1000 Zeilen, die App muss seitenweise laden (Supabase max_rows = 1000)
   await A.click('#dbTabs button[data-kind=med]');
