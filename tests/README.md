@@ -76,6 +76,7 @@ In jeder Testreihe gelten als Fehler: JavaScript-Ausnahmen im Browser und Text �
 | `79-themes-aussehen` | Aussehen jedes Themes aus `THEMES`: eigene Farben hell und dunkel, Kontraste (Text ab 7:1, sonst ab 4,5:1, auch aufgeklappte Auswahllisten wie in Chrome unter Windows), Treffflächen, gewählte Chips in der Akzentfarbe, Vorschau in der Administration, Farbe der Browser-Leiste; Schlicht Türkis/Schwarz: Dialog ohne Unschärfe, Fokusring, Screenshots hell und dunkel |
 | `80-catalog` | Medikamente & Krankheiten: Vorschlag, Freigabe, CSV-Import, Suche im Protokoll *(Datenbank)* |
 | `81-arzneimittellisten` | Arzneimittellisten: Reiter Liste 1/2 nach Krankheitsbild, neuer Eintrag, Vorlagen Venenzugang (Liste 2) und Liste 1, Krankheitsbild vorbelegen und hervorheben, Dosierung/KI-Hinweise, Aufklärung, Server ohne Migration *(Datenbank)* |
+| `85-website` | Infoseite `website/`: keine Skripte und nichts von fremden Servern, alle Dateien vorhanden, Bilder mit Alternativtext, kein seitlicher Überlauf (320–1280 px), eigene Schrift, Sprungadressen, Bausteine zum Antippen (auch per Tastatur), Ruhezustand ohne Bewegung, Ablauf beim Scrollen, dunkle Fotos, Unterseiten |
 | `90-db-rls`, `91-db-admin`, `92-db-catalog`, `93-db-standard`, `94-db-support`, `95-db-themes`, `96-db-arzneimittellisten`, `97-db-superadmin` | Zugriffsregeln der Datenbank direkt über die API *(Datenbank)* |
 
 ## Eigene Tests schreiben

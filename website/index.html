@@ -9,6 +9,7 @@
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="canonical" href="https://protopilot.at/">
 <meta property="og:type" content="website">
@@ -22,228 +23,175 @@
 <body>
 <a class="skip" href="#inhalt">Zum Inhalt</a>
 
-<header class="top">
-  <div class="wrap">
+<header class="top paper g">
+  <div class="w bar">
     <a class="brand" href="./"><picture><source srcset="img/logo-dunkel.svg" media="(prefers-color-scheme: dark)"><img src="img/logo.svg" alt="ProtoPilot" width="154" height="34"></picture></a>
     <nav aria-label="Seitenbereiche">
       <a href="#so-gehts">So geht's</a>
-      <a href="#funktionen">Funktionen</a>
+      <a href="#funktionen">Bausteine</a>
+      <a href="#stick">Stick verbinden</a>
       <a href="#datenschutz">Sicherheit</a>
       <a href="#bezug">Bezug</a>
       <a href="#fragen">Fragen</a>
     </nav>
-    <a class="btn small primary" href="/app">Web-App öffnen</a>
+    <a class="btn line" href="/app">Web-App öffnen</a>
   </div>
 </header>
 
 <main id="inhalt">
 
-<section class="hero">
-  <div class="wrap">
-    <div>
-      <span class="eyebrow">Für die Einsatzdokumentation</span>
-      <h1>Dein Pilot fürs <em>Protokoll.</em></h1>
-      <p class="lead">Stell dein Protokoll am Handy oder iPad zusammen: antippen, diktieren, fertig. Ein kleiner USB-Stick tippt es dann ins Dokumentationsprogramm, als wäre er eine Tastatur.</p>
-      <div class="actions">
-        <a class="btn primary" href="#bezug">Stick anfragen</a>
-        <a class="btn" href="#so-gehts">So funktioniert's</a>
-      </div>
-      <ul class="checks">
-        <li>Keine Installation am Zielgerät</li>
-        <li>Kein Internet nötig</li>
-        <li>Protokolle bleiben am Handy</li>
-      </ul>
+<section class="hero paper g" aria-labelledby="h-start">
+  <div class="w hmain">
+    <div class="txt">
+      <h1 id="h-start">Drei Handgriffe, dann steht's drin.</h1>
+      <p>Der Stick schreibt dein Protokoll ins Dokumentationsprogramm. <b>Zusammenstellen tust du es am Handy oder Tablet.</b></p>
+      <p class="acts"><a class="btn" href="#bezug">Stick anfragen</a></p>
     </div>
-    <div class="hero-visual">
-      <div class="phone"><img src="img/app-protokoll.webp" alt="ProtoPilot am Handy: Protokoll mit Freitext und den Bausteinen A – Atemwege und B – Belüftung, darunter der Knopf „Alles senden“" width="780" height="1426"></div>
-      <div class="stick-badge" aria-hidden="true">
-        <svg viewBox="0 0 64 26"><rect x="1" y="7" width="14" height="12" rx="2" fill="#a9b4b3"/><rect x="13" y="2" width="50" height="22" rx="7" fill="#0b6f6a"/><circle cx="54" cy="13" r="3" fill="#59b7ff"/></svg>
-        <span>ProtoPilot-Stick<small>tippt am Zielgerät</small></span>
-      </div>
+    <figure class="pic">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="img/stick-dunkel-600.webp 600w, img/stick-dunkel-876.webp 876w" sizes="(max-width: 860px) 116vw, 730px">
+        <img src="img/stick-876.webp" srcset="img/stick-600.webp 600w, img/stick-876.webp 876w" sizes="(max-width: 860px) 116vw, 730px" width="876" height="400" alt="Der ProtoPilot-Stick: blaues Gehäuse mit Logo, vorne schaut der USB-Stecker heraus.">
+      </picture>
+    </figure>
+  </div>
+</section>
+
+<!-- So geht's: Die Szene bleibt beim Scrollen stehen und spielt die drei Schritte ab (style.css, Abschnitt "So geht's").
+     Ohne Scroll-Animationen oder mit "Bewegung reduzieren" steht der fertige Zustand da. -->
+<section id="so-gehts" class="story" aria-labelledby="h-so">
+  <div class="g stage">
+    <div class="steps">
+      <h2 id="h-so" class="vh">So geht's</h2>
+      <ol>
+        <li class="step s1"><b><span aria-hidden="true">1</span>Einstecken</b><p>Den Stick ans Tablet oder an den PC stecken. Er meldet sich wie eine Tastatur, installiert wird nichts.</p></li>
+        <li class="step s2"><b><span aria-hidden="true">2</span>Antippen</b><p>In der Web-App am Handy oder Tablet Bausteine antippen und Werte eintragen. Dazwischen Freitext tippen oder diktieren.</p></li>
+        <li class="step s3"><b><span aria-hidden="true">3</span>Senden</b><p>Am Zielgerät ins Textfeld klicken und in der App auf „Alles senden“ tippen. Der Stick schreibt das Protokoll, samt Umlauten.</p></li>
+      </ol>
+    </div>
+    <div class="scene" aria-hidden="true">
+      <div class="tab"><div class="mon">
+        <div class="mbar"><span>Einsatzdokumentation</span><span class="wc">–□×</span></div>
+        <div class="mbody"><div class="mlabel">Befund</div><div class="mfield">
+<!-- TIPPTEXT: erzeugt mit "node tools/infoseite-tipptext.mjs", Text dort aendern -->
+<div class="tx" style="--n:374"><div class="tp" style="--s:0;--e:51"><span class="c" style="--i:0">P</span><span class="c" style="--i:1">a</span><span class="c" style="--i:2">t</span><span class="c" style="--i:3">.</span><span class="c" style="--i:4"> </span><span class="c" style="--i:5">s</span><span class="c" style="--i:6">i</span><span class="c" style="--i:7">t</span><span class="c" style="--i:8">z</span><span class="c" style="--i:9">e</span><span class="c" style="--i:10">n</span><span class="c" style="--i:11">d</span><span class="c" style="--i:12"> </span><span class="c" style="--i:13">i</span><span class="c" style="--i:14">m</span><span class="c" style="--i:15"> </span><span class="c" style="--i:16">W</span><span class="c" style="--i:17">o</span><span class="c" style="--i:18">h</span><span class="c" style="--i:19">n</span><span class="c" style="--i:20">z</span><span class="c" style="--i:21">i</span><span class="c" style="--i:22">m</span><span class="c" style="--i:23">m</span><span class="c" style="--i:24">e</span><span class="c" style="--i:25">r</span><span class="c" style="--i:26"> </span><span class="c" style="--i:27">a</span><span class="c" style="--i:28">n</span><span class="c" style="--i:29">g</span><span class="c" style="--i:30">e</span><span class="c" style="--i:31">t</span><span class="c" style="--i:32">r</span><span class="c" style="--i:33">o</span><span class="c" style="--i:34">f</span><span class="c" style="--i:35">f</span><span class="c" style="--i:36">e</span><span class="c" style="--i:37">n</span><span class="c" style="--i:38">,</span><span class="c" style="--i:39"> </span><span class="c" style="--i:40">a</span><span class="c" style="--i:41">n</span><span class="c" style="--i:42">s</span><span class="c" style="--i:43">p</span><span class="c" style="--i:44">r</span><span class="c" style="--i:45">e</span><span class="c" style="--i:46">c</span><span class="c" style="--i:47">h</span><span class="c" style="--i:48">b</span><span class="c" style="--i:49">a</span><span class="c" style="--i:50">r</span><span class="c" style="--i:51">.</span><i class="k"></i></div><div class="tp" style="--s:52;--e:172"><span class="c" style="--i:52">A</span><span class="c" style="--i:53"> </span><span class="c" style="--i:54">–</span><span class="c" style="--i:55"> </span><span class="c" style="--i:56">A</span><span class="c" style="--i:57">t</span><span class="c" style="--i:58">e</span><span class="c" style="--i:59">m</span><span class="c" style="--i:60">w</span><span class="c" style="--i:61">e</span><span class="c" style="--i:62">g</span><span class="c" style="--i:63">e</span><span class="c" style="--i:64">:</span><span class="c" style="--i:65"> </span><span class="c" style="--i:66">f</span><span class="c" style="--i:67">r</span><span class="c" style="--i:68">e</span><span class="c" style="--i:69">i</span><span class="c" style="--i:70"> </span><span class="c" style="--i:71">u</span><span class="c" style="--i:72">n</span><span class="c" style="--i:73">d</span><span class="c" style="--i:74"> </span><span class="c" style="--i:75">s</span><span class="c" style="--i:76">i</span><span class="c" style="--i:77">c</span><span class="c" style="--i:78">h</span><span class="c" style="--i:79">e</span><span class="c" style="--i:80">r</span><span class="c" style="--i:81">,</span><span class="c" style="--i:82"> </span><span class="c" style="--i:83">k</span><span class="c" style="--i:84">e</span><span class="c" style="--i:85">i</span><span class="c" style="--i:86">n</span><span class="c" style="--i:87">e</span><span class="c" style="--i:88"> </span><span class="c" style="--i:89">R</span><span class="c" style="--i:90">ö</span><span class="c" style="--i:91">t</span><span class="c" style="--i:92">u</span><span class="c" style="--i:93">n</span><span class="c" style="--i:94">g</span><span class="c" style="--i:95"> </span><span class="c" style="--i:96">o</span><span class="c" style="--i:97">d</span><span class="c" style="--i:98">e</span><span class="c" style="--i:99">r</span><span class="c" style="--i:100"> </span><span class="c" style="--i:101">S</span><span class="c" style="--i:102">c</span><span class="c" style="--i:103">h</span><span class="c" style="--i:104">w</span><span class="c" style="--i:105">e</span><span class="c" style="--i:106">l</span><span class="c" style="--i:107">l</span><span class="c" style="--i:108">u</span><span class="c" style="--i:109">n</span><span class="c" style="--i:110">g</span><span class="c" style="--i:111">,</span><span class="c" style="--i:112"> </span><span class="c" style="--i:113">A</span><span class="c" style="--i:114">t</span><span class="c" style="--i:115">m</span><span class="c" style="--i:116">u</span><span class="c" style="--i:117">n</span><span class="c" style="--i:118">g</span><span class="c" style="--i:119"> </span><span class="c" style="--i:120">v</span><span class="c" style="--i:121">o</span><span class="c" style="--i:122">r</span><span class="c" style="--i:123">h</span><span class="c" style="--i:124">a</span><span class="c" style="--i:125">n</span><span class="c" style="--i:126">d</span><span class="c" style="--i:127">e</span><span class="c" style="--i:128">n</span><span class="c" style="--i:129">.</span><span class="c" style="--i:130"> </span><span class="c" style="--i:131">M</span><span class="c" style="--i:132">a</span><span class="c" style="--i:133">ß</span><span class="c" style="--i:134">n</span><span class="c" style="--i:135">a</span><span class="c" style="--i:136">h</span><span class="c" style="--i:137">m</span><span class="c" style="--i:138">e</span><span class="c" style="--i:139">n</span><span class="c" style="--i:140">:</span><span class="c" style="--i:141"> </span><span class="c" style="--i:142">k</span><span class="c" style="--i:143">e</span><span class="c" style="--i:144">i</span><span class="c" style="--i:145">n</span><span class="c" style="--i:146">e</span><span class="c" style="--i:147"> </span><span class="c" style="--i:148">I</span><span class="c" style="--i:149">n</span><span class="c" style="--i:150">t</span><span class="c" style="--i:151">e</span><span class="c" style="--i:152">r</span><span class="c" style="--i:153">v</span><span class="c" style="--i:154">e</span><span class="c" style="--i:155">n</span><span class="c" style="--i:156">t</span><span class="c" style="--i:157">i</span><span class="c" style="--i:158">o</span><span class="c" style="--i:159">n</span><span class="c" style="--i:160">e</span><span class="c" style="--i:161">n</span><span class="c" style="--i:162"> </span><span class="c" style="--i:163">n</span><span class="c" style="--i:164">o</span><span class="c" style="--i:165">t</span><span class="c" style="--i:166">w</span><span class="c" style="--i:167">e</span><span class="c" style="--i:168">n</span><span class="c" style="--i:169">d</span><span class="c" style="--i:170">i</span><span class="c" style="--i:171">g</span><span class="c" style="--i:172">.</span><i class="k"></i></div><div class="tp" style="--s:173;--e:1000000"><span class="c" style="--i:173">B</span><span class="c" style="--i:174"> </span><span class="c" style="--i:175">–</span><span class="c" style="--i:176"> </span><span class="c" style="--i:177">B</span><span class="c" style="--i:178">e</span><span class="c" style="--i:179">l</span><span class="c" style="--i:180">ü</span><span class="c" style="--i:181">f</span><span class="c" style="--i:182">t</span><span class="c" style="--i:183">u</span><span class="c" style="--i:184">n</span><span class="c" style="--i:185">g</span><span class="c" style="--i:186">:</span><span class="c" style="--i:187"> </span><span class="c" style="--i:188">A</span><span class="c" style="--i:189">t</span><span class="c" style="--i:190">m</span><span class="c" style="--i:191">u</span><span class="c" style="--i:192">n</span><span class="c" style="--i:193">g</span><span class="c" style="--i:194"> </span><span class="c" style="--i:195">u</span><span class="c" style="--i:196">n</span><span class="c" style="--i:197">a</span><span class="c" style="--i:198">u</span><span class="c" style="--i:199">f</span><span class="c" style="--i:200">f</span><span class="c" style="--i:201">ä</span><span class="c" style="--i:202">l</span><span class="c" style="--i:203">l</span><span class="c" style="--i:204">i</span><span class="c" style="--i:205">g</span><span class="c" style="--i:206">,</span><span class="c" style="--i:207"> </span><span class="c" style="--i:208">k</span><span class="c" style="--i:209">e</span><span class="c" style="--i:210">i</span><span class="c" style="--i:211">n</span><span class="c" style="--i:212">e</span><span class="c" style="--i:213"> </span><span class="c" style="--i:214">Z</span><span class="c" style="--i:215">y</span><span class="c" style="--i:216">a</span><span class="c" style="--i:217">n</span><span class="c" style="--i:218">o</span><span class="c" style="--i:219">s</span><span class="c" style="--i:220">e</span><span class="c" style="--i:221">,</span><span class="c" style="--i:222"> </span><span class="c" style="--i:223">A</span><span class="c" style="--i:224">F</span><span class="c" style="--i:225"> </span><span class="c" style="--i:226">1</span><span class="c" style="--i:227">4</span><span class="c" style="--i:228">/</span><span class="c" style="--i:229">m</span><span class="c" style="--i:230">i</span><span class="c" style="--i:231">n</span><span class="c" style="--i:232">,</span><span class="c" style="--i:233"> </span><span class="c" style="--i:234">A</span><span class="c" style="--i:235">t</span><span class="c" style="--i:236">e</span><span class="c" style="--i:237">m</span><span class="c" style="--i:238">t</span><span class="c" style="--i:239">i</span><span class="c" style="--i:240">e</span><span class="c" style="--i:241">f</span><span class="c" style="--i:242">e</span><span class="c" style="--i:243"> </span><span class="c" style="--i:244">n</span><span class="c" style="--i:245">o</span><span class="c" style="--i:246">r</span><span class="c" style="--i:247">m</span><span class="c" style="--i:248">a</span><span class="c" style="--i:249">l</span><span class="c" style="--i:250">,</span><span class="c" style="--i:251"> </span><span class="c" style="--i:252">S</span><span class="c" style="--i:253">p</span><span class="c" style="--i:254">O</span><span class="c" style="--i:255">2</span><span class="c" style="--i:256"> </span><span class="c" style="--i:257">9</span><span class="c" style="--i:258">7</span><span class="c" style="--i:259"> </span><span class="c" style="--i:260">%</span><span class="c" style="--i:261">,</span><span class="c" style="--i:262"> </span><span class="c" style="--i:263">k</span><span class="c" style="--i:264">e</span><span class="c" style="--i:265">i</span><span class="c" style="--i:266">n</span><span class="c" style="--i:267"> </span><span class="c" style="--i:268">E</span><span class="c" style="--i:269">i</span><span class="c" style="--i:270">n</span><span class="c" style="--i:271">s</span><span class="c" style="--i:272">a</span><span class="c" style="--i:273">t</span><span class="c" style="--i:274">z</span><span class="c" style="--i:275"> </span><span class="c" style="--i:276">d</span><span class="c" style="--i:277">e</span><span class="c" style="--i:278">r</span><span class="c" style="--i:279"> </span><span class="c" style="--i:280">A</span><span class="c" style="--i:281">t</span><span class="c" style="--i:282">e</span><span class="c" style="--i:283">m</span><span class="c" style="--i:284">h</span><span class="c" style="--i:285">i</span><span class="c" style="--i:286">l</span><span class="c" style="--i:287">f</span><span class="c" style="--i:288">s</span><span class="c" style="--i:289">m</span><span class="c" style="--i:290">u</span><span class="c" style="--i:291">s</span><span class="c" style="--i:292">k</span><span class="c" style="--i:293">u</span><span class="c" style="--i:294">l</span><span class="c" style="--i:295">a</span><span class="c" style="--i:296">t</span><span class="c" style="--i:297">u</span><span class="c" style="--i:298">r</span><span class="c" style="--i:299">,</span><span class="c" style="--i:300"> </span><span class="c" style="--i:301">B</span><span class="c" style="--i:302">r</span><span class="c" style="--i:303">u</span><span class="c" style="--i:304">s</span><span class="c" style="--i:305">t</span><span class="c" style="--i:306">k</span><span class="c" style="--i:307">o</span><span class="c" style="--i:308">r</span><span class="c" style="--i:309">b</span><span class="c" style="--i:310">h</span><span class="c" style="--i:311">e</span><span class="c" style="--i:312">b</span><span class="c" style="--i:313">u</span><span class="c" style="--i:314">n</span><span class="c" style="--i:315">g</span><span class="c" style="--i:316">:</span><span class="c" style="--i:317"> </span><span class="c" style="--i:318">s</span><span class="c" style="--i:319">e</span><span class="c" style="--i:320">i</span><span class="c" style="--i:321">t</span><span class="c" style="--i:322">e</span><span class="c" style="--i:323">n</span><span class="c" style="--i:324">g</span><span class="c" style="--i:325">l</span><span class="c" style="--i:326">e</span><span class="c" style="--i:327">i</span><span class="c" style="--i:328">c</span><span class="c" style="--i:329">h</span><span class="c" style="--i:330">.</span><span class="c" style="--i:331"> </span><span class="c" style="--i:332">M</span><span class="c" style="--i:333">a</span><span class="c" style="--i:334">ß</span><span class="c" style="--i:335">n</span><span class="c" style="--i:336">a</span><span class="c" style="--i:337">h</span><span class="c" style="--i:338">m</span><span class="c" style="--i:339">e</span><span class="c" style="--i:340">n</span><span class="c" style="--i:341">:</span><span class="c" style="--i:342"> </span><span class="c" style="--i:343">k</span><span class="c" style="--i:344">e</span><span class="c" style="--i:345">i</span><span class="c" style="--i:346">n</span><span class="c" style="--i:347">e</span><span class="c" style="--i:348"> </span><span class="c" style="--i:349">I</span><span class="c" style="--i:350">n</span><span class="c" style="--i:351">t</span><span class="c" style="--i:352">e</span><span class="c" style="--i:353">r</span><span class="c" style="--i:354">v</span><span class="c" style="--i:355">e</span><span class="c" style="--i:356">n</span><span class="c" style="--i:357">t</span><span class="c" style="--i:358">i</span><span class="c" style="--i:359">o</span><span class="c" style="--i:360">n</span><span class="c" style="--i:361">e</span><span class="c" style="--i:362">n</span><span class="c" style="--i:363"> </span><span class="c" style="--i:364">n</span><span class="c" style="--i:365">o</span><span class="c" style="--i:366">t</span><span class="c" style="--i:367">w</span><span class="c" style="--i:368">e</span><span class="c" style="--i:369">n</span><span class="c" style="--i:370">d</span><span class="c" style="--i:371">i</span><span class="c" style="--i:372">g</span><span class="c" style="--i:373">.</span><i class="k"></i></div></div>
+<!-- /TIPPTEXT -->
+        </div></div>
+      </div></div>
+      <div class="base"></div>
+      <div class="cstick"><svg class="stick" viewBox="0 0 64 26"><rect class="plug" x="1" y="6" width="15" height="14" rx="1.2"/><g class="pins"><rect x="2.2" y="7.8" width="8" height="1.6"/><rect x="2.2" y="10.6" width="8" height="1.6"/><rect x="2.2" y="13.4" width="8" height="1.6"/><rect x="2.2" y="16.2" width="8" height="1.6"/></g><rect class="body" x="13" y="2" width="50" height="22" rx="7"/><rect class="hole" x="54.5" y="8.5" width="4" height="9" rx="2"/><circle class="led" cx="43" cy="13" r="3.2"/></svg></div>
+      <div class="air"><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="cphone"><div class="phone"><div class="scr">
+        <div class="ft">Pat. sitzend im Wohnzimmer angetroffen, ansprechbar.</div>
+        <div class="card"><div class="ct">A – Atemwege</div><div class="lb">Atemwege</div>
+          <div class="chips"><span class="chip on tap">frei und sicher</span><span class="chip">gefährdet</span><span class="chip">verlegt</span></div>
+          <div class="lb">Maßnahmen A</div><div class="chips"><span class="chip on">keine Interventionen notwendig</span></div></div>
+        <div class="card"><div class="ct">B – Belüftung</div><div class="lb">Atmung</div>
+          <div class="chips"><span class="chip on">unauffällig</span><span class="chip">Dyspnoe</span><span class="chip">Tachypnoe</span></div>
+          <div class="nums"><span>AF <b class="num n1">14</b> /min</span><span>SpO2 <b class="num n2">97</b> %</span></div></div>
+      </div><div class="send">Alles senden ⟶</div></div></div>
     </div>
   </div>
 </section>
 
-<section id="so-gehts" class="alt">
-  <div class="wrap">
-    <div class="head">
-      <h2>So funktioniert's</h2>
-      <p>Das Handy schickt den Text per Bluetooth an den Stick. Der Stick steckt im Tablet oder PC und tippt ihn dort Zeichen für Zeichen ein.</p>
+<section id="funktionen" class="sec g" aria-labelledby="h-bs">
+  <div class="w">
+    <div class="bs">
+      <div>
+        <h2 id="h-bs">So funktionieren Bausteine</h2>
+        <p class="say">Ein Baustein ist ein Satz mit Lücken. Du tippst an, was zutrifft, und ProtoPilot setzt den Satz zusammen. Probier's gleich hier aus.</p>
+      </div>
+      <!-- Zum Ausprobieren, nur CSS: versteckte Radioknoepfe, der Satz wechselt ueber :has() -->
+      <div class="try">
+        <div class="ct">B – Belüftung</div>
+        <div class="lb" id="lb-atm">Atmung</div>
+        <div class="pick" role="radiogroup" aria-labelledby="lb-atm">
+          <input type="radio" name="atm" id="atm1" checked><label for="atm1">unauffällig</label>
+          <input type="radio" name="atm" id="atm2"><label for="atm2">Dyspnoe</label>
+          <input type="radio" name="atm" id="atm3"><label for="atm3">Tachypnoe</label>
+          <input type="radio" name="atm" id="atm4"><label for="atm4">Bradypnoe</label>
+        </div>
+        <div class="lb" id="lb-mb">Maßnahmen B</div>
+        <div class="pick" role="radiogroup" aria-labelledby="lb-mb">
+          <input type="radio" name="mb" id="mb1" checked><label for="mb1">keine Interventionen notwendig</label>
+          <input type="radio" name="mb" id="mb2"><label for="mb2">O2-Gabe</label>
+          <input type="radio" name="mb" id="mb3"><label for="mb3">assistierte Beatmung</label>
+        </div>
+        <div class="prev" aria-live="polite">B – Belüftung: Atmung <span class="o o-atm1 def">unauffällig</span><span class="o o-atm2">Dyspnoe</span><span class="o o-atm3">Tachypnoe</span><span class="o o-atm4">Bradypnoe</span>. Maßnahmen: <span class="o o-mb1 def">keine Interventionen notwendig</span><span class="o o-mb2">O2-Gabe</span><span class="o o-mb3">assistierte Beatmung</span>.</div>
+        <p class="tip">Gekürzt. Der echte Baustein hat noch AF, SpO2 und weitere Felder.</p>
+      </div>
     </div>
-    <ol class="flow" aria-label="Weg des Textes">
-      <li class="node">
-        <svg viewBox="0 0 88 88" aria-hidden="true"><rect class="icon-fill" x="24" y="6" width="40" height="76" rx="8"/><rect class="icon-stroke" x="24" y="6" width="40" height="76" rx="8"/><path class="icon-line" d="M33 24h22M33 34h22M33 44h14"/><rect class="icon-accent" x="31" y="62" width="26" height="9" rx="4"/></svg>
-        Handy oder iPad
-      </li>
-      <li class="link">Bluetooth</li>
-      <li class="node">
-        <svg viewBox="0 0 88 88" aria-hidden="true"><rect class="icon-stroke" x="6" y="34" width="20" height="20" rx="3"/><rect class="icon-accent" x="24" y="28" width="58" height="32" rx="10"/><circle cx="70" cy="44" r="4" fill="#59b7ff"/></svg>
-        ProtoPilot-Stick
-      </li>
-      <li class="link usb">USB</li>
-      <li class="node">
-        <svg viewBox="0 0 88 88" aria-hidden="true"><rect class="icon-fill" x="4" y="14" width="80" height="58" rx="8"/><rect class="icon-stroke" x="4" y="14" width="80" height="58" rx="8"/><path class="icon-line" d="M16 32h40M16 42h28"/><path class="icon-stroke" d="M50 38v10"/></svg>
-        Tablet oder PC
-      </li>
+    <div class="more">
+      <p><b>Protokollvorlagen</b>Deine wichtigsten Bausteine mit einem Tipp im Protokoll, etwa als Vorlage „Standard“, „Trauma“ oder „Kind“.</p>
+      <p><b>Eigene Bausteine</b>Felder mit Auswahl, Text oder Zahl legst du selbst an. Scores wie die GCS zählt ProtoPilot zusammen.</p>
+      <p><b>Im Team</b>Gemeinsame Bausteine und Vorlagen für deine Wache. Mit Konto auf all deinen Geräten synchron.</p>
+      <p><b>Pflichtfelder und Rückfrage</b>Fehlende Angaben sind markiert, bevor gesendet wird. Vor dem Senden erinnert ProtoPilot: Nur Erhobenes dokumentieren.</p>
+      <p><b>Diktat und Rechtschreibung</b>Diktieren statt tippen. Die Rechtschreibprüfung läuft offline am Gerät und kennt medizinische Fachbegriffe.</p>
+      <p><b>Medikamente und Krankheiten</b>In Feldern wie Dauermedikation oder Vorerkrankungen suchst du direkt in einer gemeinsam gepflegten Liste, auch offline.</p>
+    </div>
+    <div class="probe">
+      <p>Selbst ausprobieren, auch ohne Konto: Web-App öffnen und auf „Vorschau ansehen“ tippen.</p>
+      <a class="btn line" href="/app">Web-App öffnen</a>
+    </div>
+  </div>
+</section>
+
+<section id="stick" class="sec con g" aria-labelledby="h-con">
+  <div class="w">
+    <h2 id="h-con">Stick verbinden</h2>
+    <p class="say">Einmal koppeln, danach nimmt der Stick nur noch deine Geräte an. Die LED zeigt dir, was er gerade macht.</p>
+    <ol class="leds">
+      <li class="l-blue"><svg class="stick" viewBox="0 0 64 26" aria-hidden="true"><rect class="plug" x="1" y="6" width="15" height="14" rx="1.2"/><g class="pins"><rect x="2.2" y="7.8" width="8" height="1.6"/><rect x="2.2" y="10.6" width="8" height="1.6"/><rect x="2.2" y="13.4" width="8" height="1.6"/><rect x="2.2" y="16.2" width="8" height="1.6"/></g><rect class="body" x="13" y="2" width="50" height="22" rx="7"/><rect class="hole" x="54.5" y="8.5" width="4" height="9" rx="2"/><circle class="led" cx="43" cy="13" r="3.2"/></svg><span class="state">blinkt blau</span><b>Einstecken</b><p>Den Stick am Zielgerät einstecken. Eine Minute lang ist er koppelbereit.</p></li>
+      <li class="l-green"><svg class="stick" viewBox="0 0 64 26" aria-hidden="true"><rect class="plug" x="1" y="6" width="15" height="14" rx="1.2"/><g class="pins"><rect x="2.2" y="7.8" width="8" height="1.6"/><rect x="2.2" y="10.6" width="8" height="1.6"/><rect x="2.2" y="13.4" width="8" height="1.6"/><rect x="2.2" y="16.2" width="8" height="1.6"/></g><rect class="body" x="13" y="2" width="50" height="22" rx="7"/><rect class="hole" x="54.5" y="8.5" width="4" height="9" rx="2"/><circle class="led" cx="43" cy="13" r="3.2"/></svg><span class="state">leuchtet grün</span><b>Koppeln</b><p>In der App auf „Verbinden“ tippen, „ProtoPilot“ auswählen und die Kopplung bestätigen.</p></li>
+      <li class="l-flick"><svg class="stick" viewBox="0 0 64 26" aria-hidden="true"><rect class="plug" x="1" y="6" width="15" height="14" rx="1.2"/><g class="pins"><rect x="2.2" y="7.8" width="8" height="1.6"/><rect x="2.2" y="10.6" width="8" height="1.6"/><rect x="2.2" y="13.4" width="8" height="1.6"/><rect x="2.2" y="16.2" width="8" height="1.6"/></g><rect class="body" x="13" y="2" width="50" height="22" rx="7"/><rect class="hole" x="54.5" y="8.5" width="4" height="9" rx="2"/><circle class="led" cx="43" cy="13" r="3.2"/></svg><span class="state">flackert grün</span><b>Tippen lassen</b><p>Ins Textfeld am Zielgerät klicken und senden. Solange der Stick tippt, flackert die LED.</p></li>
     </ol>
-    <ol class="steps">
-      <li>
-        <h3>Stick einstecken</h3>
-        <p>Den Stick in einen USB-Anschluss am Zielgerät stecken. Er meldet sich dort wie eine ganz normale Tastatur, installiert wird nichts.</p>
-      </li>
-      <li>
-        <h3>Protokoll zusammenstellen</h3>
-        <p>In der Web-App Bausteine antippen, Auswahlfelder füllen und dazwischen Freitext tippen oder diktieren.</p>
-      </li>
-      <li>
-        <h3>Alles senden</h3>
-        <p>Am Zielgerät ins gewünschte Textfeld klicken und in der App auf „Alles senden“ tippen. Der Stick schreibt das Protokoll, samt Umlauten.</p>
-      </li>
-    </ol>
-  </div>
-</section>
-
-<section id="funktionen">
-  <div class="wrap">
-    <div class="head">
-      <h2>Weniger tippen, sauber dokumentieren</h2>
-      <p>ProtoPilot nimmt dir das Schreiben ab. Was im Protokoll steht, entscheidest du.</p>
-    </div>
-    <div class="features">
-      <div class="feature">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
-        <h3>Interaktive Bausteine</h3>
-        <p>Textbausteine mit Auswahlfeldern, etwa nach dem ABCDE-Schema. Antippen statt tippen, dazwischen jederzeit Freitext.</p>
-      </div>
-      <div class="feature">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h3"/></svg>
-        <h3>Protokollvorlagen</h3>
-        <p>Deine wichtigsten Bausteine mit einem Tipp im Protokoll, z. B. als Vorlage „Standard“, „Trauma“ oder „Kind“.</p>
-      </div>
-      <div class="feature">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 5H7l6 7-6 7h10"/></svg>
-        <h3>Scores mitgerechnet</h3>
-        <p>Bei der GCS zählt ProtoPilot die Punkte der gewählten Antworten selbst zusammen. Eigene Scores lassen sich genauso anlegen.</p>
-      </div>
-      <div class="feature">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
-        <h3>Pflichtfelder &amp; Rückfrage</h3>
-        <p>Fehlende Angaben sind markiert, bevor gesendet wird. Vor dem Senden erinnert ProtoPilot: Nur Erhobenes dokumentieren.</p>
-      </div>
-      <div class="feature">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>
-        <h3>Diktat &amp; Rechtschreibung</h3>
-        <p>Diktieren statt tippen. Die Rechtschreibprüfung läuft offline am Gerät und kennt medizinische Fachbegriffe.</p>
-      </div>
-      <div class="feature">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4h4v6h6v4h-6v6h-4v-6H4v-4h6z"/></svg>
-        <h3>Medikamente &amp; Krankheiten</h3>
-        <p>In Feldern wie Dauermedikation oder Vorerkrankungen suchst du direkt in einer gemeinsam gepflegten Liste, auch offline.</p>
-      </div>
-      <div class="feature">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.5 3.2-5.5 6.5-5.5s5.9 2 6.5 5.5"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18.5 14.8c1.7.8 2.7 2.6 3 5.2"/></svg>
-        <h3>Im Team teilen</h3>
-        <p>Gemeinsame Bausteine und Vorlagen für deine Wache. Mit Konto auf all deinen Geräten synchron.</p>
-      </div>
-      <div class="feature">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10-5 5V2l5 5-10 10"/></svg>
-        <h3>Funktioniert ohne Netz</h3>
-        <p>Die Verbindung zum Stick läuft über Bluetooth und braucht kein Internet, auch nicht im Funkloch.</p>
-      </div>
+    <div class="req">
+      <p><b>Android</b>mit Chrome</p>
+      <p><b>iPhone und iPad</b>mit der kostenlosen App Bluefy</p>
+      <p><b>Zielgerät</b>mit USB-Anschluss und Tastaturlayout Deutsch (Österreich oder Deutschland)</p>
+      <p class="wide">Der Stick merkt sich bis zu vier Handys oder Tablets. Alle Kopplungen löschst du in der App unter Einstellungen. Die Verbindung zum Stick läuft über Bluetooth und braucht kein Internet, auch nicht im Funkloch.</p>
     </div>
   </div>
 </section>
 
-<section class="alt" aria-labelledby="ansicht">
-  <div class="wrap">
-    <div class="head">
-      <h2 id="ansicht">So sieht's aus</h2>
-      <p>Die Web-App läuft im Browser und lässt sich wie eine App auf den Startbildschirm legen.</p>
+<section id="datenschutz" class="sec g" aria-labelledby="h-sicher">
+  <div class="w">
+    <h2 id="h-sicher">Sicher und datensparsam</h2>
+    <p class="say">Protokolle enthalten sensible Daten. Deshalb verlassen sie dein Handy nur auf einem Weg: über den Stick ins Zielgerät.</p>
+    <div class="more">
+      <p><b>Protokolle bleiben am Handy</b>Das Protokoll wird nie hochgeladen. Es liegt nur im Browser deines Handys und wird beim Schließen verworfen.</p>
+      <p><b>Nur gekoppelte Geräte</b>Der Stick nimmt nur Handys an, die mit ihm gekoppelt sind. Die Bluetooth-Verbindung ist verschlüsselt.</p>
+      <p><b>Diktat mit Bedacht</b>Das Diktat nutzt die Spracherkennung deines Handys. Je nach Gerät verarbeiten Google oder Apple die Sprache. Namen trägst du am besten direkt am Zielgerät ein.</p>
     </div>
-    <ul class="shots">
-      <li><figure>
-        <div class="phone"><img src="img/app-protokoll.webp" alt="Protokoll mit Freitext und Bausteinen mit Auswahlknöpfen" width="780" height="1426" loading="lazy"></div>
-        <figcaption><strong>Protokoll</strong>Bausteine mit Auswahlfeldern, Freitext oben angeheftet</figcaption>
-      </figure></li>
-      <li><figure>
-        <div class="phone"><img src="img/app-gcs.webp" alt="Baustein GCS mit gewählten Antworten und dem Ergebnis 15 Punkte" width="780" height="1426" loading="lazy"></div>
-        <figcaption><strong>GCS</strong>Die Punkte werden automatisch zusammengezählt</figcaption>
-      </figure></li>
-      <li><figure>
-        <div class="phone"><img src="img/app-bausteine.webp" alt="Liste der Bausteine mit Suche, Vorlagen und Protokollvorlagen" width="780" height="1426" loading="lazy"></div>
-        <figcaption><strong>Bausteine</strong>Eigene, vom Team und aus den Vorlagen</figcaption>
-      </figure></li>
-    </ul>
-  </div>
-</section>
-
-<section id="datenschutz">
-  <div class="wrap">
-    <div class="head">
-      <h2>Sicher und datensparsam</h2>
-      <p>Protokolle enthalten sensible Daten. Deshalb verlassen sie dein Handy nur auf einem Weg: über den Stick ins Zielgerät.</p>
-    </div>
-    <div class="trust">
-      <div>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10 18h4"/></svg>
-        <span><h3>Protokolle bleiben am Handy</h3><p>Das Protokoll wird nie hochgeladen. Es liegt nur im Browser deines Handys und wird beim Schließen verworfen.</p></span>
-      </div>
-      <div>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
-        <span><h3>Nur gekoppelte Geräte</h3><p>Der Stick nimmt nur Handys an, die mit ihm gekoppelt sind. Die Bluetooth-Verbindung ist verschlüsselt.</p></span>
-      </div>
-      <div>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></svg>
-        <span><h3>Nichts zu installieren</h3><p>Für das Zielgerät ist der Stick eine normale USB-Tastatur. Es läuft dort keine zusätzliche Software.</p></span>
-      </div>
-      <div>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 16 0 8 8 0 1 0-16 0M12 8v4M12 16h.01"/></svg>
-        <span><h3>Diktat mit Bedacht</h3><p>Das Diktat nutzt die Spracherkennung deines Handys. Je nach Gerät verarbeiten Google oder Apple die Sprache. Namen trägst du am besten direkt am Zielgerät ein.</p></span>
-      </div>
-    </div>
-    <div class="callout">
+    <div class="claim">
       <h3>Du dokumentierst, ProtoPilot schreibt.</h3>
       <p>ProtoPilot ist eine Schreibhilfe und trifft keine medizinischen Entscheidungen. Vorauswahlen und Vorlagen sind nur Vorschläge: Prüfe vor dem Senden, dass ausschließlich tatsächlich erhobene Befunde und durchgeführte Maßnahmen im Protokoll stehen.</p>
+      <p><a href="datenschutz.html">Mehr dazu in der Datenschutzerklärung</a></p>
     </div>
   </div>
 </section>
 
-<section id="bezug" class="alt">
-  <div class="wrap get">
+<section id="bezug" class="paper g" aria-labelledby="h-bezug">
+  <div class="w after">
+    <figure class="pic">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="img/set-dunkel-960.webp 960w, img/set-dunkel-1730.webp 1730w" sizes="(max-width: 1200px) 108vw, 1240px">
+        <img src="img/set-1730.webp" srcset="img/set-960.webp 960w, img/set-1730.webp 1730w" sizes="(max-width: 1200px) 108vw, 1240px" width="1730" height="610" loading="lazy" alt="Der Stick neben einem schwarzen Etui mit Deckel und einer Karte mit QR-Code, die zu Anleitung, App und Hilfe auf protopilot.at führt.">
+      </picture>
+    </figure>
+    <h2 id="h-bezug">Probier's auf deiner nächsten Schicht.</h2>
     <div>
-      <h2>So bekommst du ProtoPilot</h2>
-      <p>ProtoPilot ist gerade in der Testphase. Den Stick gibt es nur in kleiner Stückzahl und nur persönlich, zum Selbstkostenpreis von derzeit rund 60 €, einmalig und ohne Abo. Wenn du es ausprobieren möchtest, schreib eine kurze E-Mail. Du bekommst dann alle Infos zum Stick und zum Zugang.</p>
-      <div class="actions">
-        <a class="btn primary" href="mailto:info@protopilot.at?subject=ProtoPilot%20ausprobieren">E-Mail schreiben</a>
-        <a class="btn" href="/app">Web-App öffnen</a>
-      </div>
-      <p class="note">info@protopilot.at</p>
-    </div>
-    <div class="box">
-      <h3>Das brauchst du</h3>
-      <ul>
-        <li>einen ProtoPilot-Stick</li>
-        <li>ein Android-Handy oder -Tablet mit <strong>Chrome</strong>, oder ein iPhone bzw. iPad mit der kostenlosen App <strong>Bluefy</strong></li>
-        <li>ein Zielgerät mit USB-Anschluss und deutschem Tastaturlayout</li>
-      </ul>
+      <p>ProtoPilot ist gerade in der Testphase. Den Stick gibt es nur in kleiner Stückzahl und nur persönlich, zum Selbstkostenpreis von derzeit rund 60 €, einmalig und ohne Abo. Schreib eine kurze E-Mail, dann bekommst du alle Infos zum Stick und zum Zugang.</p>
+      <p class="acts"><a class="btn" href="mailto:info@protopilot.at?subject=ProtoPilot%20ausprobieren">E-Mail schreiben</a> <span class="addr">info@protopilot.at</span></p>
     </div>
   </div>
 </section>
 
-<section id="fragen">
-  <div class="wrap"><div class="faq">
-    <h2>Häufige Fragen</h2>
-    <details>
-      <summary>Muss ich am Zielgerät etwas installieren?</summary>
-      <p>Nein. Der Stick meldet sich wie eine USB-Tastatur und nutzt den Tastaturtreiber, den jedes Betriebssystem schon mitbringt.</p>
-    </details>
+<section id="fragen" class="sec g" aria-labelledby="h-fragen">
+  <div class="w faq">
+    <h2 id="h-fragen">Häufige Fragen</h2>
     <details>
       <summary>Funktioniert das mit unserem Dokumentationsprogramm?</summary>
       <p>ProtoPilot tippt überall dort, wo du auch mit einer Tastatur schreiben kannst. Bausteine können Sondertasten enthalten, etwa Tabulator oder Enter, um ins nächste Feld zu springen, oder das aktuelle Datum und die Uhrzeit. Am Zielgerät muss das Tastaturlayout Deutsch (Österreich oder Deutschland) eingestellt sein.</p>
-    </details>
-    <details>
-      <summary>Welche Handys und Tablets werden unterstützt?</summary>
-      <p>Auf Android-Geräten Chrome. Auf iPhone und iPad kann Safari kein Bluetooth für Webseiten, dort verwendest du die kostenlose App Bluefy aus dem App Store. In beiden Fällen kannst du die Web-App auf den Startbildschirm legen.</p>
     </details>
     <details>
       <summary>Brauche ich Internet?</summary>
@@ -258,21 +206,17 @@
       <p>Nein. Nach dem Einstecken ist der Stick kurz koppelbereit, danach nimmt er nur noch Geräte an, die mit ihm gekoppelt sind. Bis zu vier Geräte werden gespeichert, alle Kopplungen lassen sich in der App löschen.</p>
     </details>
     <details>
-      <summary>Kann ich eigene Bausteine anlegen?</summary>
-      <p>Ja. Bausteine mit Auswahl-, Text- und Zahlenfeldern legst du direkt in der App an. Fertige Vorlagen, etwa ABCDE, Vitalparameter oder GCS, kannst du übernehmen und anpassen, im Team auch gemeinsam.</p>
-    </details>
-    <details>
       <summary>Was kostet ProtoPilot?</summary>
       <p>Derzeit rund 60 € für den Stick. ProtoPilot ist ein privates Projekt ohne Gewinnabsicht, verrechnet werden nur die Selbstkosten, inklusive eines Anteils an den laufenden Serverkosten. Du zahlst einmal, ein Abo gibt es nicht.</p>
     </details>
-  </div></div>
+  </div>
 </section>
 
 </main>
 
-<footer>
-  <div class="wrap">
-    <p>© 2026 ProtoPilot · Privates Projekt ohne Verbindung zu Rettungsorganisationen oder Herstellern von Dokumentationssoftware.</p>
+<footer class="foot g">
+  <div class="w">
+    <p>© 2026 ProtoPilot. Privates Projekt ohne Verbindung zu Rettungsorganisationen oder Herstellern von Dokumentationssoftware.</p>
     <nav aria-label="Rechtliches">
       <a href="impressum.html">Impressum</a>
       <a href="datenschutz.html">Datenschutz</a>

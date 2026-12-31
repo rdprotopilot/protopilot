@@ -1,6 +1,6 @@
 # Neugestaltung der Infoseite protopilot.at
 
-Stand 31.12.2026 · Status: **Entwurf, wartet auf Freigabe** · Branch `claude/relaxed-pascal-vm6f16`
+Stand 31.12.2026 · Status: **freigegeben und umgesetzt** (Branch `claude/relaxed-pascal-vm6f16`, Abweichungen unter „Umsetzung“)
 
 Vorlage zum Ansehen: [`2026-12-31-infoseite-neugestaltung/entwurf.html`](2026-12-31-infoseite-neugestaltung/entwurf.html) (Richtung C, darunter zum Vergleich A und B). Die Datei lokal im Browser öffnen. Sie lädt ihre Schriften von Google, das gilt nur für den Entwurf, nicht für die echte Seite.
 
@@ -97,8 +97,8 @@ Skizze (Desktop; am Handy alles untereinander, Foto jeweils über dem Text):
 
 ### Kopf
 
-- Logo links, rechts der Knopf „Web-App öffnen“ (→ `/app`). Auf den Unterseiten zeigen die Sprunglinks auf `./#…`.
-- Dazwischen Sprunglinks, ab 860 px sichtbar, darunter ausgeblendet wie bisher.
+- Logo links, rechts der Knopf „Web-App öffnen“ (→ `/app`). Die Unterseiten behalten statt der Sprunglinks den Knopf „Zur Startseite“.
+- Dazwischen Sprunglinks, ab 1040 px sichtbar, darunter ausgeblendet.
 - Der Kopf liegt auf dem hellgrauen Grund der ersten Fläche; die erste Fläche beginnt also schon hinter dem Kopf.
 - Nicht klebend. Die Szene darunter braucht die ganze Bildschirmhöhe.
 
@@ -133,7 +133,7 @@ So wie im Entwurf.
 2. „A – Atemwege: frei und sicher, keine Rötung oder Schwellung, Atmung vorhanden. Maßnahmen: keine Interventionen notwendig.“
 3. „B – Belüftung: Atmung unauffällig, keine Zyanose, AF 14/min, Atemtiefe normal, SpO2 97 %, kein Einsatz der Atemhilfsmuskulatur, Brustkorbhebung: seitengleich. Maßnahmen: keine Interventionen notwendig.“
 
-### Bausteine (`#funktionen`, zusätzlich Anker `#bausteine`)
+### Bausteine (`#funktionen`)
 
 - Überschrift „So funktionieren Bausteine“.
 - Text: „Ein Baustein ist ein Satz mit Lücken. Du tippst an, was zutrifft, und ProtoPilot setzt den Satz zusammen. Probier's gleich hier aus.“
@@ -180,7 +180,7 @@ So wie im Entwurf:
 ### Bezug (`#bezug`)
 
 - Fläche in `#e9eceb`, oben das Foto vom Set, breit.
-- Bildunterschrift: **offen, siehe unten.**
+- Bildunterschrift: vorerst keine, siehe „Offen“.
 - Überschrift „Probier's auf deiner nächsten Schicht.“
 - Text: „ProtoPilot ist gerade in der Testphase. Den Stick gibt es nur in kleiner Stückzahl und nur persönlich, zum Selbstkostenpreis von derzeit rund 60 €, einmalig und ohne Abo. Schreib eine kurze E-Mail, dann bekommst du alle Infos zum Stick und zum Zugang.“
 - Knopf „E-Mail schreiben“ (`mailto:` mit dem bisherigen Betreff). Die Adresse info@protopilot.at steht zusätzlich als Text daneben.
@@ -247,7 +247,7 @@ Die Prozentwerte der Szene stehen im Entwurf (`entwurf.html`, Abschnitt „C“ 
 
 **Quelle:** vier eigene Aufnahmen auf grauem Untergrund (Stick schräg, Stick von oben, Etui geschlossen, Set mit Etui, Deckel und Karte).
 
-**Bearbeitet mit** [`fotos-glaetten.py`](2026-12-31-infoseite-neugestaltung/fotos-glaetten.py) (Python mit Pillow und NumPy):
+**Bearbeitet mit** [`tools/fotos-glaetten.py`](../../tools/fotos-glaetten.py) (Python mit Pillow und NumPy):
 - Ausleuchtung herausgerechnet, Untergrund auf gleichmäßiges `#e9eceb` gebracht;
 - Kratzer und Krümel entfernt, weiche Schatten am Objekt behalten;
 - Farben über den Untergrund neutralisiert, leicht nachgeschärft.
@@ -310,7 +310,7 @@ Die Prozentwerte der Szene stehen im Entwurf (`entwurf.html`, Abschnitt „C“ 
   - Jedes `<img>` hat `alt`, `width` und `height`.
   - Bei 320, 390, 820 und 1280 px gibt es keinen seitlichen Überlauf.
   - Mit „Bewegung reduzieren“ sind alle drei Schritte sichtbar, der Laptop-Text ist vollständig und wird nicht vom Handy verdeckt.
-  - Mit Bewegung (Chromium) ist die Szene beim Scrollen auf 15 %, 50 % und 95 % im erwarteten Zustand (Stick steckt / Handy sichtbar / Text fertig).
+  - Mit Bewegung (Chromium) ist die Szene beim Scrollen am Anfang, bei 22 %, 50 % und am Ende im erwarteten Zustand (Stick rutscht hinein / steckt / Handy sichtbar / Text fertig).
   - Die Karte zum Antippen ändert den Satz (Tachypnoe, O2-Gabe).
   - Die alten Anker `#so-gehts`, `#funktionen`, `#datenschutz`, `#bezug` und `#fragen` existieren.
   - Impressum, Datenschutz und 404 laden ohne Fehler.
@@ -334,7 +334,7 @@ Die Prozentwerte der Szene stehen im Entwurf (`entwurf.html`, Abschnitt „C“ 
 - Genaue Abstände, Breiten, Brüche bei Handy und Tablet, solange der Entwurf erkennbar bleibt.
 - Die Höhe der Szene am Handy darf kürzer sein als 330vh, wenn sie sich zu lang anfühlt.
 - Die kurzen Texte der sechs Bausteine-Punkte: aus den jetzigen Karten kürzen, ohne neue Aussagen.
-- Wie die dunklen Fotofassungen entstehen (Erweiterung von `fotos-glaetten.py` oder eigenes Skript).
+- Wie die dunklen Fotofassungen entstehen (umgesetzt als Option `--dunkel` in `tools/fotos-glaetten.py`).
 - Woher die Schrift kommt (Google-Fonts-Repository oder Fontsource), solange die Lizenz beiliegt.
 
 ## Offen
@@ -349,3 +349,15 @@ Die Prozentwerte der Szene stehen im Entwurf (`entwurf.html`, Abschnitt „C“ 
 4. Acht Fragen werden fünf; die drei entfallenen sind weiter oben beantwortet.
 5. Start nur mit „Stick anfragen“; „Web-App öffnen“ steht im Kopf.
 6. Dunkler Modus mit dunklen Fotofassungen, Rückfall auf helle Fotoflächen.
+
+## Umsetzung (31.12.2026)
+
+Gebaut wie oben beschrieben. Beim Bauen entschieden:
+
+- **Bildunterschrift beim Set-Foto:** weggelassen, solange „Offen“ nicht geklärt ist. Der Alternativtext beschreibt nur, was zu sehen ist.
+- **Dunkle Fotos:** `tools/fotos-glaetten.py --dunkel 1b2524` setzt das Objekt auf den dunklen Flächenton. Untergrund, der durch Löcher (Öse, Etui) oder zwischen Objekt und Schatten zu sehen ist, wird dabei mit abgedunkelt. Die Rückfallebene (helle Fotoflächen) war nicht nötig.
+- **Szene:** Maße in `cqw` der Szenenbreite statt in % der Höhe (`--h`). So kann das Handy im Ruhezustand unter dem Laptop im Fluss stehen, ohne die übrigen Teile zu verschieben.
+- **Handy:** Laptop-Text am Handy größer (`2.6cqw`), Szene dort 300vh statt 330vh hoch.
+- **Überlauf:** Die Fotos ragen über ihre Spalte hinaus. `overflow-x: clip` sitzt auf Start, So geht's und Bezug.
+- **Getippter Text:** Er wird mit `tools/infoseite-tipptext.mjs` zwischen den Marken `TIPPTEXT` in `website/index.html` eingesetzt. Die Testreihe prüft, dass beide zusammenpassen.
+- **Bildschirmfotos:** `img/app-*.webp` sind gelöscht. Am Server müssen sie beim Hochladen von Hand entfernt werden.
