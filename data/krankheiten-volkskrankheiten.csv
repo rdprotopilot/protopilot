@@ -1,5 +1,5 @@
 Name;Abkürzung/Beschreibung
-Arterielle Hypertonie;aHT
+Arterielle Hypertonie;aHT, Bluthochdruck
 Koronare Herzkrankheit;KHK
 Zustand nach Myokardinfarkt;Z. n. MI
 Herzinsuffizienz;HI
@@ -46,9 +46,9 @@ Alkoholabhängigkeit;C2-Abusus
 HIV-Infektion;HIV
 Chronische Hepatitis B;HBV
 Chronische Hepatitis C;HCV
-Mammakarzinom;Mamma-Ca
+Mammakarzinom;Mamma-Ca, Brustkrebs
 Prostatakarzinom;Prostata-Ca
-Bronchialkarzinom;Bronchial-Ca
-Kolorektales Karzinom;KRK
+Bronchialkarzinom;Bronchial-Ca, Lungenkrebs
+Kolorektales Karzinom;KRK, Darmkrebs
 Anämie;
 Gerinnungsstörung;

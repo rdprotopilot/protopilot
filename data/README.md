@@ -5,7 +5,7 @@ Importdateien für *Datenbank → CSV importieren* (nur App-Admins). Bereits vor
 | Datei | Inhalt |
 |---|---|
 | `krankheiten-volkskrankheiten.csv` | 53 häufige Vorerkrankungen (Volkskrankheiten) mit gängigen Abkürzungen, nach Organsystemen geordnet |
-| `medikamente-oesterreich.csv` | 2899 in Österreich zugelassene Präparate der meistverordneten Wirkstoffgruppen (Details unten) |
+| `medikamente-oesterreich.csv` | 3049 in Österreich zugelassene Präparate der meistverordneten Wirkstoffgruppen (Details unten) |
 
 Format: Semikolon-getrennt, UTF-8, Kopfzeile `Name;Abkürzung/Beschreibung` (Medikamente: `Handelsname;Wirkstoff;Dosis`). Mit *CSV exportieren* erzeugt die App dasselbe Format.
 
@@ -13,7 +13,7 @@ Format: Semikolon-getrennt, UTF-8, Kopfzeile `Name;Abkürzung/Beschreibung` (Med
 
 ## Medikamentenliste Österreich
 
-Stand: Oktober 2026, maschinell erstellt und stichprobenartig geprüft.
+Stand: Oktober 2026, maschinell erstellt und stichprobenartig geprüft. Ergänzung vom 31.12.2026 (150 Einträge): siehe unten.
 
 **Quellen**
 
@@ -34,6 +34,13 @@ Stand: Oktober 2026, maschinell erstellt und stichprobenartig geprüft.
 - Markennamen bleiben einzeln (`Concor;Bisoprolol;5 mg`), auch wenig verbreitete. So lässt sich auch ein unbekannter Name auf einer Packung zuordnen.
 - Die Darreichungsform steht nur beim Namen, wenn sie für die Doku zählt: `retard`, `Tropfen`, `Saft`, `Zäpfchen`, `Pflaster`, `Inhalation`, `Dosieraerosol`.
 - Insuline stehen ohne Dosis, weil die Einheiten von Patient zu Patient verschieden sind.
+
+**Ergänzung vom 31.12.2026**
+
+- 150 Einträge mit bisher fehlenden Wirkstoffen: Adrenalin (Autoinjektoren, Nasenspray), Digitoxin, Metildigoxin, Flecainid, Propafenon, Sotalol, Sildenafil, Tadalafil, Vardenafil, Avanafil, Clonazepam, Phenytoin, Theophyllin, Fondaparinux, Methotrexat, Tirzepatid, Linagliptin und Vildagliptin (als Einzelwirkstoff).
+- Quelle: amtliches Arzneispezialitätenregister des BASG ([Medikamente Info Austria](https://medikamente.basg.gv.at/de/medicinal-products/)), Suche nach ATC-Code. Es ist täglich aktuell und vollständiger als Medikamio, für weitere Ergänzungen deshalb zuerst dort nachsehen. Unter *Erweiterte Suche* zeigt *Einstellung in Verkehr bringen gemeldet* die auslaufenden Präparate.
+- Es gelten die Regeln oben. Präparate mit gemeldeter Einstellung fehlen, außer Digimerck-Tabletten: Sie sind das einzige Digitoxin-Präparat, und Patienten können sie noch zu Hause haben.
+- Selbst angewendete Spritzen und Pens stehen mit der Dosis pro Anwendung, Fertigspritzen ohne feste Dosis mit der Konzentration (`Metoject;Methotrexat (MTX);50 mg/ml`).
 
 **Grenzen**
 
