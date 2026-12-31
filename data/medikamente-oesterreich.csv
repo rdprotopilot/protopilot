@@ -2,6 +2,12 @@ Handelsname;Wirkstoff;Dosis
 Abasaglar;Insulin glargin;
 Abatixent;Apixaban;2,5 mg
 Abatixent;Apixaban;5 mg
+Abavalex;Brivaracetam;10 mg
+Abavalex;Brivaracetam;25 mg
+Abavalex;Brivaracetam;50 mg
+Abavalex;Brivaracetam;75 mg
+Abavalex;Brivaracetam;100 mg
+Abavalex Saft;Brivaracetam;10 mg/ml
 Abilify;Aripiprazol;5 mg
 Abilify;Aripiprazol;10 mg
 Abilify;Aripiprazol;15 mg
@@ -9,6 +15,8 @@ Abilify;Aripiprazol;30 mg
 Abilify Maintena retard;Aripiprazol;300 mg
 Abilify Saft;Aripiprazol;1 mg/ml
 Ablymico;Liraglutid;6 mg/ml
+Acarbose;Acarbose;50 mg
+Acarbose;Acarbose;100 mg
 Acecomb;Lisinopril + Hydrochlorothiazid (HCT);
 Acecomb mite;Lisinopril + Hydrochlorothiazid (HCT);
 Acecomb semi;Lisinopril + Hydrochlorothiazid (HCT);
@@ -32,6 +40,13 @@ Actiq;Fentanyl;600 µg
 Actiq;Fentanyl;800 µg
 Actiq;Fentanyl;1200 µg
 Actiq;Fentanyl;1600 µg
+Actonel;Risedronsäure;35 mg
+Actos;Pioglitazon;15 mg
+Actos;Pioglitazon;30 mg
+Actos;Pioglitazon;45 mg
+Actraphane 30;Humaninsulin (Mischinsulin);
+Actraphane 40;Humaninsulin (Mischinsulin);
+Actraphane 50;Humaninsulin (Mischinsulin);
 Actrapid;Humaninsulin (Normalinsulin);
 Acvybra;Denosumab;60 mg
 Adalat 2-Phasen;Nifedipin;20 mg
@@ -43,8 +58,16 @@ Adamon SR;Tramadol;50 mg
 Adamon SR;Tramadol;100 mg
 Adamon SR;Tramadol;150 mg
 Adamon SR;Tramadol;200 mg
+Adasuve Inhalation;Loxapin;4,5 mg
+Adasuve Inhalation;Loxapin;9,1 mg
 Adcirca;Tadalafil;20 mg
 Adcirca Saft;Tadalafil;2 mg/ml
+Adempas;Riociguat;0,5 mg
+Adempas;Riociguat;1 mg
+Adempas;Riociguat;1,5 mg
+Adempas;Riociguat;2 mg
+Adempas;Riociguat;2,5 mg
+Adempas Saft;Riociguat;0,15 mg/ml
 Adenuric;Febuxostat;80 mg
 Adenuric;Febuxostat;120 mg
 Adjuvin;Sertralin;50 mg
@@ -63,10 +86,12 @@ Aedon;Olanzapin;7,5 mg
 Aedon;Olanzapin;10 mg
 Aedon;Olanzapin;15 mg
 Aedon;Olanzapin;20 mg
+Aerinaze retard;Desloratadin + Pseudoephedrin;2,5 mg/120 mg
 Aerius;Desloratadin;2,5 mg
 Aerius;Desloratadin;5 mg
 Aerius Saft;Desloratadin;0,5 mg/ml
 Aerocortin;Beclometason;100 µg
+Agamree Saft;Vamorolon;40 mg/ml
 Aglandin retard;Tamsulosin;0,4 mg
 Agomelatin;Agomelatin;25 mg
 Agopton;Lansoprazol;15 mg
@@ -75,9 +100,13 @@ AirFluSal Forspiro Inhalation;Fluticason + Salmeterol;50 µg/250 µg
 AirFluSal Forspiro Inhalation;Fluticason + Salmeterol;50 µg/500 µg
 Aironis Inhalation;Beclometason + Formoterol;100 µg/6 µg/Hub
 Aironis Inhalation;Beclometason + Formoterol;200 µg/6 µg/Hub
+Akynzeo;Netupitant + Palonosetron;300 mg/0,5 mg
+Akynzeo Saft;Netupitant + Palonosetron;300 mg/0,5 mg
 Alapril;Enalapril;2,5 mg
 Aldactone;Spironolacton;50 mg
 Aldactone;Spironolacton;100 mg
+Aldactone Saltucin forte;Butizid + Spironolacton;
+Aldometil;Methyldopa;500 mg
 Alemol;Alendronsäure;70 mg
 Alenat;Alendronsäure;70 mg
 Alendris;Alendronsäure;70 mg
@@ -88,10 +117,13 @@ Alendronsäure/Vitamin D3;Alendronsäure + Cholecalciferol (Vitamin D3);70 mg/0,
 Alendronstad;Alendronsäure;70 mg
 Aleptan Saft;Risperidon;1 mg/ml
 Aleve;Naproxen;
+Alfuzosin retard;Alfuzosin;10 mg
 Alkindi;Hydrocortison;0,5 mg
 Alkindi;Hydrocortison;1 mg
 Alkindi;Hydrocortison;2 mg
 Alkindi;Hydrocortison;5 mg
+Allegra;Fexofenadin;120 mg
+Allegra forte;Fexofenadin;180 mg
 Allenopar;Paroxetin;20 mg
 Allernon;Loratadin;10 mg
 Allopurinol;Allopurinol;100 mg
@@ -100,11 +132,17 @@ Allopurinol;Allopurinol;300 mg
 Allopurinol retard;Allopurinol;300 mg
 Allostad;Allopurinol;100 mg
 Allostad;Allopurinol;300 mg
+Aloxi;Palonosetron;500 µg
 Alprazolam;Alprazolam;0,25 mg
 Alprazolam;Alprazolam;0,5 mg
 Alprazolam;Alprazolam;1 mg
 Alsemora;Memantin;10 mg
 Alsemora;Memantin;20 mg
+Alvesco Dosieraerosol;Ciclesonid;80 µg
+Alvesco Dosieraerosol;Ciclesonid;160 µg
+Ambrisentan;Ambrisentan;2,5 mg
+Ambrisentan;Ambrisentan;5 mg
+Ambrisentan;Ambrisentan;10 mg
 Amelior;Amlodipin + Olmesartan;20 mg/5 mg
 Amelior;Amlodipin + Olmesartan;40 mg/10 mg
 Amelior;Amlodipin + Olmesartan;40 mg/5 mg
@@ -113,9 +151,15 @@ Amelior plus HCT;Amlodipin + Olmesartan + Hydrochlorothiazid (HCT);40 mg/10 mg/1
 Amelior plus HCT;Amlodipin + Olmesartan + Hydrochlorothiazid (HCT);40 mg/10 mg/25 mg
 Amelior plus HCT;Amlodipin + Olmesartan + Hydrochlorothiazid (HCT);40 mg/5 mg/12,5 mg
 Amelior plus HCT;Amlodipin + Olmesartan + Hydrochlorothiazid (HCT);40 mg/5 mg/25 mg
+Amglidia Saft;Glibenclamid;0,6 mg/ml
+Amglidia Saft;Glibenclamid;6 mg/ml
 Amigro;Sumatriptan;50 mg
 Amiodaron;Amiodaron;20 mg/ml
 Amiodaron;Amiodaron;200 mg
+Amisulprid;Amisulprid;50 mg
+Amisulprid;Amisulprid;100 mg
+Amisulprid;Amisulprid;200 mg
+Amisulprid;Amisulprid;400 mg
 Amlodibene;Amlodipin;5 mg
 Amlodibene;Amlodipin;10 mg
 Amlodilan;Amlodipin;5 mg
@@ -146,6 +190,7 @@ Amlovalsax-HCT;Amlodipin + Valsartan + Hydrochlorothiazid (HCT);10 mg/160 mg/12,
 Amlovalsax-HCT;Amlodipin + Valsartan + Hydrochlorothiazid (HCT);10 mg/160 mg/25 mg
 Amlovalsax-HCT;Amlodipin + Valsartan + Hydrochlorothiazid (HCT);10 mg/320 mg/25 mg
 Amoclanhexal Saft;Amoxicillin + Clavulansäure;457 mg/5 ml
+Amoclavaxin Saft;Amoxicillin + Clavulansäure;400 mg/5 ml + 57 mg/5 ml
 Amoxacid;Amoxicillin + Clavulansäure;875 mg/125 mg
 Amoxicillin;Amoxicillin;500 mg
 Amoxicillin;Amoxicillin;750 mg
@@ -153,6 +198,7 @@ Amoxicillin;Amoxicillin;1000 mg
 Amoxicillin/Clavulansäure;Amoxicillin + Clavulansäure;250 mg/125 mg
 Amoxicillin/Clavulansäure;Amoxicillin + Clavulansäure;500 mg/125 mg
 Amoxicillin/Clavulansäure;Amoxicillin + Clavulansäure;875 mg/125 mg
+Amoxicillin/Clavulansäure Polfa Saft;Amoxicillin + Clavulansäure;600 mg/5 ml + 42,9 mg/5 ml
 Amoxicillin/Clavulansäure Saft;Amoxicillin + Clavulansäure;200 mg/5 ml + 28,5 mg/5 ml
 Amoxicillin/Clavulansäure Saft;Amoxicillin + Clavulansäure;400 mg/5 ml + 57 mg/5 ml
 Amoxicillin Saft;Amoxicillin;50 mg/ml
@@ -174,6 +220,10 @@ Amoxistad;Amoxicillin;1000 mg
 Amoxistad plus;Amoxicillin + Clavulansäure;875 mg/125 mg
 Amoxistad plus Saft;Amoxicillin + Clavulansäure;125 mg/31,25 mg/5 ml
 Amoxistad plus Saft;Amoxicillin + Clavulansäure;250 mg/62,5 mg/5 ml
+Anaerobex;Metronidazol;
+Anafranil;Clomipramin;10 mg
+Anafranil;Clomipramin;25 mg
+Anafranil retard;Clomipramin;75 mg
 Anapen;Epinephrin (Adrenalin);0,3 mg
 Anapen;Epinephrin (Adrenalin);0,5 mg
 Anapen Junior;Epinephrin (Adrenalin);0,15 mg
@@ -191,11 +241,17 @@ Apixaban;Apixaban;2,5 mg
 Apixaban;Apixaban;5 mg
 Appizmit Saft;Omeprazol;10 mg/15 ml
 Appizmit Saft;Omeprazol;20 mg/15 ml
+Aprepitant;Aprepitant;80 mg
+Aprepitant;Aprepitant;80 mg/125 mg
+Aprepitant;Aprepitant;125 mg
 Aprovel;Irbesartan;75 mg
 Aprovel;Irbesartan;150 mg
 Aprovel;Irbesartan;300 mg
 Apteor;Fenofibrat;160 mg
+Aquipta;Atogepant;10 mg
+Aquipta;Atogepant;60 mg
 Aqumeldi;Enalapril;0,25 mg
+Aqumeldi;Enalapril;1 mg
 Arcamet;Metformin;850 mg
 Arcamet;Metformin;1000 mg
 Arcoxia;Etoricoxib;30 mg
@@ -207,6 +263,7 @@ Aricept;Donepezil;10 mg
 Ariclaim;Duloxetin;30 mg
 Ariclaim;Duloxetin;60 mg
 Arileto;Aripiprazol;5 mg
+Arileto;Aripiprazol;10 mg
 Arileto;Aripiprazol;15 mg
 Arileto;Aripiprazol;30 mg
 Aripiprazol;Aripiprazol;5 mg
@@ -250,6 +307,7 @@ ASS;Acetylsalicylsäure (ASS);500 mg
 Astec Pflaster;Buprenorphin;35 µg/h
 Astec Pflaster;Buprenorphin;52,5 µg/h
 Astec Pflaster;Buprenorphin;70 µg/h
+Astonin H;Fludrocortison;
 Atacand;Candesartan;8 mg
 Atacand;Candesartan;16 mg
 Atacand;Candesartan;32 mg
@@ -257,10 +315,20 @@ Atacand Plus;Candesartan + Hydrochlorothiazid (HCT);16 mg/12,5 mg
 Atacand Plus;Candesartan + Hydrochlorothiazid (HCT);32 mg/12,5 mg
 Atacand Plus mite;Candesartan + Hydrochlorothiazid (HCT);8 mg/12,5 mg
 Atarax;Hydroxyzin;25 mg
+Atectura Breezhaler Inhalation;Indacaterol + Mometason;125 µg/127,5 µg
+Atectura Breezhaler Inhalation;Indacaterol + Mometason;125 µg/260 µg
+Atectura Breezhaler Inhalation;Indacaterol + Mometason;125 µg/62,5 µg
 Atenolol;Atenolol;25 mg
 Atenolol;Atenolol;50 mg
 Atenolol;Atenolol;100 mg
 Atenolol/Chlortalidon;Atenolol + Chlortalidon;
+Atofab;Atomoxetin;10 mg
+Atofab;Atomoxetin;18 mg
+Atofab;Atomoxetin;25 mg
+Atofab;Atomoxetin;40 mg
+Atofab;Atomoxetin;60 mg
+Atofab;Atomoxetin;80 mg
+Atofab;Atomoxetin;100 mg
 Atofloc;Atorvastatin;10 mg
 Atofloc;Atorvastatin;20 mg
 Atofloc;Atorvastatin;30 mg
@@ -269,6 +337,13 @@ Atolux;Atorvastatin;10 mg
 Atolux;Atorvastatin;20 mg
 Atolux;Atorvastatin;30 mg
 Atolux;Atorvastatin;40 mg
+Atomoxetin;Atomoxetin;10 mg
+Atomoxetin;Atomoxetin;18 mg
+Atomoxetin;Atomoxetin;25 mg
+Atomoxetin;Atomoxetin;40 mg
+Atomoxetin;Atomoxetin;60 mg
+Atomoxetin;Atomoxetin;80 mg
+Atomoxetin;Atomoxetin;100 mg
 Atoneret;Atorvastatin;10 mg
 Atoneret;Atorvastatin;20 mg
 Atoneret;Atorvastatin;30 mg
@@ -282,6 +357,10 @@ Atorvacor;Atorvastatin;10 mg
 Atorvacor;Atorvastatin;20 mg
 Atorvacor;Atorvastatin;40 mg
 Atorvacor;Atorvastatin;80 mg
+Atorvacor + Ezetimib;Atorvastatin + Ezetimib;10 mg/10 mg
+Atorvacor + Ezetimib;Atorvastatin + Ezetimib;20 mg/10 mg
+Atorvacor + Ezetimib;Atorvastatin + Ezetimib;40 mg/10 mg
+Atorvacor + Ezetimib;Atorvastatin + Ezetimib;80 mg/10 mg
 Atorvadivid;Atorvastatin;10 mg
 Atorvadivid;Atorvastatin;20 mg
 Atorvadivid;Atorvastatin;40 mg
@@ -297,6 +376,10 @@ Atorvastatin;Atorvastatin;30 mg
 Atorvastatin;Atorvastatin;40 mg
 Atorvastatin;Atorvastatin;60 mg
 Atorvastatin;Atorvastatin;80 mg
+Atorvilbitin;Atorvastatin;10 mg
+Atorvilbitin;Atorvastatin;20 mg
+Atorvilbitin;Atorvastatin;40 mg
+Atorvilbitin;Atorvastatin;80 mg
 Atosener;Atorvastatin;10 mg
 Atosener;Atorvastatin;20 mg
 Atosener;Atorvastatin;40 mg
@@ -308,9 +391,16 @@ Atozet;Atorvastatin + Ezetimib;10 mg/80 mg
 Atriscal;Dexibuprofen;200 mg
 Atriscal;Dexibuprofen;300 mg
 Atriscal;Dexibuprofen;400 mg
+Attrogy;Diflunisal;250 mg
 Augmentin;Amoxicillin + Clavulansäure;500 mg/125 mg
 Augmentin;Amoxicillin + Clavulansäure;875 mg/125 mg
 Augmentin Saft;Amoxicillin + Clavulansäure;400 mg/57 mg/5 ml
+Aurasin akut;Zolmitriptan;2,5 mg
+Aurorix;Moclobemid;150 mg
+Aurorix;Moclobemid;300 mg
+Avelox;Moxifloxacin;400 mg
+Avodart;Dutasterid;0,5 mg
+Awiqli;Insulin icodec;
 Axanum;Acetylsalicylsäure (ASS) + Esomeprazol;81 mg/20 mg
 Axura;Memantin;5 mg
 Axura;Memantin;10 mg
@@ -334,18 +424,34 @@ Befodair Inhalation;Beclometason + Formoterol;100 µg/6 µg/Hub
 Befodair Inhalation;Beclometason + Formoterol;200 µg/6 µg/Hub
 Beloc;Metoprolol;50 mg
 Beloc;Metoprolol;100 mg
+Bemrist Breezhaler Inhalation;Indacaterol + Mometason;125 µg/127,5 µg
+Bemrist Breezhaler Inhalation;Indacaterol + Mometason;125 µg/260 µg
+Bemrist Breezhaler Inhalation;Indacaterol + Mometason;125 µg/62,5 µg
 Ben-u-ron Saft;Paracetamol;
 ben-u-ron Zäpfchen;Paracetamol;75 mg
 ben-u-ron Zäpfchen;Paracetamol;125 mg
 ben-u-ron Zäpfchen;Paracetamol;250 mg
 Berodual Dosieraerosol;Fenoterol + Ipratropium;
 Berodualin Inhalation;Fenoterol + Ipratropium;
+Betmiga retard;Mirabegron;25 mg
+Betmiga retard;Mirabegron;50 mg
+Betnesol;Betamethason;
 Bevespi Aerosphere Inhalation;Formoterol + Glycopyrronium;7,2 µg/5 µg
+Beyonttra;Acoramidis;356 mg
+Bezalip retard;Bezafibrat;400 mg
+Bezastad;Bezafibrat;200 mg
 Bi Predonium;Indapamid + Perindopril;4 mg/1,25 mg
 Bi Preterax;Indapamid + Perindopril;4 mg/1,25 mg
 Bilastin;Bilastin;20 mg
 Bildyos;Denosumab;60 mg
 Bilprevda;Denosumab;120 mg
+Biocef;Cefpodoxim;100 mg
+Biocef;Cefpodoxim;200 mg
+Biocef Saft;Cefpodoxim;40 mg/5 ml
+Biodroxil;Cefadroxil;500 mg
+Biodroxil;Cefadroxil;1000 mg
+Biodroxil Saft;Cefadroxil;250 mg/5 ml
+Biodroxil Saft;Cefadroxil;500 mg/5 ml
 BiResp Spiromax;Budesonid + Formoterol;160 µg/4,5 µg
 BiResp Spiromax;Budesonid + Formoterol;320 µg/9 µg
 Bisocor;Bisoprolol;5 mg
@@ -371,9 +477,19 @@ Blopress Plus;Candesartan + Hydrochlorothiazid (HCT);32 mg/12,5 mg
 Blopress Plus;Candesartan + Hydrochlorothiazid (HCT);32 mg/25 mg
 Bomyntra;Denosumab;120 mg
 Bonasol Saft;Alendronsäure;70 mg
+Bondronat;Ibandronsäure;50 mg
+Bonviva;Ibandronsäure;150 mg
 Bopediat;Furosemid;5 mg
+Bosentan;Bosentan;32 mg
+Bosentan;Bosentan;62,5 mg
+Bosentan;Bosentan;125 mg
 Braltus Inhalation;Tiotropium;10 µg
 Breakyl Start 200, 400, 600 und;Fentanyl;800 µg
+Bremisolan;Vortioxetin;5 mg
+Bremisolan;Vortioxetin;10 mg
+Bremisolan;Vortioxetin;15 mg
+Bremisolan;Vortioxetin;20 mg
+Bretaris Genuair Inhalation;Aclidinium;322 µg
 Brieka;Pregabalin;25 mg
 Brieka;Pregabalin;50 mg
 Brieka;Pregabalin;75 mg
@@ -385,8 +501,27 @@ Brieka;Pregabalin;300 mg
 Brilique;Ticagrelor;60 mg
 Brilique;Ticagrelor;90 mg
 Brimica Genuair;Aclidinium + Formoterol;340 µg/12 µg
+Brintellix;Vortioxetin;5 mg
+Brintellix;Vortioxetin;10 mg
+Brintellix;Vortioxetin;15 mg
+Brintellix;Vortioxetin;20 mg
+Brintellix Tropfen;Vortioxetin;20 mg/ml
+Brivaracetam;Brivaracetam;10 mg
+Brivaracetam;Brivaracetam;25 mg
+Brivaracetam;Brivaracetam;50 mg
+Brivaracetam;Brivaracetam;75 mg
+Brivaracetam;Brivaracetam;100 mg
+Brivaracetam Saft;Brivaracetam;10 mg/ml
+Briviact;Brivaracetam;10 mg
+Briviact;Brivaracetam;25 mg
+Briviact;Brivaracetam;50 mg
+Briviact;Brivaracetam;75 mg
+Briviact;Brivaracetam;100 mg
+Briviact Saft;Brivaracetam;10 mg/ml
 Bromazepam;Bromazepam;3 mg
 Bromazepam;Bromazepam;6 mg
+BroPair Spiromax Inhalation;Fluticason + Salmeterol;12,75 µg/100 µg
+BroPair Spiromax Inhalation;Fluticason + Salmeterol;12,75 µg/202 µg
 Brufen;Ibuprofen;200 mg
 Brufen;Ibuprofen;400 mg
 Brufen;Ibuprofen;600 mg
@@ -413,6 +548,8 @@ Bupensan Duo;Buprenorphin + Naloxon;4 mg/1 mg
 Bupensan Duo;Buprenorphin + Naloxon;8 mg/2 mg
 Buprenorphin;Buprenorphin;0,4 mg
 Buprenorphin;Buprenorphin;2 mg
+Buprenorphin;Buprenorphin;4 mg
+Buprenorphin;Buprenorphin;6 mg
 Buprenorphin;Buprenorphin;8 mg
 Buprenorphin Pflaster;Buprenorphin;5 µg/h
 Buprenorphin Pflaster;Buprenorphin;10 µg/h
@@ -428,8 +565,17 @@ Bupropion retard;Bupropion;300 mg
 Buronil;Melperon;25 mg
 Buronil;Melperon;50 mg
 Buscopan;Butylscopolamin;10 mg
+Buscopan plus Paracetamol;Butylscopolamin + Paracetamol;10 mg/500 mg
+Butylscopolamin/Paracetamol;Butylscopolamin + Paracetamol;10 mg/500 mg
+Bydureon;Exenatid;2 mg
+Byetta;Exenatid;5 µg
+Byetta;Exenatid;10 µg
+Bysumlog;Insulin lispro;
+Cabaseril;Cabergolin;1 mg
+Cabaseril;Cabergolin;2 mg
 Caduet;Amlodipin + Atorvastatin;5 mg/10 mg
 Caduet;Amlodipin + Atorvastatin;10 mg/10 mg
+Calmaben;Diphenhydramin;
 Calmolan retard;Pramipexol;0,26 mg
 Calmolan retard;Pramipexol;0,52 mg
 Calmolan retard;Pramipexol;1,05 mg
@@ -437,10 +583,17 @@ Calmolan retard;Pramipexol;1,57 mg
 Calmolan retard;Pramipexol;2,1 mg
 Calmolan retard;Pramipexol;2,62 mg
 Calmolan retard;Pramipexol;3,15 mg
+Campral;Acamprosat;
+Camzyos;Mavacamten;2,5 mg
+Camzyos;Mavacamten;5 mg
+Camzyos;Mavacamten;10 mg
+Camzyos;Mavacamten;15 mg
 CandAm;Amlodipin + Candesartan;8 mg/10 mg
 CandAm;Amlodipin + Candesartan;8 mg/5 mg
 CandAm;Amlodipin + Candesartan;16 mg/10 mg
 CandAm;Amlodipin + Candesartan;16 mg/5 mg
+CandAmComp;Amlodipin + Candesartan + Hydrochlorothiazid (HCT);16 mg/10 mg/12,5 mg
+CandAmComp;Amlodipin + Candesartan + Hydrochlorothiazid (HCT);16 mg/5 mg/12,5 mg
 Candeblo;Candesartan;2 mg
 Candeblo;Candesartan;4 mg
 Candeblo;Candesartan;8 mg
@@ -449,6 +602,8 @@ Candeblo;Candesartan;32 mg
 Candeblo Amlo;Amlodipin + Candesartancilexetil;8 mg/5 mg
 Candeblo Amlo;Amlodipin + Candesartancilexetil;16 mg/10 mg
 Candeblo Amlo;Amlodipin + Candesartancilexetil;16 mg/5 mg
+Candeblo Amlo plus HCT;Amlodipin + Candesartan + Hydrochlorothiazid (HCT);16 mg/10 mg/12,5 mg
+Candeblo Amlo plus HCT;Amlodipin + Candesartan + Hydrochlorothiazid (HCT);16 mg/5 mg/12,5 mg
 Candeblo plus HCT;Candesartan + Hydrochlorothiazid (HCT);8 mg/12,5 mg
 Candeblo plus HCT;Candesartan + Hydrochlorothiazid (HCT);16 mg/12,5 mg
 Candeblo plus HCT;Candesartan + Hydrochlorothiazid (HCT);32 mg/12,5 mg
@@ -475,20 +630,38 @@ Candesartan/Amlodipin;Candesartan + Amlodipin;8 mg/10 mg
 Candesartan/Amlodipin;Candesartan + Amlodipin;8 mg/5 mg
 Candesartan/Amlodipin;Candesartan + Amlodipin;16 mg/10 mg
 Candesartan/Amlodipin 1A Pharma;Amlodipin + Candesartancilexetil;16 mg/5 mg
+Candesartan/Amlodipin/HCT;Amlodipin + Candesartan + Hydrochlorothiazid (HCT);16 mg/10 mg/12,5 mg
+Candesartan/Amlodipin/HCT;Amlodipin + Candesartan + Hydrochlorothiazid (HCT);16 mg/5 mg/12,5 mg
 Candesartan/HCT;Candesartan + Hydrochlorothiazid (HCT);8 mg/12,5 mg
 Candesartan/HCT;Candesartan + Hydrochlorothiazid (HCT);16 mg/12,5 mg
 Candesartan/HCT;Candesartan + Hydrochlorothiazid (HCT);32 mg/12,5 mg
 Candesartan/HCT;Candesartan + Hydrochlorothiazid (HCT);32 mg/25 mg
+Canemes;Nabilon;1 mg
 Carbidopa/Levodopa;Carbidopa + Levodopa;10 mg/100 mg
 Carbidopa/Levodopa;Carbidopa + Levodopa;12,5 mg/50 mg
 Carbidopa/Levodopa;Carbidopa + Levodopa;25 mg/100 mg
 Carbidopa/Levodopa;Carbidopa + Levodopa;25 mg/250 mg
+Cariprazin;Cariprazin;1,5 mg
+Cariprazin;Cariprazin;3 mg
+Cariprazin;Cariprazin;4,5 mg
+Cariprazin;Cariprazin;6 mg
 Carmubine retard;Bupropion;150 mg
 Carmubine retard;Bupropion;300 mg
 Carvedilol;Carvedilol;6,25 mg
 Carvedilol;Carvedilol;12,5 mg
 Carvedilol;Carvedilol;25 mg
 Carvedilol;Carvedilol;50 mg
+Catapresan;Clonidin;0,15 mg
+Cayston Inhalation;Aztreonam;75 mg
+Ceclor;Cefaclor;500 mg
+Ceclor;Cefaclor;750 mg
+Ceclor forte Saft;Cefaclor;375 mg/5 ml
+Ceclor Saft;Cefaclor;125 mg/5 ml
+Ceclor Saft;Cefaclor;250 mg/5 ml
+Cefastad;Cefaclor;500 mg
+Cefastad Saft;Cefaclor;250 mg/5 ml
+Cefixim;Cefixim;200 mg
+Cefixim;Cefixim;400 mg
 Cefuroxim;Cefuroxim;125 mg
 Cefuroxim;Cefuroxim;250 mg
 Cefuroxim;Cefuroxim;500 mg
@@ -500,15 +673,23 @@ Cephalobene;Cefalexin;500 mg
 Cephalobene;Cefalexin;1000 mg
 Cetiristad;Cetirizin;10 mg
 Cetirizin;Cetirizin;10 mg
+Champix;Vareniclin;0,5 mg
+Champix;Vareniclin;1 mg
 Cholib;Fenofibrat + Simvastatin;145 mg/20 mg
 Cholib;Fenofibrat + Simvastatin;145 mg/40 mg
 Cialis;Tadalafil;2,5 mg
 Cialis;Tadalafil;5 mg
 Cialis;Tadalafil;10 mg
 Cialis;Tadalafil;20 mg
+Ciclesonid Dosieraerosol;Ciclesonid;80 µg
+Ciclesonid Dosieraerosol;Ciclesonid;160 µg
+Ciclesonid Dosieraerosol;Ciclesonid;320 µg
+CicloBronch Dosieraerosol;Ciclesonid;160 µg
 Ciflox;Ciprofloxacin;250 mg
 Ciflox;Ciprofloxacin;500 mg
 Ciflox;Ciprofloxacin;750 mg
+Cimetidin;Cimetidin;400 mg
+Cimetidin;Cimetidin;800 mg
 Cipralex;Escitalopram;5 mg
 Cipralex;Escitalopram;10 mg
 Cipralex;Escitalopram;15 mg
@@ -526,11 +707,17 @@ Ciprostad;Ciprofloxacin;250 mg
 Ciprostad;Ciprofloxacin;500 mg
 Ciproxin;Ciprofloxacin;500 mg
 Ciproxin;Ciprofloxacin;750 mg
+Circadin retard;Melatonin;2 mg
+Cisordinol;Zuclopenthixol;2 mg
+Cisordinol;Zuclopenthixol;10 mg
+Cisordinol;Zuclopenthixol;25 mg
 Citalopram;Citalopram;10 mg
 Citalopram;Citalopram;20 mg
 Citalopram;Citalopram;30 mg
 Citalopram;Citalopram;40 mg
 Citalopram;Citalopram;60 mg
+Civarenix;Vareniclin;0,5 mg
+Civarenix;Vareniclin;1 mg
 Clamoxyl;Amoxicillin;1 g
 Clarithromycin;Clarithromycin;250 mg
 Clarithromycin;Clarithromycin;500 mg
@@ -551,6 +738,7 @@ Clindamycin;Clindamycin;150 mg
 Clindamycin;Clindamycin;300 mg
 Clindamycin;Clindamycin;450 mg
 Clindamycin;Clindamycin;600 mg
+Clobazam Saft;Clobazam;1 mg/ml
 Clopidogrel;Clopidogrel;75 mg
 Clopidogrel;Clopidogrel;300 mg
 Clopidogrel/ASS;Clopidogrel + Acetylsalicylsäure (ASS);75 mg/100 mg
@@ -558,7 +746,9 @@ Clopidogrel/ASS;Clopidogrel + Acetylsalicylsäure (ASS);75 mg/75 mg
 Clopidolut;Clopidogrel;75 mg
 Cloroden;Clopidogrel;75 mg
 Clotan;Clopidogrel;75 mg
+Clozapin;Clozapin;25 mg
 Clozapin;Clozapin;50 mg
+Clozapin;Clozapin;100 mg
 Clozapin;Clozapin;200 mg
 Co-Acetan;Lisinopril + Hydrochlorothiazid (HCT);
 Co-Acetan mite;Lisinopril + Hydrochlorothiazid (HCT);
@@ -579,6 +769,9 @@ Co-Renitec;Enalapril + Hydrochlorothiazid (HCT);20 mg/12,5 mg
 CoAprovel;Irbesartan + Hydrochlorothiazid (HCT);150 mg/12,5 mg
 CoAprovel;Irbesartan + Hydrochlorothiazid (HCT);300 mg/12,5 mg
 CoAprovel;Irbesartan + Hydrochlorothiazid (HCT);300 mg/25 mg
+Codidol retard;Dihydrocodein;60 mg
+Codidol retard;Dihydrocodein;90 mg
+Codidol retard;Dihydrocodein;120 mg
 Coepratenz Plus;Eprosartan + Hydrochlorothiazid (HCT);600 mg/12,5 mg
 Colchanova;Colchicin;0,5 mg
 Colchanova;Colchicin;1 mg
@@ -586,11 +779,18 @@ Colchicin;Colchicin;0,372 mg
 Colchicin;Colchicin;0,5 mg
 Colctab;Colchicin;0,5 mg
 Colctab;Colchicin;1 mg
+ColiFin Inhalation;Colistin;1 Mio. IE
+ColiFin Inhalation;Colistin;2 Mio. IE
+Colistin Inhalation;Colistin;
+Colofac;Mebeverin;135 mg
+Colofac retard;Mebeverin;200 mg
 Combivent Inhalation;Ipratropium + Salbutamol;
+Combogesic;Ibuprofen + Paracetamol;500 mg/150 mg
 Compensan retard;Morphin;100 mg
 Compensan retard;Morphin;200 mg
 Compensan retard;Morphin;300 mg
 Competact;Metformin + Pioglitazon;15 mg/850 mg
+Comtan;Entacapon;200 mg
 Concerta retard;Methylphenidat;18 mg
 Concerta retard;Methylphenidat;27 mg
 Concerta retard;Methylphenidat;36 mg
@@ -660,8 +860,10 @@ Curam;Amoxicillin + Clavulansäure;625 mg
 Curam;Amoxicillin + Clavulansäure;875 mg/125 mg
 Curam forte Saft;Amoxicillin + Clavulansäure;
 Curam Saft;Amoxicillin + Clavulansäure;
+CycloPel;Lymecyclin;300 mg
 Cymbalta;Duloxetin;30 mg
 Cymbalta;Duloxetin;60 mg
+Cyprostol;Misoprostol;
 Cystium Saft;Fosfomycin;3 g
 Dabahib;Dabigatran;75 mg
 Dabahib;Dabigatran;110 mg
@@ -683,20 +885,30 @@ Dapagliflozin;Dapagliflozin;5 mg
 Dapagliflozin;Dapagliflozin;10 mg
 Dapagliflozin/Metformin;Dapagliflozin + Metformin;5 mg/1000 mg
 Dapagliflozin/Metformin;Dapagliflozin + Metformin;5 mg/850 mg
+DapaMono;Dapagliflozin;5 mg
+DapaMono;Dapagliflozin;10 mg
 Dasselta;Desloratadin;5 mg
+Daxas;Roflumilast;250 µg
+Daxas;Roflumilast;500 µg
 Daxistin;Simvastatin;20 mg
 Daxistin;Simvastatin;40 mg
 Daxistin;Simvastatin;80 mg
+Dazparda;Insulin aspart;
+Deanxit;Flupentixol + Melitracen;
 Dedolor akut;Diclofenac;75 mg
 Dedolor DRS;Diclofenac;100 mg
 Deflamat;Diclofenac;50 mg
 Deflamat DRS;Diclofenac;75 mg
 Deflamat retard;Diclofenac;100 mg
 Degevma;Denosumab;120 mg
+Dehace retard;Dihydrocodein;60 mg
+Dehace retard;Dihydrocodein;90 mg
+Dehace retard;Dihydrocodein;120 mg
 Dekristolmin;Cholecalciferol (Vitamin D3);20.000 IE
 Dekristolmin;Cholecalciferol (Vitamin D3);50.000 IE
 Dekristolmin Tropfen;Cholecalciferol (Vitamin D3);20.000 IE/ml
 Deloriar;Desloratadin;5 mg
+Delpral;Tiaprid;100 mg
 Denbrayce;Denosumab;120 mg
 Denosumab;Denosumab;120 mg
 Depakine chrono retard;Valproinsäure;300 mg
@@ -708,17 +920,27 @@ Depakine Chronosphere;Valproinsäure;500 mg
 Depakine Chronosphere;Valproinsäure;750 mg
 Depakine Chronosphere;Valproinsäure;1000 mg
 Depakine Tropfen;Valproinsäure;300 mg/ml
+Dependex;Naltrexon;50 mg
 Deponit retard;Glyceroltrinitrat;15 mg/24 h
 Desloratadin;Desloratadin;2,5 mg
 Desloratadin;Desloratadin;5 mg
+Detrusan;Oxybutynin;5 mg
+Detrusitol;Tolterodin;1 mg
+Detrusitol;Tolterodin;2 mg
 Dexibuprofen;Dexibuprofen;200 mg
 Dexibuprofen;Dexibuprofen;300 mg
 Dexibuprofen;Dexibuprofen;400 mg
+Diacomit;Stiripentol;100 mg
+Diacomit;Stiripentol;250 mg
+Diacomit;Stiripentol;500 mg
 Diamicron MR retard;Gliclazid;30 mg
 Diazepam;Diazepam;2 mg
 Diazepam;Diazepam;5 mg
 Diazepam;Diazepam;10 mg
+Dibondrin;Diphenhydramin;
+Dibondrin liquid;Diphenhydramin;
 DiclacHexal retard;Diclofenac;150 mg
+Diclo-B;Cyanocobalamin (Vitamin B12) + Diclofenac + Pyridoxin (Vitamin B6) + Thiamin (Vitamin B1);
 Diclobene;Diclofenac;25 mg
 Diclobene;Diclofenac;50 mg
 Diclobene rapid;Diclofenac;50 mg
@@ -735,6 +957,7 @@ Diclomelan Zäpfchen;Diclofenac;100 mg
 Diclostad;Diclofenac;50 mg
 Diclostad Zäpfchen;Diclofenac;50 mg
 Diclostad Zäpfchen;Diclofenac;100 mg
+Diclovit;Cyanocobalamin (Vitamin B12) + Diclofenac + Pyridoxin (Vitamin B6) + Thiamin (Vitamin B1);
 Digimerck;Digitoxin;0,07 mg
 Digimerck;Digitoxin;0,1 mg
 Dilatrend;Carvedilol;6,25 mg
@@ -752,7 +975,11 @@ Direktan;Sildenafil;50 mg
 Direktan;Sildenafil;100 mg
 Dismenol forte Ibuprofen;Ibuprofen;400 mg
 Dismenol Ibuprofen;Ibuprofen;200 mg
+Distem;Methocarbamol + Paracetamol;380 mg/300 mg
+Ditropan;Oxybutynin;
 Divisun;Cholecalciferol (Vitamin D3);800 IE
+Dogmatil;Sulpirid;50 mg
+Dogmatil;Sulpirid;200 mg
 Dolgit;Ibuprofen;200 mg
 Dolgit;Ibuprofen;400 mg
 Dolgit;Ibuprofen;800 mg
@@ -803,10 +1030,14 @@ Durogesic Pflaster;Fentanyl;75 µg/h
 Durogesic Pflaster;Fentanyl;100 µg/h
 Durotiv;Esomeprazol;20 mg
 Durotiv;Esomeprazol;40 mg
+Dutaglandin;Dutasterid;0,5 mg
 Dutaglandin comp.;Dutasterid + Tamsulosin;0,5 mg/0,4 mg
 DuTamsul;Dutasterid + Tamsulosin;0,5 mg/0,4 mg
+Dutasterid;Dutasterid;0,5 mg
 Dutilox;Duloxetin;30 mg
 Dutilox;Duloxetin;60 mg
+Dytide H;Hydrochlorothiazid (HCT) + Triamteren;
+easydolor DUO;Ibuprofen + Paracetamol;200 mg/500 mg
 Ebetrexat;Methotrexat (MTX);5 mg
 Ebetrexat;Methotrexat (MTX);10 mg
 Ebetrexat;Methotrexat (MTX);20 mg/ml
@@ -835,19 +1066,38 @@ Effentora;Fentanyl;600 µg
 Effentora;Fentanyl;800 µg
 Efficib;Metformin + Sitagliptin;50 mg/1000 mg
 Efficib;Metformin + Sitagliptin;50 mg/850 mg
+Effortil Tropfen;Etilefrin;7,5 mg/ml
 Efient;Prasugrel;5 mg
 Efient;Prasugrel;10 mg
 Efmody retard;Hydrocortison;5 mg
 Efmody retard;Hydrocortison;10 mg
 Efmody retard;Hydrocortison;20 mg
+Ejulir;Liraglutid;6 mg/ml
+Eklira Genuair Inhalation;Aclidinium;322 µg
+Eldefab;Lisdexamfetamin;20 mg
+Eldefab;Lisdexamfetamin;30 mg
+Eldefab;Lisdexamfetamin;40 mg
+Eldefab;Lisdexamfetamin;50 mg
+Eldefab;Lisdexamfetamin;60 mg
+Eldefab;Lisdexamfetamin;70 mg
 Elebrato Ellipta;Fluticason + Umeclidinium + Vilanterol;92 µg/55 µg/22 µg
 Elihib;Apixaban;2,5 mg
 Elihib;Apixaban;5 mg
 Eliquis;Apixaban;0,15 mg
 Eliquis;Apixaban;0,5 mg
 Eliquis;Apixaban;1,5 mg
+Eliquis;Apixaban;2 mg
 Eliquis;Apixaban;2,5 mg
 Eliquis;Apixaban;5 mg
+Elmiron;Pentosanpolysulfat;100 mg
+Elvanse;Lisdexamfetamin;20 mg
+Elvanse;Lisdexamfetamin;30 mg
+Elvanse;Lisdexamfetamin;40 mg
+Elvanse;Lisdexamfetamin;60 mg
+Elvanse;Lisdexamfetamin;70 mg
+Emcitate;Tiratricol;350 µg
+Emend;Aprepitant;80 mg
+Emend;Aprepitant;125 mg
 Emerpand Pflaster;Rivastigmin;4,6 mg/24 h
 Emerpand Pflaster;Rivastigmin;9,5 mg/24 h
 Emerpand Pflaster;Rivastigmin;13,3 mg/24 h
@@ -857,6 +1107,8 @@ Empagliflozin/Metformin;Empagliflozin + Metformin;5 mg/1000 mg
 Empagliflozin/Metformin;Empagliflozin + Metformin;5 mg/850 mg
 Empagliflozin/Metformin;Empagliflozin + Metformin;12,5 mg/1000 mg
 Empagliflozin/Metformin;Empagliflozin + Metformin;12,5 mg/850 mg
+Emselex retard;Darifenacin;7,5 mg
+Emselex retard;Darifenacin;15 mg
 Enac Hexal;Enalapril;5 mg
 Enac Hexal;Enalapril;10 mg
 Enac Hexal;Enalapril;20 mg
@@ -866,20 +1118,29 @@ Enalapril;Enalapril;2,5 mg
 Enalapril;Enalapril;5 mg
 Enalapril;Enalapril;10 mg
 Enalapril;Enalapril;20 mg
+Enalapril/HCT;Enalapril + Hydrochlorothiazid (HCT);
 Enalapril/HCT;Enalapril + Hydrochlorothiazid (HCT);20 mg/12,5 mg
 Enalapril/Lercanidipin;Enalapril + Lercanidipin;10 mg/10 mg
 Enalapril/Lercanidipin;Enalapril + Lercanidipin;20 mg/10 mg
+Enerzair Breezhaler Inhalation;Glycopyrronium + Indacaterol + Mometason;114 µg/46 µg/136 µg
 Ennos;Paroxetin;20 mg
 Enoxaparin;Enoxaparin;20 mg
 Enoxaparin;Enoxaparin;40 mg
 Enoxaparin;Enoxaparin;60 mg
 Enoxaparin;Enoxaparin;80 mg
 Enoxaparin;Enoxaparin;100 mg
+Entacapon;Entacapon;200 mg
 Entresto;Sacubitril + Valsartan;6 mg/6 mg
+Entresto;Sacubitril + Valsartan;15 mg/16 mg
 Entresto;Sacubitril + Valsartan;24 mg/26 mg
 Entresto;Sacubitril + Valsartan;49 mg/51 mg
 Entresto;Sacubitril + Valsartan;97 mg/103 mg
+Enurev Breezhaler Inhalation;Glycopyrronium;44 µg
 Enwylma;Denosumab;120 mg
+Enyglid;Repaglinid;0,5 mg
+Enyglid;Repaglinid;1 mg
+Enyglid;Repaglinid;2 mg
+Epidyolex Saft;Cannabidiol;100 mg/ml
 Epilan-D;Phenytoin;100 mg
 EpiPen;Epinephrin (Adrenalin);0,3 mg
 EpiPen Junior;Epinephrin (Adrenalin);0,15 mg
@@ -931,6 +1192,11 @@ Escitil;Escitalopram;5 mg
 Escitil;Escitalopram;10 mg
 Escitil;Escitalopram;15 mg
 Escitil;Escitalopram;20 mg
+Eslibon;Eslicarbazepin;200 mg
+Eslibon;Eslicarbazepin;600 mg
+Esogno;Eszopiclon;1 mg
+Esogno;Eszopiclon;2 mg
+Esogno;Eszopiclon;3 mg
 Esomeprazol;Esomeprazol;20 mg
 Esomeprazol;Esomeprazol;40 mg
 Esoprex;Escitalopram;5 mg
@@ -943,8 +1209,16 @@ Espanzapin;Olanzapin;7,5 mg
 Espanzapin;Olanzapin;10 mg
 Espanzapin;Olanzapin;15 mg
 Espanzapin;Olanzapin;20 mg
+Ethosuximid Saft;Ethosuximid;50 mg/ml
+Ethylex;Naltrexon;50 mg
+Etoricoxib;Etoricoxib;30 mg
+Etoricoxib;Etoricoxib;60 mg
+Etoricoxib;Etoricoxib;90 mg
+Etoricoxib;Etoricoxib;120 mg
 Eu-Med;Dexibuprofen;200 mg
+Eucreas;Metformin + Vildagliptin;50 mg/1000 mg
 Eucreas;Metformin + Vildagliptin;50 mg/850 mg
+Eumitan;Frovatriptan;2,5 mg
 EURneffy Nasenspray;Epinephrin (Adrenalin);1 mg
 EURneffy Nasenspray;Epinephrin (Adrenalin);2 mg
 Euthyrox;Levothyroxin;25 µg
@@ -961,6 +1235,7 @@ Euthyrox;Levothyroxin;150 µg
 Euthyrox;Levothyroxin;175 µg
 Euthyrox;Levothyroxin;200 µg
 Evfraxy;Denosumab;60 mg
+Evlarco;Ezetimib + Obicetrapib;10 mg/10 mg
 Exelon;Rivastigmin;1,5 mg
 Exelon;Rivastigmin;3 mg
 Exelon;Rivastigmin;4,5 mg
@@ -1011,7 +1286,14 @@ Fedip Tropfen;Nifedipin;
 Felicium;Fluoxetin;20 mg
 Felodipin retard;Felodipin;5 mg
 Felodipin retard;Felodipin;10 mg
+Fenistil;Dimetinden;1 mg
+Fenistil Tropfen;Dimetinden;
 Fenolip retard;Fenofibrat;250 mg
+Fenroo;Fentanyl;100 µg
+Fenroo;Fentanyl;200 µg
+Fenroo;Fentanyl;400 µg
+Fenroo;Fentanyl;600 µg
+Fenroo;Fentanyl;800 µg
 Fensoberax;Irbesartan;75 mg
 Fensoberax;Irbesartan;150 mg
 Fensoberax;Irbesartan;300 mg
@@ -1042,6 +1324,7 @@ Fentoron Pflaster;Fentanyl;75 µg/h
 Fentoron Pflaster;Fentanyl;100 µg/h
 Fiasp;Insulin aspart;
 Finasterid;Finasterid;5 mg
+Fintepla Saft;Fenfluramin;2,2 mg/ml
 Fizamol;Paracetamol;500 mg
 Flevoxasan;Levofloxacin;250 mg
 Flevoxasan;Levofloxacin;500 mg
@@ -1052,6 +1335,12 @@ Flixotide forte Dosieraerosol;Fluticason;250 µg
 Flixotide junior Dosieraerosol;Fluticason;50 µg
 Flixotide standard Dosieraerosol;Fluticason;125 µg
 Floccin Saft;Fluoxetin;20 mg/5 ml
+Floxacin;Norfloxacin;400 mg
+Floxyfral;Fluvoxamin;50 mg
+Floxyfral;Fluvoxamin;100 mg
+Fluanxol;Flupentixol;1 mg
+Fluanxol;Flupentixol;5 mg
+Fluctine;Fluoxetin;20 mg
 Fluoxetin;Fluoxetin;20 mg
 Fluoxetin;Fluoxetin;40 mg
 Fluoxibene;Fluoxetin;20 mg
@@ -1073,7 +1362,11 @@ Fosavance;Alendronsäure + Cholecalciferol (Vitamin D3);70 mg/2.800 IE
 Fosavance;Alendronsäure + Cholecalciferol (Vitamin D3);70 mg/5.600 IE
 Fosfomycin Saft;Fosfomycin;3 g
 Fosicomb;Fosinopril + Hydrochlorothiazid (HCT);
+Fosinopril;Fosinopril;10 mg
+Fosinopril;Fosinopril;20 mg
 Fosinopril/HCT;Fosinopril + Hydrochlorothiazid (HCT);20 mg/12,5 mg
+Fositens;Fosinopril;10 mg
+Fositens;Fosinopril;20 mg
 Foster Inhalation;Beclometason + Formoterol;100 µg/6 µg/Hub
 Foster Inhalation;Beclometason + Formoterol;200 µg/6 µg/Hub
 Foster NEXThaler;Beclometason + Formoterol;100 µg/6 µg
@@ -1086,6 +1379,9 @@ Fragmin;Dalteparin;12500 IE
 Fragmin;Dalteparin;15000 IE
 Fragmin;Dalteparin;18000 IE
 Fraxiparin;Nadroparin;
+Frisium;Clobazam;10 mg
+Frovalan;Frovatriptan;2,5 mg
+Fucidin;Fusidinsäure;
 Furadantin retard;Nitrofurantoin;
 Furo-Spirobene;Furosemid + Spironolacton;
 Furo-Spirobene forte;Furosemid + Spironolacton;
@@ -1094,7 +1390,21 @@ Furohexal;Furosemid;80 mg
 Furohexal;Furosemid;500 mg
 Furon;Furosemid;40 mg
 Furon;Furosemid;500 mg
+Furosemid;Furosemid;20 mg
 Furosemid;Furosemid;40 mg
+Fycompa;Perampanel;2 mg
+Fycompa;Perampanel;4 mg
+Fycompa;Perampanel;6 mg
+Fycompa;Perampanel;8 mg
+Fycompa;Perampanel;10 mg
+Fycompa;Perampanel;12 mg
+Fycompa Saft;Perampanel;0,5 mg/ml
+Fypalan;Perampanel;2 mg
+Fypalan;Perampanel;4 mg
+Fypalan;Perampanel;6 mg
+Fypalan;Perampanel;8 mg
+Fypalan;Perampanel;10 mg
+Fypalan;Perampanel;12 mg
 Gabadal;Gabapentin;300 mg
 Gabadal;Gabapentin;400 mg
 Gabadal;Gabapentin;600 mg
@@ -1109,6 +1419,12 @@ Gabatal;Gabapentin;300 mg
 Gabatal;Gabapentin;400 mg
 Gabatal;Gabapentin;600 mg
 Gabatal;Gabapentin;800 mg
+Galantamin retard;Galantamin;8 mg
+Galantamin retard;Galantamin;16 mg
+Galantamin retard;Galantamin;24 mg
+Galluper retard;Urapidil;30 mg
+Galluper retard;Urapidil;60 mg
+Galluper retard;Urapidil;90 mg
 Galvus;Vildagliptin;50 mg
 Ganep;Gabapentin;100 mg
 Ganep;Gabapentin;300 mg
@@ -1137,6 +1453,7 @@ Gerolamic;Lamotrigin;100 mg
 Gerolamic;Lamotrigin;200 mg
 Gerovit D3 Tropfen;Cholecalciferol (Vitamin D3);14.400 IE/ml
 Gerovit D3 Tropfen;Cholecalciferol (Vitamin D3);28.800 IE/ml
+Gevilon;Gemfibrozil;450 mg
 Gewadal-Pamol;Paracetamol;
 Ghemaxan;Enoxaparin;20 mg
 Ghemaxan;Enoxaparin;40 mg
@@ -1161,6 +1478,7 @@ Glimepirid;Glimepirid;1 mg
 Glimepirid;Glimepirid;2 mg
 Glimepirid;Glimepirid;3 mg
 Glimepirid;Glimepirid;4 mg
+Glubrava;Metformin + Pioglitazon;15 mg/850 mg
 Glucophage;Metformin;500 mg
 Glucophage;Metformin;850 mg
 Glucophage;Metformin;1000 mg
@@ -1172,11 +1490,14 @@ Glyxambi;Empagliflozin + Linagliptin;10 mg/5 mg
 Glyxambi;Empagliflozin + Linagliptin;25 mg/5 mg
 GoResp Digihaler;Budesonid + Formoterol;160 µg/4,5 µg
 GoResp Digihaler;Budesonid + Formoterol;320 µg/9 µg
+Granisetron;Granisetron;2 mg
 Granpidam;Sildenafil;20 mg
 Grepid;Clopidogrel;75 mg
 Gribero;Dabigatran;75 mg
 Gribero;Dabigatran;110 mg
 Gribero;Dabigatran;150 mg
+Gutron;Midodrin;5 mg
+Gutron Tropfen;Midodrin;10 mg/ml
 Haldol;Haloperidol;1 mg
 Haldol;Haloperidol;10 mg
 Haldol Saft;Haloperidol;2 mg/ml
@@ -1192,7 +1513,13 @@ Hilogen;Losartan;12,5 mg
 Hilogen;Losartan;25 mg
 Hilogen;Losartan;50 mg
 Hilogen;Losartan;100 mg
+Hirobriz Breezhaler Inhalation;Indacaterol;150 µg
+Hirobriz Breezhaler Inhalation;Indacaterol;300 µg
+Hoggar Night;Doxylamin;25 mg
 Hopledo retard;Carbidopa + Levodopa;140 mg/35 mg
+Hopledo retard;Carbidopa + Levodopa;210 mg/52,5 mg
+Hopledo retard;Carbidopa + Levodopa;280 mg/70 mg
+Hopledo retard;Carbidopa + Levodopa;350 mg/87,5 mg
 Humalog;Insulin lispro;
 Humalog Mix25;Insulin lispro (Mischinsulin);
 Humalog Mix50;Insulin lispro (Mischinsulin);
@@ -1222,8 +1549,11 @@ Hydromorphon retard;Hydromorphon;24 mg
 Hydrosan;Chlortalidon;
 Hydroxyzin;Hydroxyzin;10 mg
 Hydroxyzin;Hydroxyzin;25 mg
+Iasibon;Ibandronsäure;50 mg
 ib-u-ron Zäpfchen;Ibuprofen;75 mg
 ib-u-ron Zäpfchen;Ibuprofen;150 mg
+Ibandronsäure;Ibandronsäure;50 mg
+Ibandronsäure;Ibandronsäure;150 mg
 Ibdulso;Ibuprofen;400 mg
 IbuAkut Saft;Ibuprofen;400 mg
 Ibumetin Express;Ibuprofen;400 mg
@@ -1234,6 +1564,8 @@ Ibuprofen;Ibuprofen;400 mg
 Ibuprofen;Ibuprofen;600 mg
 Ibuprofen;Ibuprofen;800 mg
 Ibuprofen Saft;Ibuprofen;4 %
+Ibuprofen/Koffein;Coffein + Ibuprofen;400 mg/100 mg
+Ibuprofen/Paracetamol;Ibuprofen + Paracetamol;200 mg/500 mg
 Icandra;Metformin + Vildagliptin;50 mg/1000 mg
 Icandra;Metformin + Vildagliptin;50 mg/850 mg
 Idilico;Sildenafil;25 mg
@@ -1245,22 +1577,48 @@ Ifirmacombi;Irbesartan + Hydrochlorothiazid (HCT);300 mg/25 mg
 Ifirmasta;Irbesartan;75 mg
 Ifirmasta;Irbesartan;150 mg
 Ifirmasta;Irbesartan;300 mg
+Ilenozyd;Linezolid;600 mg
 Ilinpru;Linagliptin;5 mg
+Ilinpru Combi;Linagliptin + Metformin;2,5 mg/1000 mg
+Ilinpru Combi;Linagliptin + Metformin;2,5 mg/500 mg
+Ilinpru Combi;Linagliptin + Metformin;2,5 mg/850 mg
+Iloprost Inhalation;Iloprost;10 µg/ml
+Iloprost Inhalation;Iloprost;20 µg/ml
 Imigran Zäpfchen;Sumatriptan;
 Inbrija Inhalation;Levodopa;33 mg
+Incresync;Alogliptin + Pioglitazon;12,5 mg/30 mg
+Incresync;Alogliptin + Pioglitazon;25 mg/30 mg
+Incresync;Alogliptin + Pioglitazon;25 mg/45 mg
 Incruse Ellipta;Umeclidinium;55 µg
 Indamax retard;Indapamid;1,5 mg
 Indapamid retard;Indapamid;1,5 mg
 Inderal;Propranolol;10 mg
 Inderal;Propranolol;40 mg
+Indocid;Indometacin;25 mg
+Indocid retard;Indometacin;75 mg
 Inegy;Ezetimib + Simvastatin;10 mg/10 mg
 Inegy;Ezetimib + Simvastatin;10 mg/20 mg
 Inegy;Ezetimib + Simvastatin;10 mg/40 mg
 Inegy;Ezetimib + Simvastatin;10 mg/80 mg
 InfectoDexaKrupp Saft;Dexamethason;2 mg/5 ml
+Inhibace;Cilazapril;0,5 mg
+Inhibace;Cilazapril;2,5 mg
+Inhibace;Cilazapril;5 mg
 Inhibace plus;Cilazapril + Hydrochlorothiazid (HCT);5 mg/12,5 mg
 Inhixa;Enoxaparin;20 mg
 Inhixa;Enoxaparin;120 mg
+Inhixa;Enoxaparin;4.000 IE
+Inhixa;Enoxaparin;6.000 IE
+Inhixa;Enoxaparin;8.000 IE
+Inhixa;Enoxaparin;10.000 IE
+Inhixa;Enoxaparin;15.000 IE
+Inkontan;Trospium;15 mg
+Inkontan;Trospium;30 mg
+Inovelon;Rufinamid;100 mg
+Inovelon;Rufinamid;200 mg
+Inovelon;Rufinamid;400 mg
+Inovelon Saft;Rufinamid;40 mg/ml
+Insidon;Opipramol;
 Inspra;Eplerenon;25 mg
 Inspra;Eplerenon;50 mg
 Instanyl Nasenspray;Fentanyl;50 µg
@@ -1269,8 +1627,27 @@ Instanyl Nasenspray;Fentanyl;100 µg
 Instanyl Nasenspray;Fentanyl;200 µg
 Instanyl Nasenspray;Fentanyl;200 µg/Hub
 Insulatard;Humaninsulin (NPH-Insulin);
+Insulin aspart;Insulin aspart;
+Insulin lispro;Insulin lispro;
 Insuman Basal;Humaninsulin (NPH-Insulin);
+Insuman Comb 15;Humaninsulin (Mischinsulin);
+Insuman Comb 25;Humaninsulin (Mischinsulin);
+Insuman Comb 30;Humaninsulin (Mischinsulin);
+Insuman Comb 50;Humaninsulin (Mischinsulin);
+Insuman Infusat;Humaninsulin (Normalinsulin);
+Insuman Rapid;Humaninsulin (Normalinsulin);
+Intuniv retard;Guanfacin;1 mg
+Intuniv retard;Guanfacin;2 mg
+Intuniv retard;Guanfacin;3 mg
+Intuniv retard;Guanfacin;4 mg
+Invega retard;Paliperidon;3 mg
+Invega retard;Paliperidon;6 mg
+Invega retard;Paliperidon;9 mg
+Invega retard;Paliperidon;12 mg
+Invokana;Canagliflozin;100 mg
+Invokana;Canagliflozin;300 mg
 Ionsys Pflaster;Fentanyl;40 µg/Hub
+Ipigrix;Ipidacrin;20 mg
 Ipraalox;Pantoprazol;20 mg
 Ipratropium/Salbutamol Inhalation;Ipratropium + Salbutamol;0,5 mg/2,5 mg
 Ipraxa Inhalation;Ipratropium;250 µg/ml
@@ -1290,6 +1667,7 @@ Irbesartan/HCT;Irbesartan + Hydrochlorothiazid (HCT);300 mg/25 mg
 Irbetyrol;Irbesartan;75 mg
 Irbetyrol;Irbesartan;150 mg
 Irbetyrol;Irbesartan;300 mg
+Irenat Tropfen;Natriumperchlorat;
 Iscover;Clopidogrel;75 mg
 Iscover;Clopidogrel;300 mg
 ISMN Genericon;Isosorbidmononitrat;20 mg
@@ -1298,11 +1676,14 @@ ISMN Hexal;Isosorbidmononitrat;40 mg
 Isoptin;Verapamil;40 mg
 Isoptin retard;Verapamil;120 mg
 Isoptin RR retard;Verapamil;240 mg
+Itomed;Itoprid;50 mg
 Ivabradin;Ivabradin;5 mg
 Ivabradin;Ivabradin;7,5 mg
 Ivacorlan;Ivabradin;5 mg
 Ivacorlan;Ivabradin;7,5 mg
 Ivadal;Zolpidem;
+Ivor;Bemiparin;2500 IE
+Ivor;Bemiparin;3500 IE
 Izamby;Denosumab;60 mg
 Jalra;Vildagliptin;50 mg
 Jansitin;Sitagliptin;25 mg
@@ -1319,8 +1700,17 @@ Jardiance;Empagliflozin;10 mg
 Jardiance;Empagliflozin;25 mg
 Jentadueto;Linagliptin + Metformin;2,5 mg/1.000 mg
 Jentadueto;Linagliptin + Metformin;2,5 mg/850 mg
+Jeraygo;Aprocitentan;12,5 mg
+Jeraygo;Aprocitentan;25 mg
 Jext;Epinephrin (Adrenalin);0,15 mg
 Jext;Epinephrin (Adrenalin);0,3 mg
+Jilordi;Vortioxetin;5 mg
+Jilordi;Vortioxetin;10 mg
+Jilordi;Vortioxetin;15 mg
+Jilordi;Vortioxetin;20 mg
+Jinarc;Tolvaptan;15 mg
+Jinarc;Tolvaptan;30 mg
+Jodid Merck;Kaliumiodid;100 µg
 Jodthyrox;Kaliumiodid + Levothyroxin;
 Jubbonti;Denosumab;60 mg
 Jubereq;Denosumab;120 mg
@@ -1340,22 +1730,44 @@ Karvezide;Irbesartan + Hydrochlorothiazid (HCT);150 mg/12,5 mg
 Karvezide;Irbesartan + Hydrochlorothiazid (HCT);300 mg/12,5 mg
 Karvezide;Irbesartan + Hydrochlorothiazid (HCT);300 mg/25 mg
 Kayshild;Semaglutid;0,25 mg
+Kayshild;Semaglutid;0,5 mg
+Kayshild;Semaglutid;1 mg
+Kayshild;Semaglutid;1,7 mg
+Kayshild;Semaglutid;2,4 mg
 KCl retard Slow-K;Kaliumchlorid;600 mg
 Kefdensis;Denosumab;60 mg
 Keflex;Cefalexin;1000 mg
+Kentera Pflaster;Oxybutynin;3,9 mg/24 h
 Keppra;Levetiracetam;250 mg
 Keppra;Levetiracetam;500 mg
 Keppra;Levetiracetam;750 mg
 Keppra;Levetiracetam;1000 mg
 Keppra Saft;Levetiracetam;100 mg/ml
+Kerendia;Finerenon;10 mg
+Kerendia;Finerenon;20 mg
+Kerendia;Finerenon;40 mg
+Ketesse;Dexketoprofen;25 mg
+Kigabeq;Vigabatrin;100 mg
+Kigabeq;Vigabatrin;500 mg
+Kinparlev Pflaster;Rotigotin;1 mg/24 h
+Kinparlev Pflaster;Rotigotin;2 mg/24 h
+Kinparlev Pflaster;Rotigotin;3 mg/24 h
+Kinparlev Pflaster;Rotigotin;4 mg/24 h
+Kinparlev Pflaster;Rotigotin;6 mg/24 h
+Kinparlev Pflaster;Rotigotin;8 mg/24 h
+Kirsty;Insulin aspart;
 Klacid;Clarithromycin;250 mg
 Klacid Saft;Clarithromycin;125 mg/5 ml
 Klacid Saft;Clarithromycin;250 mg/5 ml
 Klacid Uno;Clarithromycin;
+Kolneb Inhalation;Colistin;2 Mio. IE
 Komboglyze;Metformin + Saxagliptin;2,5 mg/1000 mg
 Komboglyze;Metformin + Saxagliptin;2,5 mg/850 mg
 Konafen;Mefenaminsäure;250 mg
 Kratalgin;Ibuprofen;200 mg
+Kyinsu;Insulin icodec + Semaglutid;
+Kytril;Granisetron;2 mg
+L-Polamidon;Levomethadon;
 L-Thyroxin Henning;Levothyroxin;25 µg
 L-Thyroxin Henning;Levothyroxin;50 µg
 L-Thyroxin Henning;Levothyroxin;75 µg
@@ -1421,15 +1833,24 @@ Lantus;Insulin glargin;
 Lasilacton;Furosemid + Spironolacton;20 mg/50 mg
 Lasix;Furosemid;40 mg
 Lasix;Furosemid;500 mg
+Lasix retard;Furosemid;60 mg
+Latuda;Lurasidon;18,5 mg
+Latuda;Lurasidon;37 mg
+Latuda;Lurasidon;74 mg
 Laventair Ellipta;Umeclidinium + Vilanterol;55 µg/22 µg
 Laventair Inhalation;Umeclidinium + Vilanterol;55 µg/22 µg
+Lecisyn;Levocetirizin;5 mg
+Lecivriens;Levocetirizin;5 mg
+Lefisyo Saft;Levomethadon;5 mg/ml
 Leftiram;Levetiracetam;250 mg
 Leftiram;Levetiracetam;500 mg
 Leftiram;Levetiracetam;1000 mg
+Lendorm;Brotizolam;0,25 mg
 Leponex;Clozapin;25 mg
 Leponex;Clozapin;100 mg
 Lercanidipin;Lercanidipin;10 mg
 Lercanidipin;Lercanidipin;20 mg
+Lescol MR;Fluvastatin;80 mg
 Levebon;Levetiracetam;250 mg
 Levebon;Levetiracetam;500 mg
 Levebon;Levetiracetam;750 mg
@@ -1449,7 +1870,14 @@ Levetiracetam Saft;Levetiracetam;100 mg/ml
 Levitra;Vardenafil;5 mg
 Levitra;Vardenafil;10 mg
 Levitra;Vardenafil;20 mg
+Levo-Methasan;Levomethadon;2,5 mg
+Levo-Methasan;Levomethadon;5 mg
+Levo-Methasan;Levomethadon;10 mg
+Levo-Methasan;Levomethadon;20 mg
+Levo-Methasan;Levomethadon;30 mg
+Levo-Methasan Saft;Levomethadon;1 mg/ml
 LevoCar retard;Carbidopa + Levodopa;200 mg/50 mg
+Levocetirizin;Levocetirizin;5 mg
 Levodopa/Carbidopa/Entacapon;Levodopa + Carbidopa + Entacapon;50 mg/12,5 mg/200 mg
 Levodopa/Carbidopa/Entacapon;Levodopa + Carbidopa + Entacapon;75 mg/18,75 mg/200 mg
 Levodopa/Carbidopa/Entacapon;Levodopa + Carbidopa + Entacapon;100 mg/25 mg/200 mg
@@ -1481,8 +1909,18 @@ Liamell;Linagliptin;5 mg
 Lifsar PulmoJet Inhalation;Fluticason + Salmeterol;50 µg/500 µg
 Linacon;Linagliptin;5 mg
 Linagliptin;Linagliptin;5 mg
+Linagliptin/Metformin;Linagliptin + Metformin;2,5 mg/1000 mg
+Linagliptin/Metformin;Linagliptin + Metformin;2,5 mg/500 mg
+Linagliptin/Metformin;Linagliptin + Metformin;2,5 mg/850 mg
+Linezolid;Linezolid;600 mg
+Lioresal;Baclofen;10 mg
+Lioresal;Baclofen;25 mg
 Lipanthyl supra;Fenofibrat;160 mg
 Lipcor;Fenofibrat;200 mg
+Liprolog;Insulin lispro;
+Liprolog Basal;Insulin lispro (NPL);
+Liprolog Mix25;Insulin lispro (Mischinsulin);
+Liprolog Mix50;Insulin lispro (Mischinsulin);
 Lipsin;Fenofibrat;100 mg
 Lipsin retard;Fenofibrat;250 mg
 Lirabelin;Liraglutid;6 mg/ml
@@ -1498,10 +1936,13 @@ Lisinopril;Lisinopril;10 mg
 Lisinopril;Lisinopril;20 mg
 Lisinopril;Lisinopril;30 mg
 Lisinopril;Lisinopril;40 mg
+Lisinopril/HCT;Hydrochlorothiazid (HCT) + Lisinopril;
 Lisinopril/HCT;Lisinopril + Hydrochlorothiazid (HCT);10 mg/12,5 mg
 Lisinopril/HCT;Lisinopril + Hydrochlorothiazid (HCT);20 mg/12,5 mg
 Lisinopril/HCT;Lisinopril + Hydrochlorothiazid (HCT);20 mg/25 mg
 Lisinopril Saft;Lisinopril;1 mg/ml
+Lisinopril/HCT mite;Hydrochlorothiazid (HCT) + Lisinopril;
+Lisinopril/HCT semi;Hydrochlorothiazid (HCT) + Lisinopril;
 Lisinostad;Lisinopril;5 mg
 Lisinostad;Lisinopril;10 mg
 Lisinostad;Lisinopril;20 mg
@@ -1509,6 +1950,14 @@ Lixiana;Edoxaban;15 mg
 Lixiana;Edoxaban;30 mg
 Lixiana;Edoxaban;60 mg
 Lodesdineta;Desloratadin;5 mg
+Lodronat;Clodronsäure;520 mg
+Lojuxta;Lomitapid;5 mg
+Lojuxta;Lomitapid;10 mg
+Lojuxta;Lomitapid;20 mg
+Lojuxta;Lomitapid;30 mg
+Lojuxta;Lomitapid;40 mg
+Lojuxta;Lomitapid;60 mg
+Loniten;Minoxidil;5 mg
 Lorano;Loratadin;10 mg
 Loratadin;Loratadin;10 mg
 Lorinespes Saft;Desloratadin;0,5 mg/ml
@@ -1533,8 +1982,14 @@ Lovenox;Enoxaparin;100 mg
 Lovenox;Enoxaparin;120 mg
 Lukamyl;Montelukast;10 mg
 Luntin;Liraglutid;6 mg/ml
+Lurasidon;Lurasidon;18,5 mg
+Lurasidon;Lurasidon;37 mg
+Lurasidon;Lurasidon;74 mg
 Luvmiqild;Sildenafil;25 mg
 Luvmiqild;Sildenafil;50 mg
+Lynagex retard;Pregabalin;82,5 mg
+Lynagex retard;Pregabalin;165 mg
+Lynagex retard;Pregabalin;330 mg
 Lyrica;Pregabalin;25 mg
 Lyrica;Pregabalin;50 mg
 Lyrica;Pregabalin;75 mg
@@ -1545,6 +2000,9 @@ Lyrica;Pregabalin;225 mg
 Lyrica;Pregabalin;300 mg
 Lyrica Saft;Pregabalin;20 mg/ml
 Lyumjev;Insulin lispro;
+Macepulan;Macitentan;10 mg
+Macicon;Macitentan;10 mg
+Macitentan;Macitentan;10 mg
 Madopar;Benserazid + Levodopa;50 mg/12,5 mg
 Madopar;Benserazid + Levodopa;100 mg/25 mg
 Madopar;Benserazid + Levodopa;200 mg/50 mg
@@ -1563,6 +2021,7 @@ Matever;Levetiracetam;250 mg
 Matever;Levetiracetam;500 mg
 Matever;Levetiracetam;750 mg
 Matever 100;Levetiracetam;
+Maxalt Rapitab;Rizatriptan;10 mg
 Medikinet;Methylphenidat;5 mg
 Medikinet;Methylphenidat;10 mg
 Medikinet;Methylphenidat;20 mg
@@ -1574,7 +2033,16 @@ Medikinet retard;Methylphenidat;40 mg
 Medikinet retard;Methylphenidat;50 mg
 Medikinet retard;Methylphenidat;60 mg
 Mefenabene;Mefenaminsäure;250 mg
+Melatonin retard;Melatonin;2 mg
 Melkart;Vildagliptin;50 mg
+Mellozzan;Melatonin;0,5 mg
+Mellozzan;Melatonin;1 mg
+Mellozzan;Melatonin;2 mg
+Mellozzan;Melatonin;3 mg
+Mellozzan;Melatonin;4 mg
+Mellozzan;Melatonin;5 mg
+Mellozzan Saft;Melatonin;1 mg/ml
+Melozostrin retard;Melatonin;2 mg
 Memantin;Memantin;5 mg
 Memantin;Memantin;10 mg
 Memantin;Memantin;20 mg
@@ -1606,6 +2074,7 @@ Methasan;Methadon;20 mg
 Methasan;Methadon;40 mg
 Methasan;Methadon;60 mg
 Methasan Saft;Methadon;2 mg/ml
+Methocarbamol;Methocarbamol;750 mg
 Methofill;Methotrexat (MTX);10 mg
 Methofill;Methotrexat (MTX);15 mg
 Methofill;Methotrexat (MTX);20 mg
@@ -1646,12 +2115,14 @@ Metotab;Methotrexat (MTX);2,5 mg
 Metotab;Methotrexat (MTX);7,5 mg
 Metotab;Methotrexat (MTX);10 mg
 Mexalen;Paracetamol;500 mg
+Mexalen Duo;Ibuprofen + Paracetamol;200 mg/500 mg
 Mexalen rapid;Paracetamol;500 mg
 Mexaratio Saft;Paracetamol;200 mg/5 ml
 Mexaratio Zäpfchen;Paracetamol;125 mg
 Mexaratio Zäpfchen;Paracetamol;250 mg
 Mexaratio Zäpfchen;Paracetamol;500 mg
 Mexaratio Zäpfchen;Paracetamol;1000 mg
+Mianserin;Mianserin;30 mg
 Micardis;Telmisartan;20 mg
 Micardis;Telmisartan;40 mg
 Micardis;Telmisartan;80 mg
@@ -1661,8 +2132,14 @@ MicardisPlus;Telmisartan + Hydrochlorothiazid (HCT);80 mg/25 mg
 Micro retard;Kaliumchlorid;
 Micropan;Pantoprazol;20 mg
 Micropan;Pantoprazol;40 mg
+Mictonorm retard;Propiverin;45 mg
 Miflonide Inhalation;Budesonid;200 µg
 Miflonide Inhalation;Budesonid;400 µg
+Milnacipran;Milnacipran;25 mg
+Milnacipran;Milnacipran;50 mg
+Minostad;Minocyclin;50 mg
+Mirabegron retard;Mirabegron;25 mg
+Mirabegron retard;Mirabegron;50 mg
 Miralust;Montelukast;4 mg
 Miralust;Montelukast;5 mg
 Miralust;Montelukast;10 mg
@@ -1694,6 +2171,10 @@ Mirtazapin;Mirtazapin;30 mg
 Mirtazapin;Mirtazapin;45 mg
 Mirtel;Mirtazapin;30 mg
 Mirtel;Mirtazapin;45 mg
+Mixtard 30;Humaninsulin (Mischinsulin);
+Mixtard 40;Humaninsulin (Mischinsulin);
+Modasomil;Modafinil;100 mg
+Mogadon;Nitrazepam;5 mg
 Molsidolat;Molsidomin;2 mg
 Molsidolat;Molsidomin;4 mg
 Momentum;Paracetamol;500 mg
@@ -1708,15 +2189,19 @@ Morphin retard;Morphin;30 mg
 Morphin retard;Morphin;60 mg
 Morphin retard;Morphin;100 mg
 Morphin retard;Morphin;200 mg
+Motilium;Domperidon;10 mg
 Mounjaro;Tirzepatid;2,5 mg
 Mounjaro;Tirzepatid;5 mg
 Mounjaro;Tirzepatid;7,5 mg
 Mounjaro;Tirzepatid;10 mg
 Mounjaro;Tirzepatid;12,5 mg
 Mounjaro;Tirzepatid;15 mg
+Movalis;Meloxicam;7,5 mg
+Movalis;Meloxicam;15 mg
 Movone;Dexibuprofen;200 mg
 Movone;Dexibuprofen;300 mg
 Movone;Dexibuprofen;400 mg
+Moxifloxacin;Moxifloxacin;400 mg
 Moxonibene;Moxonidin;0,2 mg
 Moxonibene;Moxonidin;0,4 mg
 Moxonidin;Moxonidin;0,2 mg
@@ -1730,6 +2215,7 @@ MTX-ratiopharm;Methotrexat (MTX);10 mg
 MTX-ratiopharm;Methotrexat (MTX);15 mg
 MTX-ratiopharm;Methotrexat (MTX);20 mg
 MTX-ratiopharm;Methotrexat (MTX);25 mg
+Multaq;Dronedaron;400 mg
 Mundidol retard;Morphin;10 mg
 Mundidol retard;Morphin;30 mg
 Mundidol retard;Morphin;60 mg
@@ -1747,8 +2233,11 @@ Mydrophostad retard;Hydromorphon;8 mg
 Mydrophostad retard;Hydromorphon;16 mg
 Mydrophostad retard;Hydromorphon;24 mg
 Mysildecard;Sildenafil;20 mg
+Mysoline;Primidon;250 mg
 Nalgesin Akut;Naproxen;200 mg
 Nalgesin Akut;Naproxen;220 mg
+Naltrexon;Naltrexon;50 mg
+Namuscla;Mexiletin;167 mg
 Naprobene;Naproxen;500 mg
 Naproliquid Saft;Naproxen;50 mg/ml
 Naproxen;Naproxen;500 mg
@@ -1757,6 +2246,9 @@ Naproxen/Esomeprazol retard;Naproxen + Esomeprazol;500 mg/20 mg
 Naproxen Saft;Naproxen;50 mg/ml
 Naproxen Saft;Naproxen;250 mg/5 ml
 Naproxen Zäpfchen;Naproxen;500 mg
+Nasitop;Bilastin;10 mg
+Nasitop Saft;Bilastin;2,5 mg/ml
+Navoban;Tropisetron;5 mg
 Nebilan;Nebivolol;5 mg
 Nebiphar;Nebivolol;5 mg
 Nebivolol;Nebivolol;5 mg
@@ -1764,6 +2256,7 @@ Nemdatine;Memantin;5 mg
 Nemdatine;Memantin;10 mg
 Nemdatine;Memantin;15 mg
 Nemdatine;Memantin;20 mg
+Neo-Emedyl;Coffein + Dimenhydrinat;
 Neoclarityn;Desloratadin;2,5 mg
 Neoclarityn;Desloratadin;5 mg
 Neoclarityn Saft;Desloratadin;0,5 mg/ml
@@ -1773,6 +2266,12 @@ Neparvis;Sacubitril + Valsartan;24 mg/26 mg
 Neparvis;Sacubitril + Valsartan;49 mg/51 mg
 Neparvis;Sacubitril + Valsartan;97 mg/103 mg
 Neripar;Linagliptin;5 mg
+Neupro Pflaster;Rotigotin;1 mg/24 h
+Neupro Pflaster;Rotigotin;2 mg/24 h
+Neupro Pflaster;Rotigotin;3 mg/24 h
+Neupro Pflaster;Rotigotin;4 mg/24 h
+Neupro Pflaster;Rotigotin;6 mg/24 h
+Neupro Pflaster;Rotigotin;8 mg/24 h
 Neurolepsin;Lithium;
 Neurontin;Gabapentin;300 mg
 Neurontin;Gabapentin;400 mg
@@ -1786,8 +2285,16 @@ Nexium;Esomeprazol;20 mg
 Nexium;Esomeprazol;40 mg
 Nexium Control;Esomeprazol;20 mg
 Nexium Saft;Esomeprazol;10 mg
+Nicolan;Nicorandil;20 mg
+Nicorandil;Nicorandil;10 mg
+Nicorandil;Nicorandil;20 mg
 Nifedipin;Nifedipin;10 mg
 Nifedipin retard;Nifedipin;20 mg
+Nilemdo;Bempedoinsäure;180 mg
+Nimgista Pflaster;Rivastigmin;4,6 mg/24 h
+Nimgista Pflaster;Rivastigmin;9,5 mg/24 h
+Nimgista Pflaster;Rivastigmin;13,3 mg/24 h
+Nimotop;Nimodipin;30 mg
 Nimvastid;Rivastigmin;1,5 mg
 Nimvastid;Rivastigmin;3 mg
 Nimvastid;Rivastigmin;4,5 mg
@@ -1798,6 +2305,7 @@ Nitrolingual;Glyceroltrinitrat;0,4 mg
 Nitrolingual;Glyceroltrinitrat;0,8 mg
 Noax;Tramadol;50 mg
 Nobligan retard;Tramadol;50 mg
+Noctor;Diphenhydramin;50 mg
 Nolpaza Control;Pantoprazol;20 mg
 Nomexor;Nebivolol;5 mg
 Nomexor plus HCT;Nebivolol + Hydrochlorothiazid (HCT);5 mg/12,5 mg
@@ -1810,6 +2318,7 @@ Nordimet;Methotrexat (MTX);17,5 mg
 Nordimet;Methotrexat (MTX);20 mg
 Nordimet;Methotrexat (MTX);22,5 mg
 Nordimet;Methotrexat (MTX);25 mg
+Norgesic;Orphenadrin + Paracetamol;35 mg/450 mg
 Norspan Pflaster;Buprenorphin;10 µg/h
 Norspan Pflaster;Buprenorphin;20 µg/h
 Norvasc;Amlodipin;5 mg
@@ -1826,7 +2335,10 @@ NovoMix 70;Insulin aspart (Mischinsulin);
 NovoMix 70 Penfill 100;Insulin aspart;
 NovoRapid;Insulin aspart;
 Novothyral;Levothyroxin + Liothyronin;
+Nozinan;Levomepromazin;25 mg
+Nozinan;Levomepromazin;100 mg
 Numient retard;Carbidopa + Levodopa;95 mg/23,75 mg
+Nuperal retard;Doxylamin + Pyridoxin (Vitamin B6);10 mg/10 mg
 Nureflex Junior Erdbeer Saft;Ibuprofen;40 mg/ml
 Nureflex Junior Orange;Ibuprofen;100 mg
 Nureflex Junior Orange Saft;Ibuprofen;40 mg/ml
@@ -1840,6 +2352,7 @@ Nurofen rapid;Ibuprofen;200 mg
 Nurofen rapid;Ibuprofen;400 mg
 Nustendi;Bempedoinsäure + Ezetimib;180 mg/10 mg
 Obexorin;Liraglutid;6 mg/ml
+Obgemsa;Vibegron;75 mg
 Obodence;Denosumab;60 mg
 Odelniqva;Dapagliflozin;5 mg
 Odelniqva;Dapagliflozin;10 mg
@@ -1872,12 +2385,14 @@ Olisir;Bilastin;20 mg
 Olmesartan;Olmesartan;10 mg
 Olmesartan;Olmesartan;20 mg
 Olmesartan;Olmesartan;40 mg
+Olmesartan/Amlodipin;Amlodipin + Olmesartan;20 mg/5 mg
 Olmesartan/Amlodipin;Olmesartan + Amlodipin;40 mg/10 mg
 Olmesartan/Amlodipin;Olmesartan + Amlodipin;40 mg/5 mg
 Olmesartan/HCT;Olmesartan + Hydrochlorothiazid (HCT);20 mg/12,5 mg
 Olmesartan/HCT;Olmesartan + Hydrochlorothiazid (HCT);20 mg/25 mg
 Olmesartan/HCT;Olmesartan + Hydrochlorothiazid (HCT);40 mg/12,5 mg
 Olmesartan/HCT;Olmesartan + Hydrochlorothiazid (HCT);40 mg/25 mg
+Omacor;Omega-3-Säuren;1000 mg
 Omec Hexal;Omeprazol;10 mg
 Omec Hexal;Omeprazol;20 mg
 Omec Hexal;Omeprazol;40 mg
@@ -1887,10 +2402,25 @@ Omeprazol;Omeprazol;40 mg
 Omoquis;Omeprazol;10 mg
 Omoquis;Omeprazol;20 mg
 Omoquis;Omeprazol;40 mg
+Onbrez Breezhaler Inhalation;Indacaterol;150 µg
+Onbrez Breezhaler Inhalation;Indacaterol;300 µg
 Ondansan;Ondansetron;4 mg
 Ondansan;Ondansetron;8 mg
 Ondansetron;Ondansetron;4 mg
 Ondansetron;Ondansetron;8 mg
+Ondibta;Insulin glargin;
+Onely;Alendronsäure;70 mg
+Ongentys;Opicapon;25 mg
+Ongentys;Opicapon;50 mg
+Onglyza;Saxagliptin;5 mg
+Onswik;Insulin efsitora alfa;
+Ontilyv;Opicapon;25 mg
+Ontilyv;Opicapon;50 mg
+Ontozry;Cenobamat;12,5 mg
+Ontozry;Cenobamat;50 mg
+Ontozry;Cenobamat;100 mg
+Ontozry;Cenobamat;150 mg
+Ontozry;Cenobamat;200 mg
 Ontronovo;Ondansetron;4 mg
 Ontronovo;Ondansetron;8 mg
 Oprymea;Pramipexol;0,088 mg
@@ -1905,10 +2435,14 @@ Oprymea retard;Pramipexol;1,57 mg
 Oprymea retard;Pramipexol;2,1 mg
 Oprymea retard;Pramipexol;2,62 mg
 Oprymea retard;Pramipexol;3,15 mg
+Opsumit;Macitentan;2,5 mg
+Opsumit;Macitentan;10 mg
 Oramorph Saft;Morphin;2 mg/ml
 Oramorph Tropfen;Morphin;20 mg/ml
 Oraycea retard;Doxycyclin;40 mg
 Osenvelt;Denosumab;120 mg
+Oslif Breezhaler Inhalation;Indacaterol;150 µg
+Oslif Breezhaler Inhalation;Indacaterol;300 µg
 Ospamox;Amoxicillin;250 mg
 Ospamox;Amoxicillin;500 mg
 Ospamox;Amoxicillin;750 mg
@@ -1918,13 +2452,22 @@ Ospamox Saft;Amoxicillin;250 mg/5 ml
 Ospamox Saft;Amoxicillin;375 mg/5 ml
 Ospamox Saft;Amoxicillin;500 mg/5 ml
 Ospamox Tropfen;Amoxicillin;100 mg/ml
+Ospen;Phenoxymethylpenicillin;250 mg
+Ospen;Phenoxymethylpenicillin;500 mg
+Ospen 1,0;Phenoxymethylpenicillin;
+Ospen 1,5;Phenoxymethylpenicillin;
+Ospen 400 Saft;Phenoxymethylpenicillin;
+Ospen 750 Saft;Phenoxymethylpenicillin;
 Ospexin;Cefalexin;250 mg
 Ospexin;Cefalexin;500 mg
 Ospexin;Cefalexin;1000 mg
 Ospexin Saft;Cefalexin;125 mg/5 ml
 Ospexin Saft;Cefalexin;250 mg/5 ml
 Ospexin Saft;Cefalexin;375 mg/5 ml
+Ospolot;Sultiam;50 mg
+Ospolot;Sultiam;200 mg
 Osqay;Denosumab;60 mg
+Osteoviva;Ibandronsäure;150 mg
 Osvyrti;Denosumab;60 mg
 Oxis Turbohaler;Formoterol;12 µg
 Oxycodon/Naloxon retard;Oxycodon + Naloxon;5 mg/2,5 mg
@@ -1955,6 +2498,11 @@ Ozempic;Semaglutid;0,25 mg
 Ozempic;Semaglutid;0,5 mg
 Ozempic;Semaglutid;1 mg
 Ozempic;Semaglutid;2 mg
+Pahrilan;Riociguat;0,5 mg
+Pahrilan;Riociguat;1 mg
+Pahrilan;Riociguat;1,5 mg
+Pahrilan;Riociguat;2 mg
+Pahrilan;Riociguat;2,5 mg
 Palexia;Tapentadol;50 mg
 Palexia;Tapentadol;75 mg
 Palexia;Tapentadol;100 mg
@@ -1964,6 +2512,9 @@ Palexia retard;Tapentadol;150 mg
 Palexia retard;Tapentadol;200 mg
 Palexia retard;Tapentadol;250 mg
 Palexia Saft;Tapentadol;20 mg/ml
+Paliperidon retard;Paliperidon;3 mg
+Paliperidon retard;Paliperidon;6 mg
+Paliperidon retard;Paliperidon;9 mg
 Panadol;Paracetamol;500 mg
 Panadol Optizorb;Paracetamol;500 mg
 Panchol;Pravastatin;10 mg
@@ -1984,7 +2535,10 @@ Paracetamol;Paracetamol;1000 mg
 Paradolor Cappuccino-Geschmack;Paracetamol;500 mg
 Parafizz;Paracetamol;500 mg
 Parafizz;Paracetamol;1000 mg
+ParaPanAkut;Butylscopolamin + Paracetamol;10 mg/500 mg
 Paraut;Paroxetin;20 mg
+Pariet;Rabeprazol;10 mg
+Pariet;Rabeprazol;20 mg
 ParkAkut;Mefenaminsäure;500 mg
 Parkemed;Mefenaminsäure;250 mg
 Parkemed;Mefenaminsäure;500 mg
@@ -2000,24 +2554,54 @@ Paroxetin;Paroxetin;30 mg
 Paroxetin;Paroxetin;40 mg
 Paspertin;Metoclopramid;
 Paspertin Tropfen;Metoclopramid;4 mg/ml
+Paxneury retard;Guanfacin;1 mg
+Paxneury retard;Guanfacin;2 mg
+Paxneury retard;Guanfacin;3 mg
+Paxneury retard;Guanfacin;4 mg
+Paxneury retard;Guanfacin;5 mg
+Paxneury retard;Guanfacin;6 mg
+Paxneury retard;Guanfacin;7 mg
 Pazolox;Pantoprazol;20 mg
 Pazolox;Pantoprazol;40 mg
 PecFent Nasenspray;Fentanyl;100 µg/Hub
 PecFent Nasenspray;Fentanyl;400 µg/Hub
 Penbene;Phenoxymethylpenicillin;1 Mio. IE
 Penbene;Phenoxymethylpenicillin;1,5 Mio. IE
+Penicillin V Aspen;Phenoxymethylpenicillin;250 mg
+Penicillin V Aspen;Phenoxymethylpenicillin;500 mg
 Penstad V;Phenoxymethylpenicillin;1,5 Mio. IE
+Perampanel;Perampanel;2 mg
+Perampanel;Perampanel;4 mg
+Perampanel;Perampanel;6 mg
+Perampanel;Perampanel;8 mg
+Perampanel;Perampanel;10 mg
+Perampanel;Perampanel;12 mg
 Perindocor;Perindopril;4 mg
 Perindocor;Perindopril;8 mg
 Periostat;Doxycyclin;20 mg
 Permente Pflaster;Rivastigmin;4,6 mg/24 h
 Permente Pflaster;Rivastigmin;9,5 mg/24 h
+Petinimid;Ethosuximid;250 mg
+Petinimid Saft;Ethosuximid;
 Phenoxymethylpenicillin;Phenoxymethylpenicillin;125 mg
 Phenoxymethylpenicillin;Phenoxymethylpenicillin;250 mg
 Phenoxymethylpenicillin;Phenoxymethylpenicillin;330 mg
 Phenprolys;Phenprocoumon;3 mg
+Philla;Dexamfetamin;5 mg
+Philla;Dexamfetamin;10 mg
+Philla;Dexamfetamin;20 mg
 Picsava;Apixaban;2,5 mg
 Picsava;Apixaban;5 mg
+Pinealin;Melatonin;0,5 mg
+Pinealin;Melatonin;1 mg
+Pinealin;Melatonin;2 mg
+Pinealin;Melatonin;3 mg
+Pinealin;Melatonin;4 mg
+Pinealin;Melatonin;5 mg
+Pioglitazon;Pioglitazon;15 mg
+Pioglitazon;Pioglitazon;30 mg
+Pioglitazon;Pioglitazon;45 mg
+PK-Merz;Amantadin;100 mg
 Plavix;Clopidogrel;75 mg
 Plavix;Clopidogrel;300 mg
 Plenadren retard;Hydrocortison;5 mg
@@ -2060,6 +2644,9 @@ Pramulex;Escitalopram;5 mg
 Pramulex;Escitalopram;10 mg
 Pramulex;Escitalopram;15 mg
 Pramulex;Escitalopram;20 mg
+Prandin;Repaglinid;0,5 mg
+Prandin;Repaglinid;1 mg
+Prandin;Repaglinid;2 mg
 Prasugrel;Prasugrel;5 mg
 Prasugrel;Prasugrel;10 mg
 Prasulan;Prasugrel;5 mg
@@ -2098,10 +2685,16 @@ PregaTab;Pregabalin;100 mg
 PregaTab;Pregabalin;150 mg
 PregaTab;Pregabalin;200 mg
 PregaTab;Pregabalin;300 mg
+Prektikken;Atorvastatin;10 mg
+Prektikken;Atorvastatin;20 mg
+Prektikken;Atorvastatin;40 mg
+Prektikken;Atorvastatin;80 mg
 Prestalia;Amlodipin + Perindopril;3,5 mg/2,5 mg
 Prestalia;Amlodipin + Perindopril;7 mg/5 mg
 Previfect;Pantoprazol;20 mg
 Prezepa;Finasterid;5 mg
+Priligy;Dapoxetin;30 mg
+Priligy;Dapoxetin;60 mg
 Pritor;Telmisartan;20 mg
 Pritor;Telmisartan;40 mg
 Pritor;Telmisartan;80 mg
@@ -2119,6 +2712,8 @@ Prometax Pflaster;Rivastigmin;9,5 mg/24 h
 Prometax Pflaster;Rivastigmin;13,3 mg/24 h
 Prometax Saft;Rivastigmin;2 mg/ml
 Proscar;Finasterid;5 mg
+Protaphane;Humaninsulin (NPH-Insulin);
+Prothiucil;Propylthiouracil;
 Proxen;Naproxen;500 mg
 Psychopax Tropfen;Diazepam;
 Pulcet;Pantoprazol;20 mg
@@ -2133,8 +2728,10 @@ Pulmolan;Sildenafil;20 mg
 Pultadev;Tadalafil;20 mg
 Purinol;Allopurinol;100 mg
 Purinol;Allopurinol;300 mg
+Pylera;Bismutsubcitrat + Metronidazol + Tetracyclin;140 mg/125 mg/125 mg
 Qaialdo Saft;Spironolacton;10 mg/ml
 Qtern;Dapagliflozin + Saxagliptin;5 mg/10 mg
+Quantalan zuckerfrei;Colestyramin;
 Quesery retard;Quetiapin;50 mg
 Quesery retard;Quetiapin;150 mg
 Quesery retard;Quetiapin;200 mg
@@ -2170,14 +2767,24 @@ Quetitor XR;Quetiapin;50 mg
 Quetitor XR;Quetiapin;200 mg
 Quetitor XR;Quetiapin;300 mg
 Quetitor XR;Quetiapin;400 mg
+Quexima Saft;Quetiapin;25 mg/ml
 Quilonorm retard;Lithium;450 mg
 Quinsair Inhalation;Levofloxacin;240 mg
+Quofenix;Delafloxacin;450 mg
+Rabeprazol;Rabeprazol;10 mg
+Rabeprazol;Rabeprazol;20 mg
 Ralanbi;Bisoprolol + Ramipril;2,5 mg/1,25 mg
 Ralanbi;Bisoprolol + Ramipril;2,5 mg/2,5 mg
 Ralanbi;Bisoprolol + Ramipril;5 mg/2,5 mg
 Ralanbi;Bisoprolol + Ramipril;5 mg/5 mg
 Ralanbi;Bisoprolol + Ramipril;10 mg/10 mg
 Ralanbi;Bisoprolol + Ramipril;10 mg/5 mg
+Rambofort;Bisoprolol + Ramipril;2,5 mg/1,25 mg
+Rambofort;Bisoprolol + Ramipril;2,5 mg/2,5 mg
+Rambofort;Bisoprolol + Ramipril;5 mg/2,5 mg
+Rambofort;Bisoprolol + Ramipril;5 mg/5 mg
+Rambofort;Bisoprolol + Ramipril;10 mg/10 mg
+Rambofort;Bisoprolol + Ramipril;10 mg/5 mg
 RamiBisol;Bisoprolol + Ramipril;2,5 mg/1,25 mg
 RamiBisol;Bisoprolol + Ramipril;2,5 mg/2,5 mg
 RamiBisol;Bisoprolol + Ramipril;5 mg/2,5 mg
@@ -2204,6 +2811,18 @@ Ramipril/Amlodipin/HCT;Ramipril + Amlodipin + Hydrochlorothiazid (HCT);10 mg/5 m
 Ramipril/HCT;Ramipril + Hydrochlorothiazid (HCT);2,5 mg/12,5 mg
 Ramipril/HCT;Ramipril + Hydrochlorothiazid (HCT);5 mg/12,5 mg
 Ramipril/HCT;Ramipril + Hydrochlorothiazid (HCT);5 mg/25 mg
+Ramlolan;Amlodipin + Ramipril;2,5 mg/5 mg
+Ramlolan;Amlodipin + Ramipril;5 mg/10 mg
+Ramlolan;Amlodipin + Ramipril;5 mg/5 mg
+Ramlolan;Amlodipin + Ramipril;10 mg/10 mg
+Ramlolan;Amlodipin + Ramipril;10 mg/5 mg
+Ramlolan-HCT;Amlodipin + Hydrochlorothiazid (HCT) + Ramipril;5 mg/5 mg/12,5 mg
+Ramlolan-HCT;Amlodipin + Hydrochlorothiazid (HCT) + Ramipril;5 mg/5 mg/25 mg
+Ramlolan-HCT;Amlodipin + Hydrochlorothiazid (HCT) + Ramipril;10 mg/10 mg/25 mg
+Ramlolan-HCT;Amlodipin + Hydrochlorothiazid (HCT) + Ramipril;10 mg/5 mg/25 mg
+Rande retard;Ranolazin;375 mg
+Rande retard;Ranolazin;500 mg
+Rande retard;Ranolazin;750 mg
 Ranexa retard;Ranolazin;375 mg
 Ranexa retard;Ranolazin;500 mg
 Ranexa retard;Ranolazin;750 mg
@@ -2219,19 +2838,33 @@ RatioAllerg;Cetirizin;
 ratioDolor akut;Ibuprofen;300 mg
 ratioDolor akut;Ibuprofen;400 mg
 ratioDolor Akut Ibuprofen;Ibuprofen;300 mg
+ratioDolor Duo Ibuprofen/Coffein;Coffein + Ibuprofen;400 mg/100 mg
 ratioDolor forte Ibuprofen;Ibuprofen;400 mg
+ratioDolor rapid Ibuprofen;Ibuprofen;400 mg
 Ravalsya;Rosuvastatin + Valsartan;10 mg/160 mg
 Ravalsya;Rosuvastatin + Valsartan;10 mg/80 mg
 Ravalsya;Rosuvastatin + Valsartan;20 mg/160 mg
 Ravalsya;Rosuvastatin + Valsartan;20 mg/80 mg
+Raxone;Idebenon;150 mg
+Rayvow;Lasmiditan;200 mg
+Reagila;Cariprazin;1,5 mg
+Reagila;Cariprazin;3 mg
+Reagila;Cariprazin;4,5 mg
+Reagila;Cariprazin;6 mg
+Rectodelt Zäpfchen;Prednison;100 mg
 Refluxin;Pantoprazol;20 mg
 Refluxopan;Pantoprazol;20 mg
 Relimal retard;Morphin;200 mg
+Relpax;Eletriptan;20 mg
+Relpax;Eletriptan;40 mg
 Relvar Ellipta;Fluticason + Vilanterol;92 µg/22 µg
 Relvar Ellipta;Fluticason + Vilanterol;184 µg/22 µg
 Remeron SolTab;Mirtazapin;15 mg
 Remeron SolTab;Mirtazapin;30 mg
 Remeron SolTab;Mirtazapin;45 mg
+Reminyl retard;Galantamin;8 mg
+Reminyl retard;Galantamin;16 mg
+Reminyl retard;Galantamin;24 mg
 Renistad;Enalapril;5 mg
 Renistad;Enalapril;10 mg
 Renistad;Enalapril;20 mg
@@ -2239,6 +2872,10 @@ Renitec;Enalapril;5 mg
 Renitec;Enalapril;10 mg
 Renitec;Enalapril;20 mg
 Renitec plus;Enalapril + Hydrochlorothiazid (HCT);20 mg/6 mg
+Repaglinid;Repaglinid;0,5 mg
+Repaglinid;Repaglinid;1 mg
+Repaglinid;Repaglinid;2 mg
+Repaglinid;Repaglinid;4 mg
 Requip;Ropinirol;0,25 mg
 Requip;Ropinirol;1 mg
 Requip;Ropinirol;2 mg
@@ -2252,8 +2889,15 @@ Revatio;Sildenafil;20 mg
 Revatio Saft;Sildenafil;10 mg/ml
 Revinty Ellipta;Fluticason + Vilanterol;92 µg/22 µg
 Revinty Ellipta;Fluticason + Vilanterol;184 µg/22 µg
-Riltrava Aerosphere Inhalation;Budesonid + Formoterol + Glycopyrronium;5 µg/14,4 µg/160 µg
+Rheutrop retard;Acemetacin;
+Rilmenidin;Rilmenidin;1 mg
 Riltrava Aerosphere Inhalation;Budesonid + Formoterol + Glycopyrronium;5 µg/7,2 µg/160 µg
+Riociguat;Riociguat;0,5 mg
+Riociguat;Riociguat;1 mg
+Riociguat;Riociguat;1,5 mg
+Riociguat;Riociguat;2 mg
+Riociguat;Riociguat;2,5 mg
+Risedronsäure;Risedronsäure;35 mg
 Risperdal;Risperidon;1 mg
 Risperdal;Risperidon;2 mg
 Risperdal;Risperidon;3 mg
@@ -2309,6 +2953,7 @@ Rivoder;Rivastigmin;4,5 mg
 Rivoder;Rivastigmin;6 mg
 Rivotril;Clonazepam;0,5 mg
 Rivotril;Clonazepam;2 mg
+Rohypnol;Flunitrazepam;1 mg
 Rolcya;Denosumab;60 mg
 Rolufta Ellipta;Umeclidinium;55 µg
 Ropinirol;Ropinirol;0,25 mg
@@ -2343,12 +2988,34 @@ Rosuvastatin/Ezetimib;Rosuvastatin + Ezetimib;20 mg/10 mg
 Roteas;Edoxaban;15 mg
 Roteas;Edoxaban;30 mg
 Roteas;Edoxaban;60 mg
+Rotigotin Pflaster;Rotigotin;1 mg/24 h
+Rotigotin Pflaster;Rotigotin;2 mg/24 h
+Rotigotin Pflaster;Rotigotin;3 mg/24 h
+Rotigotin Pflaster;Rotigotin;4 mg/24 h
+Rotigotin Pflaster;Rotigotin;6 mg/24 h
+Rotigotin Pflaster;Rotigotin;8 mg/24 h
+Roxithromycin;Roxithromycin;150 mg
+Roxithromycin;Roxithromycin;300 mg
 Runaplax;Rivaroxaban;10 mg
 Runaplax;Rivaroxaban;15 mg
 Runaplax;Rivaroxaban;20 mg
+Runaplax ASS;Acetylsalicylsäure (ASS) + Rivaroxaban;2,5 mg/50 mg
+Rupafin;Rupatadin;10 mg
+Rupafin Saft;Rupatadin;1 mg/ml
+Rxulti;Brexpiprazol;0,25 mg
+Rxulti;Brexpiprazol;0,5 mg
+Rxulti;Brexpiprazol;1 mg
+Rxulti;Brexpiprazol;2 mg
+Rxulti;Brexpiprazol;3 mg
+Rxulti;Brexpiprazol;4 mg
 Rybelsus;Semaglutid;1,5 mg
 Rybelsus;Semaglutid;3 mg
+Rybelsus;Semaglutid;4 mg
 Rybelsus;Semaglutid;7 mg
+Rybelsus;Semaglutid;9 mg
+Rybelsus;Semaglutid;14 mg
+Rybelsus;Semaglutid;25 mg
+Rybelsus;Semaglutid;50 mg
 Rytmonorma;Propafenon;150 mg
 Rytmonorma;Propafenon;300 mg
 Ryzodeg;Insulin aspart + Insulin degludec;
@@ -2358,6 +3025,7 @@ Sabervel;Irbesartan;300 mg
 Sabivalsax;Sacubitril + Valsartan;24 mg/26 mg
 Sabivalsax;Sacubitril + Valsartan;49 mg/51 mg
 Sabivalsax;Sacubitril + Valsartan;97 mg/103 mg
+Sabril;Vigabatrin;500 mg
 Sacubitril/Valsartan;Sacubitril + Valsartan;24 mg/26 mg
 Sacubitril/Valsartan;Sacubitril + Valsartan;49 mg/51 mg
 Sacubitril/Valsartan;Sacubitril + Valsartan;97 mg/103 mg
@@ -2367,9 +3035,16 @@ Salbutamol Inhalation;Salbutamol;5 mg
 Salbutamol Inhalation;Salbutamol;100 µg/Hub
 Salmecomp Inhalation;Fluticason + Salmeterol;50 µg/250 µg
 Salmecomp Inhalation;Fluticason + Salmeterol;50 µg/500 µg
+Salmeterol/Fluticason Inhalation;Fluticason + Salmeterol;50 µg/100 µg
 Salmeterol/Fluticason Inhalation;Salmeterol + Fluticason;50 µg/250 µg
 Salmeterol/Fluticason Inhalation;Salmeterol + Fluticason;50 µg/500 µg
+Samsca;Tolvaptan;7,5 mg
+Samsca;Tolvaptan;15 mg
+Samsca;Tolvaptan;30 mg
+Sancuso Pflaster;Granisetron;3,1 mg/24 h
 Sansik;Linagliptin;5 mg
+Saroten;Amitriptylin;10 mg
+Saroten;Amitriptylin;25 mg
 Sastravi;Carbidopa + Entacapon + Levodopa;50 mg/12,5 mg/200 mg
 Sastravi;Carbidopa + Entacapon + Levodopa;75 mg/18,75 mg/200 mg
 Sastravi;Carbidopa + Entacapon + Levodopa;100 mg/25 mg/200 mg
@@ -2380,6 +3055,7 @@ Sastravi;Carbidopa + Entacapon + Levodopa;200 mg/50 mg/200 mg
 Saxenda;Liraglutid;6 mg/ml
 Saxotin;Vildagliptin;50 mg
 Sedacoron;Amiodaron;200 mg
+Seebri Breezhaler Inhalation;Glycopyrronium;44 µg
 Seffalair Spiromax;Fluticason + Salmeterol;12,75 µg/100 µg
 Seffalair Spiromax;Fluticason + Salmeterol;12,75 µg/202 µg
 Segluromet;Ertugliflozin + Metformin;2,5 mg/1000 mg
@@ -2387,17 +3063,32 @@ Segluromet;Ertugliflozin + Metformin;2,5 mg/850 mg
 Segluromet;Ertugliflozin + Metformin;7,5 mg/1000 mg
 Segluromet;Ertugliflozin + Metformin;7,5 mg/850 mg
 Sekipril;Valsartan + Hydrochlorothiazid (HCT);160 mg/12,5 mg
+Selexid;Pivmecillinam;200 mg
+Selexipag;Selexipag;200 µg
+Selexipag;Selexipag;400 µg
+Selexipag;Selexipag;600 µg
+Selexipag;Selexipag;800 µg
+Selexipag;Selexipag;1000 µg
+Selexipag;Selexipag;1200 µg
+Selexipag;Selexipag;1400 µg
+Selexipag;Selexipag;1600 µg
+Selincro;Nalmefen;18 mg
 Seloken retard;Metoprolol;23,75 mg
 Seloken retard;Metoprolol;47,5 mg
 Seloken retard;Metoprolol;95 mg
 Semglee;Insulin glargin;
 Seracraft Saft;Ibuprofen;20 mg/ml
+Seracraft Saft;Ibuprofen;40 mg/ml
 Seracraft Saft;Ibuprofen;100 mg
 Seractil;Dexibuprofen;200 mg
 Seractil;Dexibuprofen;300 mg
 Seractil akut Saft;Dexibuprofen;300 mg
 Seractil akut Saft;Dexibuprofen;400 mg
 Seractil forte;Dexibuprofen;400 mg
+Serdolect;Sertindol;4 mg
+Serdolect;Sertindol;12 mg
+Serdolect;Sertindol;16 mg
+Serdolect;Sertindol;20 mg
 Seretide Diskus forte;Fluticason + Salmeterol;50 µg/500 µg
 Seretide Diskus standard;Fluticason + Salmeterol;50 µg/250 µg
 Seretide forte Inhalation;Fluticason + Salmeterol;25 µg/250 µg/Hub
@@ -2406,6 +3097,8 @@ Seretide standard Inhalation;Fluticason + Salmeterol;25 µg/125 µg/Hub
 Serevent Diskus;Salmeterol;
 Serevent Evohaler Dosieraerosol;Salmeterol;25 µg/Hub
 Serevent Rotadisks Inhalation;Salmeterol;
+Serkep Dosieraerosol;Fluticason + Salmeterol;25 µg/125 µg
+Serkep Dosieraerosol;Fluticason + Salmeterol;25 µg/250 µg
 Seropram;Citalopram;10 mg
 Seropram;Citalopram;20 mg
 Seroquel;Quetiapin;25 mg
@@ -2432,6 +3125,9 @@ Setinin;Quetiapin;200 mg
 Setinin;Quetiapin;300 mg
 Setofilm;Ondansetron;4 mg
 Setofilm;Ondansetron;8 mg
+Sewab;Apixaban;2,5 mg
+Sewab;Apixaban;5 mg
+Sialanar Saft;Glycopyrronium;320 µg/ml
 Sibefil;Sildenafil;25 mg
 Sibefil;Sildenafil;50 mg
 Sibefil;Sildenafil;100 mg
@@ -2457,6 +3153,10 @@ Sildenafil;Sildenafil;25 mg
 Sildenafil;Sildenafil;50 mg
 Sildenafil;Sildenafil;75 mg
 Sildenafil;Sildenafil;100 mg
+Silodosin;Silodosin;4 mg
+Silodosin;Silodosin;8 mg
+Silodyx;Silodosin;4 mg
+Silodyx;Silodosin;8 mg
 Simvastad;Simvastatin;20 mg
 Simvastad;Simvastatin;40 mg
 Simvastad;Simvastatin;80 mg
@@ -2480,13 +3180,21 @@ Singulair;Montelukast;5 mg
 Singulair;Montelukast;10 mg
 Singumyl;Montelukast;10 mg
 Sintrom;Acenocoumarol;4 mg
+Sirdalud;Tizanidin;2 mg
+Sirdalud;Tizanidin;4 mg
 Sitagliptin;Sitagliptin;25 mg
 Sitagliptin;Sitagliptin;50 mg
 Sitagliptin;Sitagliptin;100 mg
 Sitagliptin/Dapagliflozin;Sitagliptin + Dapagliflozin;100 mg/10 mg
 Sitagliptin/Metformin;Sitagliptin + Metformin;50 mg/1000 mg
 Sitagliptin/Metformin;Sitagliptin + Metformin;50 mg/850 mg
+Sivextro;Tedizolid;200 mg
+Slenyto retard;Melatonin;1 mg
+Slenyto retard;Melatonin;5 mg
 Sodexx Famotidin;Famotidin;20 mg
+Solian;Amisulprid;50 mg
+Solian;Amisulprid;200 mg
+Solian;Amisulprid;400 mg
 Solicomp retard;Solifenacin + Tamsulosin;6 mg/0,4 mg
 Solifenacin;Solifenacin;5 mg
 Solifenacin;Solifenacin;10 mg
@@ -2494,11 +3202,16 @@ Solifenacin/Tamsulosin retard;Solifenacin + Tamsulosin;6 mg/0,4 mg
 Somac Control;Pantoprazol;20 mg
 Somefar;Esomeprazol;20 mg
 Somefar;Esomeprazol;40 mg
+Somnal;Zopiclon;7,5 mg
+Sorcelif;Cefixim;400 mg
+Sorcelif Saft;Cefixim;100 mg/5 ml
 Sortis;Atorvastatin;5 mg
 Sortis;Atorvastatin;40 mg
 Sotahexal;Sotalol;80 mg
 Sotahexal;Sotalol;160 mg
 Sotastad;Sotalol;80 mg
+Spasmium;Caroverin;
+Spasmolyt;Trospium;
 Spedifen;Ibuprofen;400 mg
 Spedra;Avanafil;50 mg
 Spedra;Avanafil;100 mg
@@ -2511,9 +3224,11 @@ Spirobene;Spironolacton;100 mg
 Spirono Genericon;Spironolacton;50 mg
 Spirono Genericon comp.;Furosemid + Spironolacton;
 Spirono Genericon comp. forte;Furosemid + Spironolacton;
+Spironolacton;Spironolacton;
 Spironolacton;Spironolacton;25 mg
 Spironolacton;Spironolacton;50 mg
 Spironolacton;Spironolacton;100 mg
+Stablon;Tianeptin;
 Stalevo;Carbidopa + Entacapon + Levodopa;50 mg/12,5 mg/200 mg
 Stalevo;Carbidopa + Entacapon + Levodopa;75 mg/18,75 mg/200 mg
 Stalevo;Carbidopa + Entacapon + Levodopa;100 mg/25 mg/200 mg
@@ -2521,14 +3236,23 @@ Stalevo;Carbidopa + Entacapon + Levodopa;125 mg/31,25 mg/200 mg
 Stalevo;Carbidopa + Entacapon + Levodopa;150 mg/37,5 mg/200 mg
 Stalevo;Carbidopa + Entacapon + Levodopa;175 mg/43,75 mg/200 mg
 Stalevo;Carbidopa + Entacapon + Levodopa;200 mg/50 mg/200 mg
+Standacillin;Ampicillin;250 mg
+Standacillin;Ampicillin;500 mg
+Star Pen Saft;Phenoxymethylpenicillin;250 mg/5 ml
+Starlix;Nateglinid;60 mg
+Starlix;Nateglinid;120 mg
+Starlix;Nateglinid;180 mg
 Statinoprav;Pravastatin;10 mg
 Statinoprav;Pravastatin;20 mg
 Statinoprav;Pravastatin;40 mg
+Stayveer;Bosentan;62,5 mg
+Stayveer;Bosentan;125 mg
 Steglujan;Ertugliflozin + Sitagliptin;5 mg/100 mg
 Steglujan;Ertugliflozin + Sitagliptin;15 mg/100 mg
 Stichtulosin retard;Tamsulosin;0,4 mg
 Stiliden Tropfen;Paroxetin;10 mg/ml
 Stoboclo;Denosumab;60 mg
+Striverdi Respimat Inhalation;Olodaterol;2,5 µg
 Submena;Fentanyl;100 µg
 Submena;Fentanyl;200 µg
 Submena;Fentanyl;400 µg
@@ -2539,16 +3263,31 @@ Suboxone;Buprenorphin + Naloxon;8 mg/2 mg
 Suboxone;Buprenorphin + Naloxon;16 mg/4 mg
 Substitol retard;Morphin;120 mg
 Substitol retard;Morphin;200 mg
+Sucralan Saft;Sucralfat;1 g/5 ml
+Sucralfat;Sucralfat;1 g
+Sucralfat Saft;Sucralfat;1 g/5 ml
 Suliqua;Insulin glargin + Lixisenatid;
+Sulpirid;Sulpirid;50 mg
+Sulpirid;Sulpirid;100 mg
+Sulpirid;Sulpirid;200 mg
 Sultanol Diskus;Salbutamol;0,2 mg
 Sultanol Dosieraerosol;Salbutamol;
 Sultanol Inhalation;Salbutamol;
 Sultanol Saft;Salbutamol;
+Sultiam;Sultiam;50 mg
+Sultiam;Sultiam;200 mg
 Sumanet;Sumatriptan + Naproxen;85 mg/500 mg
 Sumatriptan;Sumatriptan;50 mg
 Sumatriptan;Sumatriptan;100 mg
+Sunosi;Solriamfetol;75 mg
+Sunosi;Solriamfetol;150 mg
 Supressin;Doxazosin;2 mg
 Supressin;Doxazosin;4 mg
+Svariya;Rivaroxaban;10 mg
+Svariya;Rivaroxaban;15 mg
+Svariya;Rivaroxaban;20 mg
+Sycrest;Asenapin;5 mg
+Sycrest;Asenapin;10 mg
 Symbicort forte Turbohaler;Budesonid + Formoterol;320 µg/9 µg/Hub
 Symbicort Inhalation;Budesonid + Formoterol;80 µg/2,25 µg
 Symbicort mite Turbohaler;Budesonid + Formoterol;80 µg/4,5 µg/Hub
@@ -2590,9 +3329,12 @@ Tadalafil;Tadalafil;2,5 mg
 Tadalafil;Tadalafil;5 mg
 Tadalafil;Tadalafil;10 mg
 Tadalafil;Tadalafil;20 mg
+Tadim Inhalation;Colistin;1 Mio. IE
 Talerform Inhalation;Beclometason + Formoterol;100 µg/6 µg/Hub
 Talerform Inhalation;Beclometason + Formoterol;200 µg/6 µg/Hub
 Talmanco;Tadalafil;20 mg
+Taloxa;Felbamat;600 mg
+Taloxa Saft;Felbamat;600 mg/5 ml
 Talrektan;Tadalafil;5 mg
 Talrektan;Tadalafil;10 mg
 Talrektan;Tadalafil;20 mg
@@ -2600,6 +3342,9 @@ Tamdosil retard;Tamsulosin;0,4 mg
 Tamsu Genericon retard;Tamsulosin;0,4 mg
 TamsuDuo;Dutasterid + Tamsulosin;0,5 mg/0,4 mg
 Tamsulosin retard;Tamsulosin;0,4 mg
+Tanatril;Imidapril;5 mg
+Tanatril;Imidapril;10 mg
+Tanatril;Imidapril;20 mg
 Tandemact;Glimepirid + Pioglitazon;30 mg/2 mg
 Tandemact;Glimepirid + Pioglitazon;30 mg/4 mg
 Tandemact;Glimepirid + Pioglitazon;45 mg/4 mg
@@ -2618,6 +3363,8 @@ Targin retard;Naloxon + Oxycodon;30 mg/15 mg
 Targin retard;Naloxon + Oxycodon;40 mg/20 mg
 Targin retard;Naloxon + Oxycodon;60 mg/30 mg
 Targin retard;Naloxon + Oxycodon;80 mg/40 mg
+Tasmar;Tolcapon;100 mg
+Tasmar;Tolcapon;200 mg
 Tegretol;Carbamazepin;200 mg
 Tegretol;Carbamazepin;400 mg
 Tegretol retard;Carbamazepin;200 mg
@@ -2646,6 +3393,7 @@ Temesta;Lorazepam;1 mg
 Temesta;Lorazepam;2,5 mg
 Temgesic;Buprenorphin;0,2 mg
 Temgesic;Buprenorphin;0,4 mg
+Temybric Ellipta Inhalation;Fluticason + Umeclidinium + Vilanterol;92 µg/55 µg/22 µg
 Tenoretic;Atenolol + Chlortalidon;
 Tenoretic mite;Atenolol + Chlortalidon;
 Tenormin;Atenolol;25 mg
@@ -2655,10 +3403,12 @@ Tesavel;Sitagliptin;25 mg
 Tesavel;Sitagliptin;50 mg
 Tesavel;Sitagliptin;100 mg
 Tevabone;Alendronsäure + Alfacalcidol;70 mg
+Teveten;Eprosartan;600 mg
 Teveten Plus;Eprosartan + Hydrochlorothiazid (HCT);600 mg/12,5 mg
 Theospirex retard;Theophyllin;150 mg
 Theospirex retard;Theophyllin;300 mg
 Thiamazol;Thiamazol;20 mg
+ThomaDuo;Coffein + Ibuprofen;400 mg/100 mg
 Thrombo ASS;Acetylsalicylsäure (ASS);50 mg
 Thrombo ASS;Acetylsalicylsäure (ASS);75 mg
 Thrombo ASS;Acetylsalicylsäure (ASS);100 mg
@@ -2667,9 +3417,15 @@ Thrombostad Protect;Acetylsalicylsäure (ASS);100 mg
 Thyrex;Levothyroxin;25 µg
 Thyrex;Levothyroxin;50 µg
 Thyrex;Levothyroxin;75 µg
+Thyrex;Levothyroxin;88 µg
 Thyrex;Levothyroxin;100 µg
+Thyrex;Levothyroxin;112 µg
 Thyrex;Levothyroxin;125 µg
+Thyrex;Levothyroxin;137 µg
+Thyrex;Levothyroxin;150 µg
 Thyrex;Levothyroxin;160 µg
+Thyrex;Levothyroxin;175 µg
+Thyrex;Levothyroxin;200 µg
 Ticagrelor;Ticagrelor;60 mg
 Ticagrelor;Ticagrelor;90 mg
 Tilamcar;Amlodipin + Candesartan;8 mg/10 mg
@@ -2677,12 +3433,32 @@ Tilamcar;Amlodipin + Candesartan;8 mg/5 mg
 Tilamcar;Amlodipin + Candesartan;16 mg/10 mg
 Tilamcar;Amlodipin + Candesartan;16 mg/5 mg
 Tiotropium Inhalation;Tiotropium;18 µg
+Tizagelan;Tizanidin;2 mg
+Tizagelan;Tizanidin;6 mg
+Tokkufirel;Atorvastatin;10 mg
+Tokkufirel;Atorvastatin;20 mg
+Tokkufirel;Atorvastatin;30 mg
+Tokkufirel;Atorvastatin;40 mg
+Tokkufirel;Atorvastatin;60 mg
+Tokkufirel;Atorvastatin;80 mg
+Tolterodin;Tolterodin;1 mg
+Tolterodin;Tolterodin;2 mg
 Tolucombi;Telmisartan + Hydrochlorothiazid (HCT);40 mg/12,5 mg
 Tolucombi;Telmisartan + Hydrochlorothiazid (HCT);80 mg/12,5 mg
 Tolucombi;Telmisartan + Hydrochlorothiazid (HCT);80 mg/25 mg
 Tolura;Telmisartan;20 mg
 Tolura;Telmisartan;40 mg
 Tolura;Telmisartan;80 mg
+Tolvaptan;Tolvaptan;7,5 mg
+Tolvaptan;Tolvaptan;15 mg
+Tolvaptan;Tolvaptan;30 mg
+Tolvon;Mianserin;30 mg
+Tonumenon;Atorvastatin;10 mg
+Tonumenon;Atorvastatin;20 mg
+Tonumenon;Atorvastatin;30 mg
+Tonumenon;Atorvastatin;40 mg
+Tonumenon;Atorvastatin;60 mg
+Tonumenon;Atorvastatin;80 mg
 Topamax;Topiramat;15 mg
 Topamax;Topiramat;25 mg
 Topamax;Topiramat;50 mg
@@ -2705,6 +3481,12 @@ Torasemid;Torasemid;20 mg
 Torvalipin;Atorvastatin;20 mg
 Torvalipin;Atorvastatin;40 mg
 Toujeo;Insulin glargin;
+Tovanor Breezhaler Inhalation;Glycopyrronium;44 µg
+Toviaz retard;Fesoterodin;4 mg
+Toviaz retard;Fesoterodin;8 mg
+Tracleer;Bosentan;32 mg
+Tracleer;Bosentan;62,5 mg
+Tracleer;Bosentan;125 mg
 Tradolan;Tramadol;50 mg
 Tradolan Tropfen;Tramadol;
 Trajenta;Linagliptin;5 mg
@@ -2725,7 +3507,7 @@ Tramal;Tramadol;50 mg
 Tramal retard;Tramadol;100 mg
 Tramal retard;Tramadol;150 mg
 Tramal retard;Tramadol;200 mg
-Tramal Tropfen;Tilidin + Tramadol;
+Tramal Tropfen;Tramadol;
 Tramal Zäpfchen;Tramadol;100 mg
 Tramastad Tropfen;Tramadol;100 mg/ml
 Transtec Pflaster;Buprenorphin;35 µg/h
@@ -2738,6 +3520,8 @@ Trelegy Ellipta;Fluticason + Umeclidinium + Vilanterol;92 µg/55 µg/22 µg
 Tresiba;Insulin degludec;
 Tresleen;Sertralin;50 mg
 Tresleen;Sertralin;100 mg
+Tricef;Cefixim;200 mg
+Tricef Saft;Cefixim;100 mg/5 ml
 Trigelan;Carbidopa + Entacapon + Levodopa;50 mg/12,5 mg/200 mg
 Trigelan;Carbidopa + Entacapon + Levodopa;75 mg/18,75 mg/200 mg
 Trigelan;Carbidopa + Entacapon + Levodopa;100 mg/25 mg/200 mg
@@ -2745,6 +3529,10 @@ Trigelan;Carbidopa + Entacapon + Levodopa;125 mg/31,25 mg/200 mg
 Trigelan;Carbidopa + Entacapon + Levodopa;150 mg/37,5 mg/200 mg
 Trigelan;Carbidopa + Entacapon + Levodopa;175 mg/43,75 mg/200 mg
 Trigelan;Carbidopa + Entacapon + Levodopa;200 mg/50 mg/200 mg
+Trileptal;Oxcarbazepin;150 mg
+Trileptal;Oxcarbazepin;300 mg
+Trileptal;Oxcarbazepin;600 mg
+Trileptal Saft;Oxcarbazepin;60 mg/ml
 Trimbow Inhalation;Beclometason + Formoterol + Glycopyrronium;87 µg/5 µg/9 µg
 Trimbow Inhalation;Beclometason + Formoterol + Glycopyrronium;88 µg/5 µg/9 µg
 Trimbow Inhalation;Beclometason + Formoterol + Glycopyrronium;172 µg/5 µg/9 µg
@@ -2764,30 +3552,53 @@ Trittico;Trazodon;100 mg
 Trittico retard;Trazodon;75 mg
 Trittico retard;Trazodon;150 mg
 Trixeo Aerosphere Inhalation;Budesonid + Formoterol + Glycopyrronium;5 µg/7,2 µg/160 µg
+Trolise;Pitavastatin;1 mg
+Trolise;Pitavastatin;2 mg
+Trolise;Pitavastatin;4 mg
 Trulicity;Dulaglutid;0,75 mg
 Trulicity;Dulaglutid;1,5 mg
 Trulicity;Dulaglutid;3 mg
 Trulicity;Dulaglutid;4,5 mg
+Truxal;Chlorprothixen;15 mg
+Truxal;Chlorprothixen;50 mg
 Trydonis Inhalation;Beclometason + Formoterol + Glycopyrronium;87 µg/5 µg/9 µg
 Trydonis Inhalation;Beclometason + Formoterol + Glycopyrronium;88 µg/5 µg/9 µg
 Tuzulby retard;Methylphenidat;20 mg
 Tuzulby retard;Methylphenidat;30 mg
 Tuzulby retard;Methylphenidat;40 mg
+Twilev;Nebivolol + Ramipril;2,5 mg/5 mg
+Twilev;Nebivolol + Ramipril;5 mg/5 mg
+Twilev;Nebivolol + Ramipril;10 mg/5 mg
 Twynsta;Amlodipin + Telmisartan;40 mg/10 mg
 Twynsta;Amlodipin + Telmisartan;40 mg/5 mg
 Twynsta;Amlodipin + Telmisartan;80 mg/10 mg
 Twynsta;Amlodipin + Telmisartan;80 mg/5 mg
+Ubeslo;Obicetrapib;10 mg
+Ulcamed;Bismutsubcitrat;120 mg
 Ulcusan;Famotidin;20 mg
 Ulcusan;Famotidin;40 mg
 Uldiulan;Chlortalidon;12,5 mg
 Uldiulan;Chlortalidon;25 mg
 Uldiulan;Chlortalidon;50 mg
+Ultibro Breezhaler Inhalation;Glycopyrronium + Indacaterol;85 µg/43 µg
 Ultrizor;Ezetimib + Rosuvastatin;10 mg/10 mg
 Ultrizor;Ezetimib + Rosuvastatin;20 mg/10 mg
 Ultrizor;Ezetimib + Rosuvastatin;40 mg/10 mg
+Ulunar Breezhaler Inhalation;Glycopyrronium + Indacaterol;85 µg/43 µg
+Unasyn;Sultamicillin;
+Uptravi;Selexipag;100 µg
+Uptravi;Selexipag;200 µg
+Uptravi;Selexipag;400 µg
+Uptravi;Selexipag;600 µg
+Uptravi;Selexipag;800 µg
+Uptravi;Selexipag;1000 µg
+Uptravi;Selexipag;1200 µg
+Uptravi;Selexipag;1400 µg
+Uptravi;Selexipag;1600 µg
 Uragelan retard;Urapidil;30 mg
 Uragelan retard;Urapidil;60 mg
 Uragelan retard;Urapidil;90 mg
+Uralyt U;Kalium-Natrium-Hydrogencitrat;
 Urapidil retard;Urapidil;30 mg
 Urapidil retard;Urapidil;60 mg
 Urapidil retard;Urapidil;90 mg
@@ -2795,6 +3606,9 @@ Uratens;Urapidil;30 mg
 Uratens;Urapidil;60 mg
 Urbason;Methylprednisolon;4 mg
 Urbason;Methylprednisolon;40 mg
+Urivesc retard;Trospium;60 mg
+Urorec;Silodosin;4 mg
+Urorec;Silodosin;8 mg
 Urosin;Allopurinol;100 mg
 Urosin;Allopurinol;300 mg
 Valdoxan;Agomelatin;25 mg
@@ -2831,12 +3645,16 @@ Valsartan/HCT;Valsartan + Hydrochlorothiazid (HCT);320 mg/25 mg
 Valsartan/Indapamid retard;Valsartan + Indapamid;80 mg/1,5 mg
 Valsol;Valsartan + Hydrochlorothiazid (HCT);80 mg/12,5 mg
 Valsol;Valsartan + Hydrochlorothiazid (HCT);160 mg/25 mg
+Vancomycin;Vancomycin;125 mg
+Vancomycin;Vancomycin;250 mg
 Vantavo;Alendronsäure + Cholecalciferol (Vitamin D3);70 mg/2.800 IE
 Vantavo;Alendronsäure + Cholecalciferol (Vitamin D3);70 mg/5.600 IE
 Vardenafil;Vardenafil;5 mg
 Vardenafil;Vardenafil;10 mg
 Vardenafil;Vardenafil;20 mg
 Vardenaristo;Vardenafil;5 mg
+Vastarel retard;Trimetazidin;35 mg
+Vazkepa;Icosapent-Ethyl;998 mg
 Velmetia;Metformin + Sitagliptin;50 mg/1000 mg
 Velmetia;Metformin + Sitagliptin;50 mg/850 mg
 Venaxibene retard;Venlafaxin;75 mg
@@ -2861,11 +3679,22 @@ Venlafaxin retard;Venlafaxin;37,5 mg
 Venlafaxin retard;Venlafaxin;75 mg
 Venlafaxin retard;Venlafaxin;150 mg
 Venlafaxin retard;Venlafaxin;225 mg
+Ventavis Inhalation;Iloprost;10 µg/ml
+Ventavis Inhalation;Iloprost;20 µg/ml
 Veracapt mite;Captopril + Verapamil;
 Verapabene;Verapamil;40 mg
 Verapabene;Verapamil;80 mg
 Verapabene;Verapamil;120 mg
+Verboril;Diacerein;50 mg
 Veroptinstada retard;Verapamil;240 mg
+Verquvo;Vericiguat;2,5 mg
+Verquvo;Vericiguat;5 mg
+Verquvo;Vericiguat;10 mg
+Vertirosan;Dimenhydrinat;50 mg
+Vertirosan Tropfen;Dimenhydrinat;
+Vertirosan Vitamin B6;Dimenhydrinat + Pyridoxin (Vitamin B6);
+Vertirosan Zäpfchen;Dimenhydrinat;100 mg
+Vertirotravel;Dimenhydrinat;50 mg
 Vesicare;Solifenacin;5 mg
 Vesicare;Solifenacin;10 mg
 Vesicare Saft;Solifenacin;1 mg/ml
@@ -2882,6 +3711,9 @@ Viagra;Sildenafil;25 mg
 Viagra;Sildenafil;50 mg
 Viagra;Sildenafil;100 mg
 Vibramycin;Doxycyclin;100 mg
+Vicard;Terazosin;1 mg
+Vicard;Terazosin;2 mg
+Vicard;Terazosin;5 mg
 Victoza;Liraglutid;6 mg/ml
 Vidapart;Clopidogrel;75 mg
 Vildagliptin;Vildagliptin;50 mg
@@ -2895,6 +3727,8 @@ Vimpat;Lacosamid;200 mg
 Vimpat Saft;Lacosamid;10 mg/ml
 Vipdomet;Alogliptin + Metformin;12,5 mg/1000 mg
 Vipdomet;Alogliptin + Metformin;12,5 mg/850 mg
+Vipidia;Alogliptin;12,5 mg
+Vipidia;Alogliptin;25 mg
 Vitamin D3;Cholecalciferol (Vitamin D3);20.000 IE
 Vitamin D3;Cholecalciferol (Vitamin D3);25.000 IE
 Vitamin D3 Tropfen;Cholecalciferol (Vitamin D3);14.400 IE/ml
@@ -2903,6 +3737,10 @@ Vitavitan D Saft;Cholecalciferol (Vitamin D3);50.000 IE
 Vivanza;Vardenafil;5 mg
 Vivanza;Vardenafil;10 mg
 Vivanza;Vardenafil;20 mg
+Vixargio;Rivaroxaban;2,5 mg
+Vixargio;Rivaroxaban;10 mg
+Vixargio;Rivaroxaban;15 mg
+Vixargio;Rivaroxaban;20 mg
 Vocuz retard;Methylphenidat;18 mg
 Vocuz retard;Methylphenidat;27 mg
 Vocuz retard;Methylphenidat;36 mg
@@ -2912,6 +3750,11 @@ Vokanamet;Canagliflozin + Metformin;50 mg/1000 mg
 Vokanamet;Canagliflozin + Metformin;50 mg/850 mg
 Vokanamet;Canagliflozin + Metformin;150 mg/1000 mg
 Vokanamet;Canagliflozin + Metformin;150 mg/850 mg
+Volibris;Ambrisentan;2,5 mg
+Volibris;Ambrisentan;5 mg
+Volibris;Ambrisentan;10 mg
+Volon;Triamcinolon;4 mg
+Volon;Triamcinolon;8 mg
 VoltaDexibu Schmerztabletten;Dexibuprofen;200 mg
 Voltaren;Diclofenac;50 mg
 Voltaren Dolo;Diclofenac;12,5 mg
@@ -2921,6 +3764,12 @@ Voltaren Saft;Diclofenac;50 mg
 Voltaren Zäpfchen;Diclofenac;25 mg
 Voltaren Zäpfchen;Diclofenac;50 mg
 Voltaren Zäpfchen;Diclofenac;100 mg
+Voquily Saft;Melatonin;1 mg/ml
+Vortioxetin;Vortioxetin;5 mg
+Vortioxetin;Vortioxetin;10 mg
+Vortioxetin;Vortioxetin;15 mg
+Vortioxetin;Vortioxetin;20 mg
+Vydura;Rimegepant;75 mg
 Vylaer Spiromax;Budesonid + Formoterol;160 µg/4,5 µg
 Vylaer Spiromax;Budesonid + Formoterol;320 µg/9 µg
 Vysribli;Denosumab;60 mg
@@ -2928,7 +3777,15 @@ Wamlox;Amlodipin + Valsartan;5 mg/160 mg
 Wamlox;Amlodipin + Valsartan;5 mg/80 mg
 Wamlox;Amlodipin + Valsartan;10 mg/160 mg
 Wegovy;Semaglutid;0,25 mg
+Wegovy;Semaglutid;0,5 mg
+Wegovy;Semaglutid;1 mg
 Wegovy;Semaglutid;1,5 mg
+Wegovy;Semaglutid;1,7 mg
+Wegovy;Semaglutid;2,4 mg
+Wegovy;Semaglutid;4 mg
+Wegovy;Semaglutid;7,2 mg
+Wegovy;Semaglutid;9 mg
+Wegovy;Semaglutid;25 mg
 Wellbutrin XR;Bupropion;150 mg
 Wellbutrin XR;Bupropion;300 mg
 Wyost;Denosumab;120 mg
@@ -2936,6 +3793,8 @@ Xaboplax;Rivaroxaban;2,5 mg
 Xaboplax;Rivaroxaban;10 mg
 Xaboplax;Rivaroxaban;15 mg
 Xaboplax;Rivaroxaban;20 mg
+Xadago;Safinamid;50 mg
+Xadago;Safinamid;100 mg
 Xanirva Duo;Acetylsalicylsäure (ASS) + Rivaroxaban;2,5 mg/50 mg
 Xanor;Alprazolam;0,5 mg
 Xanor;Alprazolam;1 mg
@@ -2946,9 +3805,12 @@ Xarelto;Rivaroxaban;20 mg
 Xarelto Saft;Rivaroxaban;1 mg/ml
 Xbonzy;Denosumab;120 mg
 Xbryk;Denosumab;120 mg
+Xefo;Lornoxicam;8 mg
 Xelevia;Sitagliptin;25 mg
 Xelevia;Sitagliptin;50 mg
 Xelevia;Sitagliptin;100 mg
+Xenleta;Lefamulin;600 mg
+Xeristar;Duloxetin;30 mg
 Xeristar;Duloxetin;60 mg
 Xgeva;Denosumab;120 mg
 Xiclav;Amoxicillin + Clavulansäure;1 g
@@ -2957,7 +3819,12 @@ Xiclav Saft;Amoxicillin + Clavulansäure;312,5 mg/5 ml
 Xigduo;Dapagliflozin + Metformin;5 mg/1000 mg
 Xigduo;Dapagliflozin + Metformin;5 mg/850 mg
 Xiliarx;Vildagliptin;50 mg
+Xonvea;Doxylamin + Pyridoxin (Vitamin B6);10 mg/10 mg
+Xonvea retard;Doxylamin + Pyridoxin (Vitamin B6);20 mg/20 mg
+Xoterna Breezhaler Inhalation;Glycopyrronium + Indacaterol;85 µg/43 µg
 Xultophy;Insulin degludec + Liraglutid;100 E/ml + 3,6 mg/ml
+Xyzall;Levocetirizin;5 mg
+Yanimo Respimat Inhalation;Olodaterol + Tiotropium;2,5 µg/2,5 µg
 Yantil;Tapentadol;50 mg
 Yantil;Tapentadol;75 mg
 Yantil;Tapentadol;100 mg
@@ -2969,6 +3836,9 @@ Yantil retard;Tapentadol;250 mg
 Yaxwer;Denosumab;120 mg
 Yentreve;Duloxetin;20 mg
 Yentreve;Duloxetin;40 mg
+Yocon-Glenwood;Yohimbin;5 mg
+Yuvanci;Macitentan + Tadalafil;10 mg/20 mg
+Yuvanci;Macitentan + Tadalafil;10 mg/40 mg
 Zadenvi;Denosumab;60 mg
 Zalasta;Olanzapin;2,5 mg
 Zalasta;Olanzapin;5 mg
@@ -2992,15 +3862,29 @@ Zartansil;Valsartan + Hydrochlorothiazid (HCT);160 mg/12,5 mg
 Zartansil;Valsartan + Hydrochlorothiazid (HCT);160 mg/25 mg
 Zartansil;Valsartan + Hydrochlorothiazid (HCT);320 mg/12,5 mg
 Zartansil;Valsartan + Hydrochlorothiazid (HCT);320 mg/25 mg
+Zebinix;Eslicarbazepin;200 mg
+Zebinix;Eslicarbazepin;400 mg
+Zebinix;Eslicarbazepin;600 mg
+Zebinix;Eslicarbazepin;800 mg
+Zebinix Saft;Eslicarbazepin;50 mg/ml
 Zegluxen;Liraglutid;6 mg/ml
+Zeldox;Ziprasidon;20 mg
+Zeldox;Ziprasidon;40 mg
+Zeldox;Ziprasidon;60 mg
+Zeldox;Ziprasidon;80 mg
 Zenalgin;Ibuprofen;400 mg
 Zenalgin;Ibuprofen;600 mg
 Zenalgin;Ibuprofen;800 mg
+Zimbus Breezhaler Inhalation;Glycopyrronium + Indacaterol + Mometason;114 µg/46 µg/136 µg
 Zinnat;Cefuroxim;250 mg
 Zinnat;Cefuroxim;500 mg
 Zinnat Saft;Cefuroxim;125 mg/5 ml
 Zinnat Saft;Cefuroxim;250 mg/5 ml
 Zinnentis;Liraglutid;6 mg/ml
+Ziprasidon;Ziprasidon;20 mg
+Ziprasidon;Ziprasidon;40 mg
+Ziprasidon;Ziprasidon;60 mg
+Ziprasidon;Ziprasidon;80 mg
 Zithromax;Azithromycin;500 mg
 Zithromax Retard Saft;Azithromycin;2 g
 Zithromax Saft;Azithromycin;200 mg/5 ml
@@ -3009,6 +3893,7 @@ Zocord;Simvastatin;10 mg
 Zocord;Simvastatin;20 mg
 Zocord;Simvastatin;40 mg
 Zocord;Simvastatin;80 mg
+Zodin;Omega-3-Säuren;1000 mg
 Zofran;Ondansetron;4 mg
 Zofran;Ondansetron;8 mg
 Zofran Saft;Ondansetron;
@@ -3016,14 +3901,31 @@ Zofran Zydis;Ondansetron;4 mg
 Zofran Zydis;Ondansetron;8 mg
 Zoldem;Zolpidem;5 mg
 Zoldem;Zolpidem;10 mg
+Zolmitriptan;Zolmitriptan;2,5 mg
+Zolmitriptan;Zolmitriptan;5 mg
+Zolpidem;Zolpidem;
 Zolpidem;Zolpidem;5 mg
 Zolpidem;Zolpidem;10 mg
 Zomarist;Metformin + Vildagliptin;50 mg/1000 mg
 Zomarist;Metformin + Vildagliptin;50 mg/850 mg
+Zomig;Zolmitriptan;2,5 mg
+Zomig;Zolmitriptan;5 mg
+Zomig Rapimelt;Zolmitriptan;2,5 mg
+Zomig Rapimelt;Zolmitriptan;5 mg
+Zonegran;Zonisamid;25 mg
+Zonegran;Zonisamid;50 mg
+Zonegran;Zonisamid;100 mg
+Zonisamid;Zonisamid;25 mg
+Zonisamid;Zonisamid;50 mg
+Zonisamid;Zonisamid;100 mg
+Zopiclon;Zopiclon;3,75 mg
+Zopiclon;Zopiclon;5 mg
+Zopiclon;Zopiclon;7,5 mg
 Zoprame;Esomeprazol;20 mg
 Zoprame;Esomeprazol;40 mg
 Zoreeda Inhalation;Fluticason + Salmeterol;25 µg/125 µg/Hub
 Zoreeda Inhalation;Fluticason + Salmeterol;25 µg/250 µg/Hub
+Ztalmy Saft;Ganaxolon;50 mg/ml
 Zubsolv;Buprenorphin + Naloxon;0,7 mg/0,18 mg
 Zubsolv;Buprenorphin + Naloxon;1,4 mg/0,36 mg
 Zubsolv;Buprenorphin + Naloxon;2,9 mg/0,71 mg
@@ -3032,6 +3934,9 @@ Zubsolv;Buprenorphin + Naloxon;8,6 mg/2,1 mg
 Zubsolv;Buprenorphin + Naloxon;11,4 mg/2,9 mg
 Zurcal;Pantoprazol;20 mg
 Zurcal;Pantoprazol;40 mg
+Zurzuvae;Zuranolon;20 mg
+Zurzuvae;Zuranolon;25 mg
+Zurzuvae;Zuranolon;30 mg
 Zvogra;Denosumab;120 mg
 Zyban retard;Bupropion;150 mg
 Zyllt;Clopidogrel;75 mg
@@ -3048,3 +3953,5 @@ Zyprexa Velotab;Olanzapin;20 mg
 Zyrtec;Cetirizin;10 mg
 Zyrtec Saft;Cetirizin;1 mg/ml
 Zyrtec Tropfen;Cetirizin;10 mg/ml
+Zyvoxid;Linezolid;600 mg
+Zyvoxid Saft;Linezolid;100 mg/5 ml

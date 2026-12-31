@@ -5,7 +5,7 @@ Importdateien für *Datenbank → CSV importieren* (nur App-Admins). Bereits vor
 | Datei | Inhalt |
 |---|---|
 | `krankheiten-volkskrankheiten.csv` | 53 häufige Vorerkrankungen (Volkskrankheiten) mit gängigen Abkürzungen, nach Organsystemen geordnet |
-| `medikamente-oesterreich.csv` | 3049 in Österreich zugelassene Präparate der meistverordneten Wirkstoffgruppen (Details unten) |
+| `medikamente-oesterreich.csv` | 3956 in Österreich zugelassene Präparate der meistverordneten Wirkstoffgruppen (Details unten) |
 
 Format: Semikolon-getrennt, UTF-8, Kopfzeile `Name;Abkürzung/Beschreibung` (Medikamente: `Handelsname;Wirkstoff;Dosis`). Mit *CSV exportieren* erzeugt die App dasselbe Format.
 
@@ -13,7 +13,7 @@ Format: Semikolon-getrennt, UTF-8, Kopfzeile `Name;Abkürzung/Beschreibung` (Med
 
 ## Medikamentenliste Österreich
 
-Stand: Oktober 2026, maschinell erstellt und stichprobenartig geprüft. Ergänzung vom 31.12.2026 (150 Einträge): siehe unten.
+Stand: Oktober 2026, maschinell erstellt und stichprobenartig geprüft. Ergänzungen vom 31.12.2026 (150 und 908 Einträge): siehe unten.
 
 **Quellen**
 
@@ -35,16 +35,24 @@ Stand: Oktober 2026, maschinell erstellt und stichprobenartig geprüft. Ergänzu
 - Die Darreichungsform steht nur beim Namen, wenn sie für die Doku zählt: `retard`, `Tropfen`, `Saft`, `Zäpfchen`, `Pflaster`, `Inhalation`, `Dosieraerosol`.
 - Insuline stehen ohne Dosis, weil die Einheiten von Patient zu Patient verschieden sind.
 
-**Ergänzung vom 31.12.2026**
+**Erste Ergänzung vom 31.12.2026: fehlende Wirkstoffe**
 
 - 150 Einträge mit bisher fehlenden Wirkstoffen: Adrenalin (Autoinjektoren, Nasenspray), Digitoxin, Metildigoxin, Flecainid, Propafenon, Sotalol, Sildenafil, Tadalafil, Vardenafil, Avanafil, Clonazepam, Phenytoin, Theophyllin, Fondaparinux, Methotrexat, Tirzepatid, Linagliptin und Vildagliptin (als Einzelwirkstoff).
 - Quelle: amtliches Arzneispezialitätenregister des BASG ([Medikamente Info Austria](https://medikamente.basg.gv.at/de/medicinal-products/)), Suche nach ATC-Code. Es ist täglich aktuell und vollständiger als Medikamio, für weitere Ergänzungen deshalb zuerst dort nachsehen. Unter *Erweiterte Suche* zeigt *Einstellung in Verkehr bringen gemeldet* die auslaufenden Präparate.
 - Es gelten die Regeln oben. Präparate mit gemeldeter Einstellung fehlen, außer Digimerck-Tabletten: Sie sind das einzige Digitoxin-Präparat, und Patienten können sie noch zu Hause haben.
 - Selbst angewendete Spritzen und Pens stehen mit der Dosis pro Anwendung, Fertigspritzen ohne feste Dosis mit der Konzentration (`Metoject;Methotrexat (MTX);50 mg/ml`).
 
+**Zweite Ergänzung vom 31.12.2026: Abgleich mit dem BASG-Register**
+
+- Der ganze Bestand wurde mit dem Register verglichen, und zwar für alle Wirkstoffgruppen, die die Liste abdeckt. 908 Einträge kamen dazu, u. a. Schlaf- und Beruhigungsmittel, Antidepressiva, Antipsychotika, Antiepileptika, Insuline, Antidiabetika, Lungenhochdruck und Blasenmittel.
+- Berichtigt: `Tramal Tropfen` enthält nur Tramadol. Bei `Riltrava Aerosphere` wurde eine doppelte Zeile mit falscher Dosis entfernt.
+- **Veraltete Einträge bleiben bewusst stehen:** 456 Einträge waren am 31.12.2026 nicht mehr im Register (z. B. Adalat, Coversum, Dolormin), bei 79 war die Einstellung gemeldet. Patienten können noch alte oder ausländische Packungen haben.
+- Nicht aufgenommen: 86 nachrangige Präparate (Hustenmittel, Vitamine, Raucherentwöhnung, rezeptfreie Kombinationen).
+- Nicht verglichen: Wirkstoffgruppen außerhalb der Liste, z. B. Krebs-, Immun- und HIV-Mittel, Verhütung.
+
 **Grenzen**
 
 - Die Liste enthält nicht alle Wirkstoffe, nur die oben genannten Gruppen. Fehlende Präparate können über *Vorschlagen* ergänzt werden.
-- Ob ein Präparat noch erhältlich ist, stammt aus den Angaben von Medikamio. Einzelne Einträge können veraltet sein.
+- Nicht jeder Eintrag ist noch erhältlich, siehe *Veraltete Einträge* oben.
 - Bei einzelnen Präparaten fehlte in den Quelldaten die Stärke im Namen. Sie stehen ohne Dosis in der Liste, z. B. `Novalgin`.
 - Offensichtliche Fehler in den Quelldaten wurden korrigiert, z. B. fehlende Wirkstoffe bei Sacubitril/Valsartan.
