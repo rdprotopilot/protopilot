@@ -88,6 +88,7 @@ Bisher verwendete Kategorien: `ABCDE`, `SAMPLER`, `Allgemein`, `Maßnahmen`, `Sc
 - **Optionen** dürfen `| { }` nicht enthalten. Kommas sind erlaubt (`rosig, warm, trocken`).
 - **Ausschließende Optionen:** Beginnt eine Option mit „kein“, „unbekannt“ oder „nicht erhebbar“ (Groß-/Kleinschreibung egal), hebt sie bei Mehrfachauswahl die anderen auf und umgekehrt.
 - **Datenbank-Suche** (`@med`, `@dx`) hat die Schnellauswahl „keine“ / „unbekannt“.
+- **Zeitangabe bei Krankheiten** (`@dx`, ab App-Version 0.59): Neben jeder gewählten Krankheit öffnet 🕑 ein Fenster für „seit …“ oder einen Zeitpunkt. Die Angabe steht dann im Wert: „Arterielle Hypertonie (seit 2015)“, „Zustand nach Myokardinfarkt (03/2019)“. Im Baustein ist dafür nichts nötig.
 - **Arzneimittellisten:** Stehen `@alX` und `@kbX` derselben Liste im selben Baustein, gehören sie zusammen. Hat ein Medikament genau ein Krankheitsbild, wird es vorbelegt. Unter den Medikamenten erscheinen Dosierung und Hinweise aus der Liste. Die Optionen kommen immer aktuell aus der Datenbank, im Baustein stehen keine Medikamentennamen.
 - **Punkte für die Summe** stehen am Ende der Option in Klammern: `(4 Punkte)`, `(1 Punkt)`, `(2 Pkt.)`, `(2 P.)`. Die Summe erscheint erst, wenn in **jedem** Auswahlfeld mit Punkten etwas gewählt ist. Die Klammer wird mitgetippt.
 - Pflichtfelder: Fehlt ein Wert, sendet die App nichts und zeigt „Fehlende Angaben“. Zahlenfelder mit Text darin melden „keine Zahl“. **Blutdruck deshalb als Text** (`RR {{RR}} mmHg`), nicht als Zahl.

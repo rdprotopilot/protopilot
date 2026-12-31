@@ -618,6 +618,60 @@ const shorten = (s, n) => (s.length > n ? s.slice(0, n - 1).trimEnd() + '…' : 
 const SUGG_STEP = 100;
 
 // Suchfeld fuer Medikamente/Krankheiten: Treffer antippen, mehrere sammeln
+/*
+ * Zeitangabe bei Krankheiten (@dx): steht im Wert selbst als letzte Klammer,
+ * z.B. "Arterielle Hypertonie (seit 2015)" oder "Myokardinfarkt (03/2019)".
+ * So braucht der Protokolltext keine Aenderung, und aeltere App-Versionen zeigen ihn normal.
+ * Kein Krankheitsname der Datenbank endet mit ")", die Trennung ist eindeutig.
+ */
+const DX_NOTE_RE = / \(([^()]*)\)$/;
+const dxNote = (x) => { const m = x.match(DX_NOTE_RE); return m ? [x.slice(0, m.index), m[1]] : [x, '']; };
+const DX_MONTHS = ['Jan', 'Feb', 'Mär', 'Apr', 'Mai', 'Jun', 'Jul', 'Aug', 'Sep', 'Okt', 'Nov', 'Dez'];
+
+// Zeitangabe aus Art ("seit"/Zeitpunkt), Jahr und Monat (0 = ohne): "seit 03/2015", "2019"
+const dxWhenText = (seit, year, month) => (seit ? 'seit ' : '') + (month ? String(month).padStart(2, '0') + '/' : '') + year;
+
+// Fenster "Wann? – <Krankheit>"; onDone(text) mit '' = ohne Zeitangabe
+function openDxWhen(name, note, onDone) {
+  const thisYear = new Date().getFullYear();
+  const m = note.match(/^(seit )?(?:(\d{2})\/)?(\d{4})$/);
+  let seit = m ? !!m[1] : true, month = m && m[2] ? Number(m[2]) : 0;
+  const yearIn = el('input', { type: 'text', inputmode: 'numeric', maxlength: 4, autocomplete: 'off', placeholder: String(thisYear), value: m ? m[3] : '' });
+  const freeIn = el('input', { type: 'text', autocomplete: 'off', placeholder: 'z. B. seit 3 Jahren, seit Kindheit', value: m ? '' : note });
+  const modeBox = el('div', { class: 'chips' }), monthBox = el('div', { class: 'chips' });
+  const draw = () => {
+    modeBox.replaceChildren(...[[true, 'seit'], [false, 'Zeitpunkt']].map(([v, t]) => el('button', {
+      type: 'button', class: 'chip' + (seit === v ? ' sel' : ''), 'aria-pressed': String(seit === v), onclick: () => { seit = v; draw(); },
+    }, t)));
+    monthBox.replaceChildren(...DX_MONTHS.map((t, i) => el('button', {
+      type: 'button', class: 'chip' + (month === i + 1 ? ' sel' : ''), 'aria-pressed': String(month === i + 1), onclick: () => { month = month === i + 1 ? 0 : i + 1; draw(); },
+    }, t)));
+  };
+  draw();
+  // Knopfgruppen in div statt label (siehe ARCHITEKTUR.md, Stolperfallen)
+  openDialog('Wann? – ' + name, [
+    el('div', { class: 'field when-group' }, el('span', {}, 'Art'), modeBox),
+    field('Jahr', yearIn),
+    el('div', { class: 'field when-group' }, el('span', {}, 'Monat (optional)'), monthBox),
+    field('Oder frei eingeben', freeIn),
+    note ? el('button', { type: 'button', class: 'btn small', onclick: () => { $('#dlg').close(); onDone(''); } }, 'Zeitangabe entfernen') : null,
+  ], {
+    saveLabel: 'Übernehmen',
+    onSave: () => {
+      const free = freeIn.value.replace(/[()]/g, '').trim();
+      if (free) return onDone(free);
+      const y = yearIn.value.trim();
+      if (!y) return onDone('');
+      if (!/^\d{4}$/.test(y) || Number(y) < 1900 || Number(y) > thisYear) {
+        toast(`Bitte ein Jahr zwischen 1900 und ${thisYear} eingeben.`, 'err');
+        yearIn.focus();
+        return false;
+      }
+      return onDone(dxWhenText(seit, y, month));
+    },
+  });
+}
+
 function renderLookup(f, values, onChange, label, mark) {
   const C = CATALOGS[f.type];
   const chips = el('div', { class: 'chips' });
@@ -628,10 +682,14 @@ function renderLookup(f, values, onChange, label, mark) {
   });
   const list = () => (Array.isArray(values[f.name]) ? values[f.name] : []);
   const set = (arr) => { values[f.name] = arr; drawChips(); mark(input); onChange(); };
+  // Bei Krankheiten zaehlt der Name ohne Zeitangabe
+  const base = (x) => (f.type === 'dx' ? dxNote(x)[0] : x);
   const add = (v) => {
     v = v.trim();
     if (!v) return;
-    set(LOOKUP_QUICK.includes(v) ? [v] : [...list().filter((x) => !LOOKUP_QUICK.includes(x) && x !== v), v]);
+    // Krankheit schon mit Zeitangabe gewaehlt: bleibt, wie sie ist
+    if (f.type === 'dx' && list().some((x) => x !== v && base(x) === base(v))) { input.value = ''; drawSugg(); return; }
+    set(LOOKUP_QUICK.includes(v) ? [v] : [...list().filter((x) => !LOOKUP_QUICK.includes(x) && base(x) !== base(v)), v]);
     input.value = '';
     drawSugg();
   };
@@ -642,15 +700,24 @@ function renderLookup(f, values, onChange, label, mark) {
       ...LOOKUP_QUICK.filter((q) => !sel.length || sel.includes(q)).map((q) => el('button', {
         type: 'button', class: 'chip' + (sel.includes(q) ? ' sel' : ''), onclick: () => (sel.includes(q) ? set([]) : add(q)),
       }, q)),
-      ...sel.filter((x) => !LOOKUP_QUICK.includes(x)).map((x) => el('button', {
-        type: 'button', class: 'chip sel', title: 'Entfernen', 'aria-label': x + ' entfernen', onclick: () => set(list().filter((y) => y !== x)),
-      }, x, el('span', { class: 'chip-x' }, '✕'))));
+      ...sel.filter((x) => !LOOKUP_QUICK.includes(x)).map((x) => {
+        const chip = el('button', {
+          type: 'button', class: 'chip sel', title: 'Entfernen', 'aria-label': x + ' entfernen', onclick: () => set(list().filter((y) => y !== x)),
+        }, x, el('span', { class: 'chip-x' }, '✕'));
+        if (f.type !== 'dx') return chip;
+        // Krankheiten: daneben der Knopf fuer "wann bzw. seit wann"
+        const [name, note] = dxNote(x);
+        return el('span', { class: 'chip-pair' }, chip, el('button', {
+          type: 'button', class: 'chip more when', title: 'Wann bzw. seit wann?', 'aria-label': 'Zeitangabe zu ' + name,
+          onclick: () => openDxWhen(name, note, (n) => set(list().map((y) => (y === x ? (n ? `${name} (${n})` : name) : y)))),
+        }, '🕑'));
+      }));
   };
   const drawSugg = () => {
     const q = input.value.trim();
     sugg.replaceChildren();
     if (!q) return;
-    const taken = new Set(list());
+    const taken = new Set(list().map(base));
     const hits = catalog.search(f.type, q).filter((e) => !taken.has(C.label(e)));
     const item = (e) => el('button', { type: 'button', class: 'sugg-item', onclick: () => add(C.label(e)) },
       el('span', { class: 'grow' }, C.label(e), C.detail(e) ? el('span', { class: 'help' }, ' · ' + shorten(C.detail(e), 70)) : null),

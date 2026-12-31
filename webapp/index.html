@@ -379,6 +379,12 @@ textarea.internal-input { background: var(--warn-soft); }
 .sugg-item:active { background: var(--accent-soft); }
 .sugg-free { margin-top: 2px; }
 .chip-x { margin-left: 6px; opacity: .8; }
+/* Krankheiten: Knopf fuer die Zeitangabe direkt neben der Krankheit, Fenster "Wann?" */
+.chip-pair { display: inline-flex; gap: 4px; align-items: center; }
+.chip.when { padding: 6px 9px; min-width: 36px; }
+.field.when-group { margin-bottom: 12px; }
+.field.when-group > span { display: block; font-size: 14px; color: var(--muted); margin-bottom: 4px; }
+.field.when-group > .chips { margin-top: 0; }
 .field.compact input[type=search] { margin-top: 6px; }
 
 #toast {
@@ -389,7 +395,7 @@ textarea.internal-input { background: var(--warn-soft); }
 #toast.show { opacity: 1; }
 #toast.err { background: var(--danger); color: #fff; }
 </style>
-<link rel="stylesheet" href="themes.css?v=0.58">
+<link rel="stylesheet" href="themes.css?v=0.59">
 </head>
 <body>
 
@@ -620,19 +626,19 @@ textarea.internal-input { background: var(--warn-soft); }
 <dialog id="dlg2"><form method="dialog" id="dlg2Form"></form></dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 
-<script src="config.js?v=0.58"></script>
-<script src="vendor/supabase.js?v=0.58"></script>
-<script src="app.js?v=0.58"></script>
-<script src="compose.js?v=0.58"></script>
-<script src="protocols.js?v=0.58"></script>
-<script src="spell.js?v=0.58"></script>
-<script src="catalog.js?v=0.58"></script>
-<script src="cloud.js?v=0.58"></script>
-<script src="support.js?v=0.58"></script>
-<script src="themes.js?v=0.58"></script>
-<script src="admin.js?v=0.58"></script>
-<script src="virtual.js?v=0.58"></script>
-<script src="gate.js?v=0.58"></script>
+<script src="config.js?v=0.59"></script>
+<script src="vendor/supabase.js?v=0.59"></script>
+<script src="app.js?v=0.59"></script>
+<script src="compose.js?v=0.59"></script>
+<script src="protocols.js?v=0.59"></script>
+<script src="spell.js?v=0.59"></script>
+<script src="catalog.js?v=0.59"></script>
+<script src="cloud.js?v=0.59"></script>
+<script src="support.js?v=0.59"></script>
+<script src="themes.js?v=0.59"></script>
+<script src="admin.js?v=0.59"></script>
+<script src="virtual.js?v=0.59"></script>
+<script src="gate.js?v=0.59"></script>
 <script>boot(); $('#adminOpen').addEventListener('click', () => admin.open());</script>
 </body>
 </html>

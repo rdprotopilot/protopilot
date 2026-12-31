@@ -12,6 +12,7 @@
 // "Was ist neu": Neuerungen fuer Benutzer pro Version, neueste zuerst.
 // Bei jeder Version mit sichtbaren Neuerungen hier einen Eintrag ergaenzen.
 const NEWS = [
+  { v: '0.59', items: ['Krankheiten mit Zeitangabe: Neben jeder gewählten Krankheit (z. B. bei „P – Vorerkrankungen“) öffnet der Knopf 🕑 ein kleines Fenster für „seit …“ oder einen Zeitpunkt, mit Jahr, optional Monat, oder frei. Im Protokoll steht dann z. B. „Arterielle Hypertonie (seit 2015)“ oder „Zustand nach Myokardinfarkt (03/2019)“.'] },
   { v: '0.58', items: ['Gibt es eine neue Version, während die App offen ist, erscheint oben neben der Versionsnummer eine rote Meldung. Antippen lädt sie, dein Protokoll bleibt erhalten.'] },
   { v: '0.57', items: [
     'Medikamente und Krankheiten im Protokoll suchen: Es werden alle Treffer angezeigt statt nur der ersten 8, die Dosen sind aufsteigend sortiert. Mit einer Zahl steht die genaue Dosis oben („concor 5“ → 5 mg vor 1,25 mg).',

@@ -106,7 +106,7 @@ In `sessionStorage` liegen `dokustick.doc` (das Protokoll, bleibt beim Neuladen 
 | `{{Name+:a\|b\|c}}` | Mehrfachauswahl |
 | `*a` | Vorauswahl |
 | `{{Name?…}}` | optional (sonst Pflichtfeld) |
-| `{{Name:@med}}` / `{{Name:@dx}}` | Suche in Medikamenten / Krankheiten (Liste). `catalog.search()` liefert alle Treffer, `renderLookup()` zeigt sie in Schritten zu `SUGG_STEP` |
+| `{{Name:@med}}` / `{{Name:@dx}}` | Suche in Medikamenten / Krankheiten (Liste). `catalog.search()` liefert alle Treffer, `renderLookup()` zeigt sie in Schritten zu `SUGG_STEP`. Bei `@dx` steht neben jeder gewählten Krankheit 🕑 (`openDxWhen`): Die Zeitangabe wird als letzte Klammer an den Wert gehängt („Arterielle Hypertonie (seit 2015)“, „… (03/2019)“), `dxNote()` trennt sie wieder ab. Kein Krankheitsname der Datenbank darf deshalb auf „)“ enden |
 | `{{Name:@al1}}` / `{{Name:@al2}}` | Medikamente aus Arzneimittelliste 1 / 2 als Knöpfe (Liste, „keine“ immer dabei) |
 | `{{Name:@kb1}}` / `{{Name:@kb2}}` | Krankheitsbild aus Arzneimittelliste 1 / 2 als Knöpfe (ein Wert) |
 | `{{Name?:=Summe}}` | Summe der Punkte aller gewählten Optionen im Baustein (`scoreSum`); Punkte stehen in der Option als „(4 Punkte)“, „(1 Punkt)“, „(2 Pkt.)“. Erst gefüllt, wenn jedes Feld mit Punkten gewählt ist. Das `?` lässt ältere App-Versionen das Feld als leere optionale Auswahl behandeln. |
