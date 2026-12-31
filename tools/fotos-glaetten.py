@@ -114,17 +114,35 @@ def glaetten(src, dunkel=None, sat_t=0.13, dark_t=0.22):
     out = {'hell': to_img(hell)}
     if dunkel is not None:
         # Untergrund, der durch Loecher (Oese, Etui) oder Spalten zu sehen ist, gehoert nicht zum Objekt.
-        # Helles Weiss (QR-Code) ist heller als der Untergrund und bleibt.
-        sat_f = a_full.max(2) - a_full.min(2)
+        # Grau ist er im Verhaeltnis zur Ausleuchtung (R): dort ist der Untergrund neutral, Lichtkanten
+        # am Objekt (z. B. die helle Fase am Stick) behalten ihre Farbe und bleiben stehen.
+        satR = R.max(2) - R.min(2)
         Rl_f = R @ LUM
-        wie_grund = (sat_f < .14) & (Rl_f > .55) & (Rl_f < 1.08)
+        # Maske vor dem Hochrechnen glaetten: sonst zeigen schraege Kanten auf dunklem Grund Treppen
+        objf = up(blur(obj.astype(float), 1.5), W, H) > .5
+        wie_grund = (satR < .07) & (Rl_f > .55) & (Rl_f < 1.08)
         # Am Objektrand zaehlt auch grauer Schattengrund dazu (Streifen zwischen Objekt und Schatten)
         rand = objf & ~morph(objf, 25, 'min')
-        wie_grund |= rand & (sat_f < .06) & (Rl_f > .4) & (Rl_f < 1.08)
-        od = objf & ~morph(morph(wie_grund, 3, 'min'), 5, 'max')
+        wie_grund |= rand & (satR < .06) & (Rl_f > .4) & (Rl_f < 1.3)
+        keim = morph(wie_grund, 3, 'min') & objf
+        # Heller als geschaetzt ist der Untergrund tief im Loch: von erkanntem Untergrund aus
+        # zusammenhaengend dazunehmen. Weiss auf Karte oder QR-Code beruehrt keinen Untergrund und bleibt.
+        hell_neutral = objf & (satR < .1) & (Rl_f > .9)
+        for _ in range(400):
+            neu = keim | (morph(keim, 3, 'max') & hell_neutral)
+            if (neu == keim).all():
+                break
+            keim = neu
+        od = objf & ~morph(keim, 3, 'max')
         od = morph(morph(od, 3, 'min'), 3, 'max')
-        # Kante etwas enger, damit kein heller Saum vom alten Untergrund bleibt
-        Md = np.clip((blur(morph(od, 5, 'min').astype(float), 1.6) - .1) / .8, 0, 1)[..., None]
+        # Kante eine Spur enger, damit kein heller Saum vom alten Untergrund bleibt
+        Md = np.clip((blur(morph(od, 3, 'min').astype(float), 1.4) - .1) / .8, 0, 1)
+        # Weiche Kante: helle, kaum farbige Pixel am Rand sind halb Lichtkante, halb Untergrund.
+        # Sie werden durchscheinend, statt hart weggeschnitten oder als heller Saum stehen zu bleiben.
+        # Dunkle (schwarzes Etui) und farbige Pixel bleiben deckend.
+        band = morph(od, 5, 'max') & ~morph(od, 9, 'min')
+        weich = 1 - np.clip((Rl_f - .6) / .3, 0, 1) * (1 - np.clip((satR - .03) / .22, 0, 1))
+        Md = (Md * np.where(band, blur(np.where(band, weich, 1.0), 0.8), 1.0))[..., None]
         sd = 1 - (1 - shade) * 1.2
         out['dunkel'] = to_img(Md * fg + (1 - Md) * dunkel * np.clip(sd, 0, 1)[..., None])
     return out

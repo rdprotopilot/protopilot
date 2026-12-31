@@ -355,7 +355,7 @@ Die Prozentwerte der Szene stehen im Entwurf (`entwurf.html`, Abschnitt „C“ 
 Gebaut wie oben beschrieben. Beim Bauen entschieden:
 
 - **Bildunterschrift beim Set-Foto:** zuerst weggelassen, nach der Antwort zu „Offen“ ergänzt.
-- **Dunkle Fotos:** `tools/fotos-glaetten.py --dunkel 1b2524` setzt das Objekt auf den dunklen Flächenton. Untergrund, der durch Löcher (Öse, Etui) oder zwischen Objekt und Schatten zu sehen ist, wird dabei mit abgedunkelt. Die Rückfallebene (helle Fotoflächen) war nicht nötig.
+- **Dunkle Fotos:** `tools/fotos-glaetten.py --dunkel 1b2524` setzt das Objekt auf den dunklen Flächenton. Untergrund, der durch Löcher (Öse, Etui) oder zwischen Objekt und Schatten zu sehen ist, wird dabei mit abgedunkelt, auch wenn er heller ist als der übrige Untergrund (Loch im Etui). Grau heißt dabei grau im Verhältnis zur Ausleuchtung, so bleibt die helle Fase am Stick stehen. Die Maske wird vor dem Hochrechnen geglättet, helle Pixel am Rand werden durchscheinend: keine Treppen an schrägen Kanten, kein harter Schnitt. Die Rückfallebene (helle Fotoflächen) war nicht nötig.
 - **Szene:** Maße in `cqw` der Szenenbreite statt in % der Höhe (`--h`). So kann das Handy im Ruhezustand unter dem Laptop im Fluss stehen, ohne die übrigen Teile zu verschieben.
 - **Handy:** Laptop-Text am Handy größer (`2.6cqw`), Szene dort 300vh statt 330vh hoch.
 - **Überlauf:** Die Fotos ragen über ihre Spalte hinaus. `overflow-x: clip` sitzt auf Start, So geht's und Bezug.
