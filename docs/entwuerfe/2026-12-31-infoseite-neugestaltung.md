@@ -180,7 +180,7 @@ So wie im Entwurf:
 ### Bezug (`#bezug`)
 
 - Fläche in `#e9eceb`, oben das Foto vom Set, breit.
-- Bildunterschrift: vorerst keine, siehe „Offen“.
+- Bildunterschrift: „Stick, Etui und Karte mit QR-Code zur Anleitung“.
 - Überschrift „Probier's auf deiner nächsten Schicht.“
 - Text: „ProtoPilot ist gerade in der Testphase. Den Stick gibt es nur in kleiner Stückzahl und nur persönlich, zum Selbstkostenpreis von derzeit rund 60 €, einmalig und ohne Abo. Schreib eine kurze E-Mail, dann bekommst du alle Infos zum Stick und zum Zugang.“
 - Knopf „E-Mail schreiben“ (`mailto:` mit dem bisherigen Betreff). Die Adresse info@protopilot.at steht zusätzlich als Text daneben.
@@ -339,7 +339,7 @@ Die Prozentwerte der Szene stehen im Entwurf (`entwurf.html`, Abschnitt „C“ 
 
 ## Offen
 
-- **Bildunterschrift beim Set-Foto:** Gehören Etui und Karte zum Stick, wenn jemand einen bestellt? Wenn ja: „Stick, Etui und Karte mit QR-Code zur Anleitung“. Wenn nein: Unterschrift ohne Etui und Karte, und das Foto zeigt dann besser nur den Stick (Reservefoto `stick-oben` oder `etui`).
+- ~~Bildunterschrift beim Set-Foto~~ geklärt (31.12.2026): Etui und Karte gehören zum Stick. Die Unterschrift lautet „Stick, Etui und Karte mit QR-Code zur Anleitung“.
 
 ## Meine Entscheidungen zum Prüfen
 
@@ -354,7 +354,7 @@ Die Prozentwerte der Szene stehen im Entwurf (`entwurf.html`, Abschnitt „C“ 
 
 Gebaut wie oben beschrieben. Beim Bauen entschieden:
 
-- **Bildunterschrift beim Set-Foto:** weggelassen, solange „Offen“ nicht geklärt ist. Der Alternativtext beschreibt nur, was zu sehen ist.
+- **Bildunterschrift beim Set-Foto:** zuerst weggelassen, nach der Antwort zu „Offen“ ergänzt.
 - **Dunkle Fotos:** `tools/fotos-glaetten.py --dunkel 1b2524` setzt das Objekt auf den dunklen Flächenton. Untergrund, der durch Löcher (Öse, Etui) oder zwischen Objekt und Schatten zu sehen ist, wird dabei mit abgedunkelt. Die Rückfallebene (helle Fotoflächen) war nicht nötig.
 - **Szene:** Maße in `cqw` der Szenenbreite statt in % der Höhe (`--h`). So kann das Handy im Ruhezustand unter dem Laptop im Fluss stehen, ohne die übrigen Teile zu verschieben.
 - **Handy:** Laptop-Text am Handy größer (`2.6cqw`), Szene dort 300vh statt 330vh hoch.

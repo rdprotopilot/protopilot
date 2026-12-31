@@ -69,6 +69,8 @@ export default async function (t) {
     const ids = ['inhalt', 'so-gehts', 'funktionen', 'stick', 'datenschutz', 'bezug', 'fragen'];
     const missing = await p.evaluate((ids) => ids.filter((i) => !document.getElementById(i)), ids);
     ok(missing.length === 0, `Sprungadressen vorhanden: ${ids.map((i) => '#' + i).join(' ')}`);
+    const cap = await p.innerText('#bezug figcaption');
+    ok(/Stick, Etui und Karte/.test(cap), `Set-Foto mit Bildunterschrift: „${cap}“`);
 
     // Bausteine zum Antippen: der Satz wechselt
     await p.click('label[for="atm3"]');
